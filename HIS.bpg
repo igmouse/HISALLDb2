@@ -1,0 +1,133 @@
+#------------------------------------------------------------------------------
+VERSION = BWS.01
+#------------------------------------------------------------------------------
+!ifndef ROOT
+ROOT = $(MAKEDIR)\..
+!endif
+#------------------------------------------------------------------------------
+MAKE = $(ROOT)\bin\make.exe -$(MAKEFLAGS) -f$**
+DCC = $(ROOT)\bin\dcc32.exe $**
+BRCC = $(ROOT)\bin\brcc32.exe $**
+#------------------------------------------------------------------------------
+PROJECTS = HISAll.exe HisReqOPD.dll HISKHS.bpl HISICD910.dll \
+  HISCheckContent.dll HISDeposit.dll HISMaketing.dll DATAPUMP.exe TriggerReg.exe \
+  Project16.exe Detach.dll TestDetach.exe Clone.exe PrintServer.dll Project1.exe \
+  Project2.exe HISExtra.dll DllTest.dll DFMX.exe Project4.exe Project5.dll \
+  CSandRAP.exe Project3.exe AppFinanceXCServ.exe AppRegistrationXCServ.exe \
+  ReqCard.exe PRHReqCard.exe Logon.dll AppFinanceSDXCServ.exe Patmove.dll \
+  ConfigEXClient.exe Project6.exe HISRefer.dll CreateView.exe \
+  HisCapital2006SQL.exe Ex22Client.exe
+#------------------------------------------------------------------------------
+default: $(PROJECTS)
+#------------------------------------------------------------------------------
+
+
+HISAll.exe: All Program\HISAll.dpr
+  $(DCC)
+
+HisReqOPD.dll: Registeration\Dll Req OPD\HisReqOPD.dpr
+  $(DCC)
+
+HISKHS.bpl: Components\HISKHS.dpk
+  $(DCC)
+
+HISICD910.dll: ICD9-10\HISICD910.dpr
+  $(DCC)
+
+HISCheckContent.dll: Finance Check\HISCheckContent.dpr
+  $(DCC)
+
+HISDeposit.dll: Finance\HISDeposit\HISDeposit.dpr
+  $(DCC)
+
+HISMaketing.dll: Marketing\HISMaketing.dpr
+  $(DCC)
+
+DATAPUMP.exe: DATAPUMP NEW\DATAPUMP.dpr
+  $(DCC)
+
+TriggerReg.exe: TrigerReg\TriggerReg.dpr
+  $(DCC)
+
+Project16.exe: TrigerReg\Project16.dpr
+  $(DCC)
+
+Detach.dll: Test\Detach.dpr
+  $(DCC)
+
+TestDetach.exe: Test\TestDetach.dpr
+  $(DCC)
+
+Clone.exe: Test\Clone\Clone.dpr
+  $(DCC)
+
+PrintServer.dll: Print Report\PrintServer.dpr
+  $(DCC)
+
+Project1.exe: Test\Print Nest\Project1.dpr
+  $(DCC)
+
+Project2.exe: Test\DateTime\Project2.dpr
+  $(DCC)
+
+HISExtra.dll: Finance\HISExtra\HISExtra.dpr
+  $(DCC)
+
+DllTest.dll: Test\DLL Test\DllTest.dpr
+  $(DCC)
+
+DFMX.exe: ..\..\..\DC\Form Designer\DFMX\DFMX.DPR
+  $(DCC)
+
+Project4.exe: Test\Dll Static\Project4.dpr
+  $(DCC)
+
+Project5.dll: Test\Dll Statics\Project5.dpr
+  $(DCC)
+
+CSandRAP.exe: C:\Program Files\Borland\Delphi7\RBuilder\Demos\0. RAP\2. CodeSite\CSandRAP.dpr
+  $(DCC)
+
+Project3.exe: Data Update\Project3.dpr
+  $(DCC)
+
+AppFinanceXCServ.exe: Broker 2007\Xtreme Core Server\Finance\AppFinanceXCServ.dpr
+  $(DCC)
+
+AppRegistrationXCServ.exe: Broker 2007\Xtreme Core Server\Registration\AppRegistrationXCServ.dpr
+  $(DCC)
+
+ReqCard.exe: Request Card\ReqCard.dpr
+  $(DCC)
+
+PRHReqCard.exe: Request Card PRH\PRHReqCard.dpr
+  $(DCC)
+
+Logon.dll: Logon.dll\Logon.dpr
+  $(DCC)
+
+AppFinanceSDXCServ.exe: Broker 2007\Xtreme Core Server SQLDirect\Finance\AppFinanceSDXCServ.dpr
+  $(DCC)
+
+Patmove.dll: PatMove\PatMove.dll\Patmove.dpr
+  $(DCC)
+
+ConfigEXClient.exe: Config Extreme Client\ConfigEXClient.dpr
+  $(DCC)
+
+Project6.exe: ..\KNT CANCEL\Project6.dpr
+  $(DCC)
+
+HISRefer.dll: Other Programs\Refer\HISRefer.dpr
+  $(DCC)
+
+CreateView.exe: Other Programs\CreateView\CreateView.dpr
+  $(DCC)
+
+HisCapital2006SQL.exe: ..\..\HISCapital\HisCapital2006SQL.dpr
+  $(DCC)
+
+Ex22Client.exe: C:\Test\T2\Ex22Client.dpr
+  $(DCC)
+
+

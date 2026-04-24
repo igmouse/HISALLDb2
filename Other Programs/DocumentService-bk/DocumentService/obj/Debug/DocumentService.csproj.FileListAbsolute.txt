@@ -1,0 +1,354 @@
+C:\Projects\HIS C#\DocumentService\DocumentService\obj\Debug\DocumentService.csprojResolveAssemblyReference.cache
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\DocumentService.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\DocumentService.pdb
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Antlr3.Runtime.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\DocumentModel.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Drawing.Class.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\EntityFramework.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\FluentNHibernate.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\HIS.DAL.Document.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\HIS.DAL.DocumentService.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Iesi.Collections.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Microsoft.Data.Edm.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Microsoft.Data.OData.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Microsoft.Web.Infrastructure.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Microsoft.Web.Mvc.FixedDisplayModes.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Newtonsoft.Json.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\NHibernate.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Net.Http.Formatting.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Spatial.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Helpers.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Http.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Http.OData.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Http.Tracing.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Http.WebHost.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Mvc.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Optimization.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Providers.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Razor.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.WebPages.Deployment.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.WebPages.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.WebPages.Razor.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\WebGrease.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\DocumentModel.pdb
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Drawing.Class.pdb
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\FluentNHibernate.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\HIS.DAL.Document.pdb
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\HIS.DAL.DocumentService.pdb
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Iesi.Collections.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\NHibernate.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\EntityFramework.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Newtonsoft.Json.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Net.Http.Formatting.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Helpers.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Http.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Http.WebHost.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Mvc.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Razor.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.WebPages.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.WebPages.Deployment.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.WebPages.Razor.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Http.Tracing.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Web.Http.OData.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Microsoft.Data.Edm.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\Microsoft.Data.OData.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\System.Spatial.xml
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\de\Microsoft.Data.Edm.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\es\Microsoft.Data.Edm.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\fr\Microsoft.Data.Edm.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\it\Microsoft.Data.Edm.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\ja\Microsoft.Data.Edm.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\ko\Microsoft.Data.Edm.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\ru\Microsoft.Data.Edm.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\zh-Hans\Microsoft.Data.Edm.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\zh-Hant\Microsoft.Data.Edm.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\de\Microsoft.Data.OData.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\es\Microsoft.Data.OData.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\fr\Microsoft.Data.OData.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\it\Microsoft.Data.OData.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\ja\Microsoft.Data.OData.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\ko\Microsoft.Data.OData.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\ru\Microsoft.Data.OData.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\zh-Hans\Microsoft.Data.OData.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\zh-Hant\Microsoft.Data.OData.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\de\System.Spatial.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\es\System.Spatial.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\fr\System.Spatial.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\it\System.Spatial.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\ja\System.Spatial.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\ko\System.Spatial.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\ru\System.Spatial.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\zh-Hans\System.Spatial.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\bin\zh-Hant\System.Spatial.resources.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\obj\Debug\DocumentService.dll
+C:\Projects\HIS C#\DocumentService\DocumentService\obj\Debug\DocumentService.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\obj\Debug\DocumentService.Properties.Resources.resources
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\obj\Debug\DocumentService.csproj.GenerateResource.Cache
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\obj\Debug\DocumentService.csprojResolveAssemblyReference.cache
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\DocumentService.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\DocumentService.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Antlr3.Runtime.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\DocumentModel.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\EntityFramework.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\FluentNHibernate.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\HIS.DAL.Document.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\HIS.DAL.DocumentService.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Iesi.Collections.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.Data.Edm.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.Data.OData.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.Web.Mvc.FixedDisplayModes.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Newtonsoft.Json.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\NHibernate.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Net.Http.Formatting.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Spatial.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Helpers.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Http.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Http.OData.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Http.Tracing.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Http.WebHost.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Mvc.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Optimization.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Providers.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Razor.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.WebPages.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.WebPages.Razor.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\WebGrease.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.Shell.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\DocumentModel.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\FluentNHibernate.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\HIS.DAL.Document.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\HIS.DAL.DocumentService.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Iesi.Collections.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\NHibernate.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\EntityFramework.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Newtonsoft.Json.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Net.Http.Formatting.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Helpers.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Http.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Http.WebHost.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Mvc.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Razor.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.WebPages.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.WebPages.Razor.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Http.Tracing.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Web.Http.OData.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.Data.Edm.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.Data.OData.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\System.Spatial.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.Shell.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\de\Microsoft.Data.Edm.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\es\Microsoft.Data.Edm.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\fr\Microsoft.Data.Edm.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\it\Microsoft.Data.Edm.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\ja\Microsoft.Data.Edm.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\ko\Microsoft.Data.Edm.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\ru\Microsoft.Data.Edm.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\zh-Hans\Microsoft.Data.Edm.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\zh-Hant\Microsoft.Data.Edm.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\de\Microsoft.Data.OData.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\es\Microsoft.Data.OData.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\fr\Microsoft.Data.OData.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\it\Microsoft.Data.OData.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\ja\Microsoft.Data.OData.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\ko\Microsoft.Data.OData.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\ru\Microsoft.Data.OData.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\zh-Hans\Microsoft.Data.OData.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\zh-Hant\Microsoft.Data.OData.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\de\System.Spatial.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\es\System.Spatial.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\fr\System.Spatial.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\it\System.Spatial.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\ja\System.Spatial.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\ko\System.Spatial.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\ru\System.Spatial.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\zh-Hans\System.Spatial.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\bin\zh-Hant\System.Spatial.resources.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\obj\Debug\DocumentService.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentService\obj\Debug\DocumentService.pdb
+E:\Scan\DocumentService\DocumentService\bin\DocumentService.dll
+E:\Scan\DocumentService\DocumentService\bin\DocumentService.pdb
+E:\Scan\DocumentService\DocumentService\bin\Antlr3.Runtime.dll
+E:\Scan\DocumentService\DocumentService\bin\DocumentModel.dll
+E:\Scan\DocumentService\DocumentService\bin\EntityFramework.dll
+E:\Scan\DocumentService\DocumentService\bin\FluentNHibernate.dll
+E:\Scan\DocumentService\DocumentService\bin\HIS.DAL.Document.dll
+E:\Scan\DocumentService\DocumentService\bin\HIS.DAL.DocumentService.dll
+E:\Scan\DocumentService\DocumentService\bin\Iesi.Collections.dll
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.Data.Edm.dll
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.Data.OData.dll
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.Web.Infrastructure.dll
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.Web.Mvc.FixedDisplayModes.dll
+E:\Scan\DocumentService\DocumentService\bin\Newtonsoft.Json.dll
+E:\Scan\DocumentService\DocumentService\bin\NHibernate.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Net.Http.Formatting.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Spatial.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Helpers.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Http.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Http.OData.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Http.Tracing.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Http.WebHost.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Mvc.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Optimization.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Providers.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Razor.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.Deployment.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.dll
+E:\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.Razor.dll
+E:\Scan\DocumentService\DocumentService\bin\WebGrease.dll
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.Shell.dll
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.dll
+E:\Scan\DocumentService\DocumentService\bin\DocumentModel.pdb
+E:\Scan\DocumentService\DocumentService\bin\FluentNHibernate.xml
+E:\Scan\DocumentService\DocumentService\bin\HIS.DAL.Document.pdb
+E:\Scan\DocumentService\DocumentService\bin\HIS.DAL.DocumentService.pdb
+E:\Scan\DocumentService\DocumentService\bin\Iesi.Collections.xml
+E:\Scan\DocumentService\DocumentService\bin\NHibernate.xml
+E:\Scan\DocumentService\DocumentService\bin\EntityFramework.xml
+E:\Scan\DocumentService\DocumentService\bin\Newtonsoft.Json.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Net.Http.Formatting.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Helpers.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Http.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Http.WebHost.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Mvc.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Razor.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.Deployment.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.Razor.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Http.Tracing.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Web.Http.OData.xml
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.Data.Edm.xml
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.Data.OData.xml
+E:\Scan\DocumentService\DocumentService\bin\System.Spatial.xml
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.Shell.pdb
+E:\Scan\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.pdb
+E:\Scan\DocumentService\DocumentService\bin\de\Microsoft.Data.Edm.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\es\Microsoft.Data.Edm.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\fr\Microsoft.Data.Edm.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\it\Microsoft.Data.Edm.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\ja\Microsoft.Data.Edm.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\ko\Microsoft.Data.Edm.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\ru\Microsoft.Data.Edm.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\zh-Hans\Microsoft.Data.Edm.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\zh-Hant\Microsoft.Data.Edm.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\de\Microsoft.Data.OData.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\es\Microsoft.Data.OData.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\fr\Microsoft.Data.OData.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\it\Microsoft.Data.OData.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\ja\Microsoft.Data.OData.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\ko\Microsoft.Data.OData.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\ru\Microsoft.Data.OData.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\zh-Hans\Microsoft.Data.OData.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\zh-Hant\Microsoft.Data.OData.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\de\System.Spatial.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\es\System.Spatial.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\fr\System.Spatial.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\it\System.Spatial.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\ja\System.Spatial.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\ko\System.Spatial.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\ru\System.Spatial.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\zh-Hans\System.Spatial.resources.dll
+E:\Scan\DocumentService\DocumentService\bin\zh-Hant\System.Spatial.resources.dll
+E:\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.csprojResolveAssemblyReference.cache
+E:\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.Properties.Resources.resources
+E:\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.csproj.GenerateResource.Cache
+E:\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.dll
+E:\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.pdb
+C:\Projects\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.Properties.Resources.resources
+C:\Projects\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.csproj.GenerateResource.Cache
+C:\Projects\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.csprojResolveAssemblyReference.cache
+C:\Projects\Scan\DocumentService\DocumentService\bin\DocumentService.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\DocumentService.pdb
+C:\Projects\Scan\DocumentService\DocumentService\bin\Antlr3.Runtime.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\DocumentModel.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\EntityFramework.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\FluentNHibernate.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\HIS.DAL.Document.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\HIS.DAL.DocumentService.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\Iesi.Collections.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\log4net.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.Data.Edm.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.Data.OData.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.Web.Infrastructure.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.Web.Mvc.FixedDisplayModes.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\Newtonsoft.Json.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\NHibernate.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\PdfSharp.Charting.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\PdfSharp.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Spatial.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Helpers.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Http.OData.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Http.Tracing.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Mvc.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Optimization.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Providers.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Razor.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.Deployment.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.Razor.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\WebGrease.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.Shell.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\DocumentModel.pdb
+C:\Projects\Scan\DocumentService\DocumentService\bin\FluentNHibernate.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\HIS.DAL.Document.pdb
+C:\Projects\Scan\DocumentService\DocumentService\bin\HIS.DAL.DocumentService.pdb
+C:\Projects\Scan\DocumentService\DocumentService\bin\Iesi.Collections.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\log4net.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\NHibernate.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\PdfSharp.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\PdfSharp.Charting.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\EntityFramework.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\Newtonsoft.Json.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Helpers.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Mvc.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Razor.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.Deployment.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.WebPages.Razor.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Http.Tracing.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Web.Http.OData.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.Data.Edm.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.Data.OData.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\System.Spatial.xml
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.Shell.pdb
+C:\Projects\Scan\DocumentService\DocumentService\bin\Microsoft.WindowsAPICodePack.pdb
+C:\Projects\Scan\DocumentService\DocumentService\bin\de\PdfSharp.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\de\PdfSharp.Charting.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\de\Microsoft.Data.Edm.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\es\Microsoft.Data.Edm.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\fr\Microsoft.Data.Edm.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\it\Microsoft.Data.Edm.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\ja\Microsoft.Data.Edm.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\ko\Microsoft.Data.Edm.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\ru\Microsoft.Data.Edm.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\zh-Hans\Microsoft.Data.Edm.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\zh-Hant\Microsoft.Data.Edm.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\de\Microsoft.Data.OData.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\es\Microsoft.Data.OData.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\fr\Microsoft.Data.OData.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\it\Microsoft.Data.OData.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\ja\Microsoft.Data.OData.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\ko\Microsoft.Data.OData.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\ru\Microsoft.Data.OData.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\zh-Hans\Microsoft.Data.OData.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\zh-Hant\Microsoft.Data.OData.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\de\System.Spatial.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\es\System.Spatial.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\fr\System.Spatial.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\it\System.Spatial.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\ja\System.Spatial.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\ko\System.Spatial.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\ru\System.Spatial.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\zh-Hans\System.Spatial.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\bin\zh-Hant\System.Spatial.resources.dll
+C:\Projects\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.dll
+C:\Projects\Scan\DocumentService\DocumentService\obj\Debug\DocumentService.pdb
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentService\obj\Debug\DocumentService.csproj.App.config
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentService\obj\Debug\DocumentService.csprojResolveAssemblyReference.cache
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentService\obj\Debug\DocumentService.Properties.Resources.resources
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentService\obj\Debug\DocumentService.csproj.GenerateResource.Cache

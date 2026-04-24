@@ -1,0 +1,161 @@
+object ShowIPDCashFrm: TShowIPDCashFrm
+  Left = 230
+  Top = 241
+  AlphaBlend = True
+  AlphaBlendValue = 220
+  BorderStyle = bsNone
+  Caption = 'ShowIPDCashFrm'
+  ClientHeight = 154
+  ClientWidth = 746
+  Color = clBlack
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  FormStyle = fsStayOnTop
+  OldCreateOrder = False
+  Scaled = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object led_play1: TRzLEDDisplay
+    Left = 388
+    Top = 21
+    Width = 342
+    Height = 33
+    BorderOuter = fsFlat
+    Alignment = taRightJustify
+    Caption = '0.00'
+    SegOnColor = clRed
+    SegOffColor = 83
+  end
+  object led_play2: TRzLEDDisplay
+    Left = 388
+    Top = 61
+    Width = 342
+    Height = 33
+    BorderOuter = fsFlat
+    Alignment = taRightJustify
+    Caption = '0.00'
+  end
+  object led_play3: TRzLEDDisplay
+    Left = 388
+    Top = 102
+    Width = 342
+    Height = 33
+    BorderOuter = fsFlat
+    Alignment = taRightJustify
+    Caption = '0.00'
+  end
+  object Label1: TLabel
+    Left = 302
+    Top = 14
+    Width = 72
+    Height = 43
+    Alignment = taRightJustify
+    Caption = #3618#3629#3604#3619#3623#3617
+    Font.Charset = THAI_CHARSET
+    Font.Color = clWhite
+    Font.Height = -32
+    Font.Name = 'Angsana New'
+    Font.Style = []
+    ParentFont = False
+  end
+  object Label2: TLabel
+    Left = 292
+    Top = 54
+    Width = 82
+    Height = 43
+    Alignment = taRightJustify
+    Caption = #3618#3629#3604#3607#3637#3656#3592#3656#3634#3618
+    Font.Charset = THAI_CHARSET
+    Font.Color = clWhite
+    Font.Height = -32
+    Font.Name = 'Angsana New'
+    Font.Style = []
+    ParentFont = False
+  end
+  object Label3: TLabel
+    Left = 304
+    Top = 95
+    Width = 72
+    Height = 43
+    Alignment = taRightJustify
+    Caption = #3648#3591#3636#3609#3607#3629#3609
+    Font.Charset = THAI_CHARSET
+    Font.Color = clWhite
+    Font.Height = -32
+    Font.Name = 'Angsana New'
+    Font.Style = []
+    ParentFont = False
+  end
+  object siLang1: TsiLang
+    Version = '6.0.2'
+    StringsTypes.Strings = (
+      'TIB_STRINGLIST'
+      'TSTRINGLIST')
+    NumOfLanguages = 2
+    LangDispatcher = dm_master.siLangDispatcher1
+    LangDelim = 1
+    LangNames.Strings = (
+      'Thai'
+      'English')
+    Language = 'Thai'
+    ExcludedProperties.Strings = (
+      'Category'
+      'SecondaryShortCuts'
+      'HelpKeyword'
+      'InitialDir'
+      'HelpKeyword'
+      'ActivePage'
+      'ImeName'
+      'DefaultExt'
+      'FileName'
+      'FieldName'
+      'PickList'
+      'DisplayFormat'
+      'EditMask'
+      'KeyList'
+      'LookupDisplayFields'
+      'DropDownSpecRow'
+      'TableName'
+      'DatabaseName'
+      'IndexName'
+      'MasterFields')
+    Left = 440
+    Top = 56
+    TranslationData = {
+      737443617074696F6E730D0A5453686F774950444361736846726D0153686F77
+      4950444361736846726D0153686F774950444361736846726D010D0A4C616265
+      6C3101C2CDB4C3C7C101546F74616C20416D6F756E74206F66205061796D656E
+      74010D0A4C6162656C3201C2CDB4B7D5E8A8E8D2C201447565205061796D656E
+      74010D0A4C6162656C3301E0A7D4B9B7CDB90143617368204368616E6765010D
+      0A6C65645F706C61793101302E303001010D0A6C65645F706C61793201302E30
+      3001010D0A6C65645F706C61793301302E303001010D0A737448696E74730D0A
+      5453686F774950444361736846726D01010D0A6C65645F706C61793101010D0A
+      6C65645F706C61793201010D0A6C65645F706C61793301010D0A4C6162656C31
+      01010D0A4C6162656C3201010D0A4C6162656C3301010D0A7374446973706C61
+      794C6162656C730D0A7374466F6E74730D0A5453686F77495044436173684672
+      6D014D532053616E73205365726966014D532053616E732053657269660D0A4C
+      6162656C3101416E6773616E61204E6577015461686F6D610D0A4C6162656C32
+      01416E6773616E61204E6577015461686F6D610D0A4C6162656C3301416E6773
+      616E61204E6577015461686F6D610D0A73744D756C74694C696E65730D0A7374
+      446C677343617074696F6E730D0A5761726E696E67015761726E696E6701010D
+      0A4572726F72014572726F7201010D0A496E666F726D6174696F6E01496E666F
+      726D6174696F6E01010D0A436F6E6669726D01436F6E6669726D01010D0A5965
+      73012659657301010D0A4E6F01264E6F01010D0A4F4B014F4B01010D0A43616E
+      63656C0143616E63656C01010D0A41626F7274012641626F727401010D0A5265
+      7472790126526574727901010D0A49676E6F7265012649676E6F726501010D0A
+      416C6C0126416C6C01010D0A4E6F20546F20416C6C014E266F20746F20416C6C
+      01010D0A59657320546F20416C6C0159657320746F2026416C6C01010D0A4865
+      6C70012648656C7001010D0A7374537472696E67730D0A73744F746865725374
+      72696E67730D0A5453686F774950444361736846726D2E48656C7046696C6501
+      010D0A73744C6F63616C65730D0A7374436F6C6C656374696F6E730D0A737443
+      686172536574730D0A5453686F774950444361736846726D0144454641554C54
+      5F434841525345540144454641554C545F434841525345540D0A4C6162656C31
+      01544841495F434841525345540144454641554C545F434841525345540D0A4C
+      6162656C3201544841495F434841525345540144454641554C545F4348415253
+      45540D0A4C6162656C3301544841495F434841525345540144454641554C545F
+      434841525345540D0A}
+  end
+end

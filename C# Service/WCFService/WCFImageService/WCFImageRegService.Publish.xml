@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<publishData>
+  <publishProfile publishUrl="ftp://192.168.200.77/WCFServices" deleteExistingFiles="False" ftpAnonymousLogin="False" ftpPassiveMode="True" msdeploySite="" msdeploySiteID="" msdeployRemoteSitePhysicalPath="" msdeployAllowUntrustedCertificate="False" msdeploySkipExtraFilesOnServer="True" msdeployMarkAsApp="False" profileName="Profile1" publishMethod="FTP" replaceMatchingFiles="True" userName="administrator" savePWD="True" userPWD="AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAATbZvxfwUKE6t5CWdUYu6bAAAAAACAAAAAAADZgAAqAAAABAAAABdl2+GcZk6H+0+aCF3tJEeAAAAAASAAACgAAAAEAAAADTFUkSxU5P9ctt/e8cU/SQQAAAAed7tkWT7ZXvkL7aijejxqBQAAAC+6OTi8ISg3zpNweiXjoj5uz31sw==" SelectedForPublish="True">
+    <file relUrl="bin/WCFImageRegService.dll" publishTime="03/29/2012 16:33:10" />
+    <file relUrl="bin/WCFImageRegService.pdb" publishTime="03/29/2012 16:33:04" />
+    <file relUrl="ImageRegService.svc" publishTime="03/28/2012 14:50:42" />
+    <file relUrl="Web.config" publishTime="03/28/2012 14:51:48" />
+  </publishProfile>
+</publishData>

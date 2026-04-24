@@ -1,0 +1,109 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{3F0D159E-A24A-47F5-9056-48DB9F972CFB}</ProjectGuid>
+			<MainSource>HISDeposit.dpr</MainSource>
+			<Config Condition="'$(Config)'==''">Debug</Config>
+			<DCC_DCCCompiler>DCC32</DCC_DCCCompiler>
+			<ProjectVersion>12.0</ProjectVersion>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+			<Base>true</Base>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_1)'!=''">
+			<Cfg_1>true</Cfg_1>
+			<CfgParent>Base</CfgParent>
+			<Base>true</Base>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_2)'!=''">
+			<Cfg_2>true</Cfg_2>
+			<CfgParent>Base</CfgParent>
+			<Base>true</Base>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Base)'!=''">
+			<DCC_DependencyCheckOutputName>HISDeposit.dll</DCC_DependencyCheckOutputName>
+			<GenDll>true</GenDll>
+			<DCC_ImageBase>00400000</DCC_ImageBase>
+			<DCC_UsePackage>vclx;vcl;vclimg;dbrtl;Rave77VCL;bdertl;rtl;vclactnband;xmlrtl;vcldb;vcldbx;vcltouch;dsnap;dsnapcon;TeeUI;TeeDB;Tee;vclib;ibxpress;adortl;IndyCore;IndySystem;IndyProtocols;inet;intrawebdb_100_140;Intraweb_100_140;VclSmp;vclie;websnap;webdsnap;inetdb;inetdbbde;inetdbxpress;soaprtl;vclribbon;dbexpress;DbxCommonDriver;DataSnapIndy10ServerTransport;DataSnapProviderClient;DbxClientDriver;DataSnapServer;DBXInterBaseDriver;DBXMySQLDriver;dbxcds;DBXFirebirdDriver;DBXSybaseASEDriver;DBXSybaseASADriver;DBXOracleDriver;DBXMSSQLDriver;DBXInformixDriver;DBXDb2Driver;dxCoreD14;cxLibraryD14;dxmdsD14;dxDockingD14;cxEditorsD14;cxExtEditorsD14;dxLayoutControlcxEditAdaptersD14;dxLayoutControlD14;dxsbD14;dxComnD14;cxPageControlD14;dxNavBarD14;cxGridD14;cxPivotGridD14;cxPivotGridChartD14;cxPivotGridOLAPD14;cxSchedulerD14;cxSchedulerGridD14;dxFlowChartD14;dxorgcD14;dxdborD14;cxVerticalGridD14;cxSpreadSheetD14;dxBarD14;cxBarEditItemD14;dxRibbonD14;dxBarExtItemsD14;dxBarExtDBItemsD14;dxBarDBNavD14;dxdbtrD14;dxtrmdD14;cxTreeListD14;cxTreeListdxBarPopupMenuD14;dxPSCoreD14;dxPSLnksD14;vclshlctrls;dxPScxCommonD14;dxPScxExtCommonD14;dxPSTeeChartD14;dxPsPrVwAdvD14;dxPSdxOCLnkD14;dxPSdxLCLnkD14;dxPSdxFCLnkD14;dxPSdxDBTVLnkD14;dxPSdxDBOCLnkD14;dxPSDBTeeChartD14;dxPScxSSLnkD14;dxPScxScheduler3LnkD14;dxPScxPivotGrid2LnkD14;dxPScxPCProdD14;dxPScxGrid6LnkD14;dxPScxVGridLnkD14;dxPScxTL5LnkD14;dxSkinXmas2008BlueD14;dxSkinsCoreD14;dxSkinValentineD14;dxSkinStardustD14;dxSkinSilverD14;dxSkinsdxRibbonPainterD14;dxSkinsdxNavBar2PainterD14;dxSkinsdxLCPainterD14;dxSkinsdxDLPainterD14;dxSkinsdxBarPainterD14;dxSkinscxScheduler3PainterD14;dxSkinscxPCPainterD14;dxSkinOffice2007SilverD14;dxSkinOffice2007PinkD14;dxSkinOffice2007GreenD14;dxSkinOffice2007BlueD14;dxSkinOffice2007BlackD14;dxSkinMoneyTwinsD14;dxSkinMcSkinD14;dxSkinLondonLiquidSkyD14;dxSkinLiquidSkyD14;dxSkinLilianD14;dxSkiniMaginaryD14;dxSkinGlassOceansD14;dxSkinCoffeeD14;dxSkinSummer2008D14;dxSkinCaramelD14;dxSkinBlueD14;dxSkinBlackD14;dxSkinDarkSideD14;dxSkinPumpkinD14;dxSkinSpringTimeD14;dxSkinDarkRoomD14;dxSkinFoggyD14;dxSkinSevenD14;dxSkinSharpD14;dcldxSkinsCoreD14;dxSpellCheckerD14;tmsd2010;tmswizd2010;RaizeComponentsVcl;RaizeComponentsVclDb;dclRBE1214;rbCIDE1214;rbIDE1214;rbRCL1214;rbBDE1214;rbUSERDesign1214;rbUSER1214;rbDIDE1214;rbDAD1214;dclRBBDE1214;rbDBDE1214;rbDB1214;dclRBADO1214;rbADO1214;dclRBDBE1214;rbDBE1214;dclRBIBE1214;rbIBE1214;rbRIDE1214;rbRAP1214;rbTCUI1214;rbTC1214;TsiLang_2010r;DSPackR;DirectX9_140;tmsexd2010;tmsxlsd2010;dxThemeD14;dxGDIPlusD14;cxDataD14;HISKHS</DCC_UsePackage>
+			<DCC_UnitAlias>WinTypes=Windows;WinProcs=Windows;DbiTypes=BDE;DbiProcs=BDE;DbiErrs=BDE;WinTypes=Windows;WinProcs=Windows;$(DCC_UnitAlias)</DCC_UnitAlias>
+			<DCC_Platform>x86</DCC_Platform>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Cfg_1)'!=''">
+			<DCC_LocalDebugSymbols>false</DCC_LocalDebugSymbols>
+			<DCC_Define>RELEASE;$(DCC_Define)</DCC_Define>
+			<DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+			<DCC_DebugInformation>false</DCC_DebugInformation>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Cfg_2)'!=''">
+			<DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+		</PropertyGroup>
+		<ItemGroup>
+			<DelphiCompile Include="HISDeposit.dpr">
+				<MainSource>MainSource</MainSource>
+			</DelphiCompile>
+			<DCCReference Include="DepositUnit.pas">
+				<Form>DepositFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\..\KHS Common\CommonKHS.pas"/>
+			<DCCReference Include="..\..\KHS Common\CommonDll.pas"/>
+			<DCCReference Include="..\..\Print Report\dmPrintUnit.pas">
+				<Form>dm_prinserver</Form>
+				<DesignClass>TDataModule</DesignClass>
+			</DCCReference>
+			<BuildConfiguration Include="Base">
+				<Key>Base</Key>
+			</BuildConfiguration>
+			<BuildConfiguration Include="Release">
+				<Key>Cfg_1</Key>
+				<CfgParent>Base</CfgParent>
+			</BuildConfiguration>
+			<BuildConfiguration Include="Debug">
+				<Key>Cfg_2</Key>
+				<CfgParent>Base</CfgParent>
+			</BuildConfiguration>
+		</ItemGroup>
+		<Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+		<ProjectExtensions>
+			<Borland.Personality>Delphi.Personality.12</Borland.Personality>
+			<Borland.ProjectType>VCLApplication</Borland.ProjectType>
+			<BorlandProject>
+				<Delphi.Personality>
+					<Source>
+						<Source Name="MainSource">HISDeposit.dpr</Source>
+					</Source>
+					<Parameters>
+						<Parameters Name="UseLauncher">False</Parameters>
+						<Parameters Name="LoadAllSymbols">True</Parameters>
+						<Parameters Name="LoadUnspecifiedSymbols">False</Parameters>
+					</Parameters>
+					<VersionInfo>
+						<VersionInfo Name="IncludeVerInfo">True</VersionInfo>
+						<VersionInfo Name="AutoIncBuild">False</VersionInfo>
+						<VersionInfo Name="MajorVer">1</VersionInfo>
+						<VersionInfo Name="MinorVer">0</VersionInfo>
+						<VersionInfo Name="Release">0</VersionInfo>
+						<VersionInfo Name="Build">0</VersionInfo>
+						<VersionInfo Name="Debug">False</VersionInfo>
+						<VersionInfo Name="PreRelease">False</VersionInfo>
+						<VersionInfo Name="Special">False</VersionInfo>
+						<VersionInfo Name="Private">False</VersionInfo>
+						<VersionInfo Name="DLL">False</VersionInfo>
+						<VersionInfo Name="Locale">1054</VersionInfo>
+						<VersionInfo Name="CodePage">874</VersionInfo>
+					</VersionInfo>
+					<VersionInfoKeys>
+						<VersionInfoKeys Name="CompanyName"/>
+						<VersionInfoKeys Name="FileDescription"/>
+						<VersionInfoKeys Name="FileVersion">1.0.0.0</VersionInfoKeys>
+						<VersionInfoKeys Name="InternalName"/>
+						<VersionInfoKeys Name="LegalCopyright"/>
+						<VersionInfoKeys Name="LegalTrademarks"/>
+						<VersionInfoKeys Name="OriginalFilename"/>
+						<VersionInfoKeys Name="ProductName"/>
+						<VersionInfoKeys Name="ProductVersion">1.0.0.0</VersionInfoKeys>
+						<VersionInfoKeys Name="Comments"/>
+					</VersionInfoKeys>
+				</Delphi.Personality>
+			</BorlandProject>
+			<ProjectFileVersion>12</ProjectFileVersion>
+		</ProjectExtensions>
+	</Project>

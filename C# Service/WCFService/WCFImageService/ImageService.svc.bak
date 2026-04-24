@@ -1,0 +1,1 @@
+﻿<%@ ServiceHost Language="C#" Debug="true" Service="WCFImageService.Service1" CodeBehind="ImageService.svc.cs" %>

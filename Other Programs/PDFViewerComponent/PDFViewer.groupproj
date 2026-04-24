@@ -1,0 +1,72 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{B2B0ADE4-B88F-44BF-A161-B9F27FAAB496}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="xViewer.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\Test.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="xButtonViewer.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="..\..\..\HISDoctor\HISDoctor.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="xViewer">
+			<MSBuild Projects="xViewer.dproj"/>
+		</Target>
+		<Target Name="xViewer:Clean">
+			<MSBuild Targets="Clean" Projects="xViewer.dproj"/>
+		</Target>
+		<Target Name="xViewer:Make">
+			<MSBuild Targets="Make" Projects="xViewer.dproj"/>
+		</Target>
+		<Target Name="Test">
+			<MSBuild Projects="Test\Test.dproj"/>
+		</Target>
+		<Target Name="Test:Clean">
+			<MSBuild Targets="Clean" Projects="Test\Test.dproj"/>
+		</Target>
+		<Target Name="Test:Make">
+			<MSBuild Targets="Make" Projects="Test\Test.dproj"/>
+		</Target>
+		<Target Name="xButtonViewer">
+			<MSBuild Projects="xButtonViewer.dproj"/>
+		</Target>
+		<Target Name="xButtonViewer:Clean">
+			<MSBuild Targets="Clean" Projects="xButtonViewer.dproj"/>
+		</Target>
+		<Target Name="xButtonViewer:Make">
+			<MSBuild Targets="Make" Projects="xButtonViewer.dproj"/>
+		</Target>
+		<Target Name="HISDoctor">
+			<MSBuild Projects="..\..\..\HISDoctor\HISDoctor.dproj"/>
+		</Target>
+		<Target Name="HISDoctor:Clean">
+			<MSBuild Targets="Clean" Projects="..\..\..\HISDoctor\HISDoctor.dproj"/>
+		</Target>
+		<Target Name="HISDoctor:Make">
+			<MSBuild Targets="Make" Projects="..\..\..\HISDoctor\HISDoctor.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="xViewer;Test;xButtonViewer;HISDoctor"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="xViewer:Clean;Test:Clean;xButtonViewer:Clean;HISDoctor:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="xViewer:Make;Test:Make;xButtonViewer:Make;HISDoctor:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>

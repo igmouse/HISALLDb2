@@ -1,0 +1,39 @@
+2004002292
+
+2002007431
+
+frmGenSummaryReportUnit
+
+frmGenSummaryReportUnit in '..\Registeration\Forms\frmGenSummaryReportUnit.pas' {frmGenSummaryReport},
+
+
+frmLoadPatientUnit in '..\Registeration\Forms\frmLoadPatientUnit.pas' {frmLoadPatient},
+
+
+
+HN = 2009024836
+
+ID13 = 3900500268700 5110200033174
+
+
+1997035427
+
+
+
+
+30/05/2561
+
+pl_d7
+
+
+Kidny, Stroke
+
+1992010398
+
+1/12/2560
+31/5/2561
+
+summary report
+reg_check_sum_scan.rtm
+reg_check_sum_scan_detail.rtm
+reg_check_sum_scan_detail.rtm

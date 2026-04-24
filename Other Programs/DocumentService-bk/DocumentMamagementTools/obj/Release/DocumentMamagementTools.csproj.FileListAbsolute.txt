@@ -1,0 +1,8 @@
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\bin\Release\DocumentMamagementTools.dll
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\bin\Release\DocumentMamagementTools.pdb
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\bin\Release\DocumentModel.dll
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\bin\Release\IBM.Data.DB2.dll
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\bin\Release\DocumentModel.pdb
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\obj\Release\DocumentMamagementTools.csprojResolveAssemblyReference.cache
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\obj\Release\DocumentMamagementTools.dll
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\obj\Release\DocumentMamagementTools.pdb

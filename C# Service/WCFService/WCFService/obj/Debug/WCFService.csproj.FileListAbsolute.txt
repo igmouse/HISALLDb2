@@ -1,0 +1,8 @@
+c:\documents and settings\chana janpho\my documents\visual studio 2010\Projects\WCFService\WCFService\bin\WCFService.dll
+c:\documents and settings\chana janpho\my documents\visual studio 2010\Projects\WCFService\WCFService\bin\WCFService.pdb
+c:\documents and settings\chana janpho\my documents\visual studio 2010\Projects\WCFService\WCFService\obj\Debug\ResolveAssemblyReference.cache
+c:\documents and settings\chana janpho\my documents\visual studio 2010\Projects\WCFService\WCFService\obj\Debug\WCFService.dll
+c:\documents and settings\chana janpho\my documents\visual studio 2010\Projects\WCFService\WCFService\obj\Debug\WCFService.pdb
+C:\Documents and Settings\Chana Janpho\My Documents\Visual Studio 2010\Projects\WCFService\WCFService\bin\Web.config
+C:\Documents and Settings\Chana Janpho\My Documents\Visual Studio 2010\Projects\WCFService\WCFService\bin\Web.Debug.config
+C:\Documents and Settings\Chana Janpho\My Documents\Visual Studio 2010\Projects\WCFService\WCFService\bin\Web.Release.config

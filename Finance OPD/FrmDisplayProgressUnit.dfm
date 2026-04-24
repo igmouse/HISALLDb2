@@ -1,0 +1,55 @@
+object FrmDisplayProgress: TFrmDisplayProgress
+  Left = 0
+  Top = 0
+  BorderStyle = bsNone
+  Caption = 'FrmDisplayProgress'
+  ClientHeight = 55
+  ClientWidth = 616
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  FormStyle = fsStayOnTop
+  OldCreateOrder = False
+  Position = poScreenCenter
+  PixelsPerInch = 96
+  TextHeight = 13
+  object cxPageControl1: TcxPageControl
+    Left = 0
+    Top = 0
+    Width = 616
+    Height = 55
+    ActivePage = cxTabSheet1
+    Align = alClient
+    HideTabs = True
+    LookAndFeel.Kind = lfOffice11
+    LookAndFeel.NativeStyle = False
+    LookAndFeel.SkinName = 'Office2007Blue'
+    TabOrder = 0
+    ExplicitLeft = 71
+    ExplicitTop = 43
+    ExplicitWidth = 289
+    ExplicitHeight = 193
+    ClientRectBottom = 54
+    ClientRectLeft = 1
+    ClientRectRight = 615
+    ClientRectTop = 1
+    object cxTabSheet1: TcxTabSheet
+      Caption = 'cxTabSheet1'
+      ImageIndex = 0
+      ExplicitLeft = 29
+      ExplicitTop = 10
+      ExplicitWidth = 280
+      ExplicitHeight = 161
+      object pbProgress: TProgressBar
+        Left = 9
+        Top = 9
+        Width = 594
+        Height = 33
+        TabOrder = 0
+      end
+    end
+  end
+end

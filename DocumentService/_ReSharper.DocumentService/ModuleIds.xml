@@ -1,0 +1,7 @@
+<Modules>
+  <Module PersistentId="5EE48195-6C7D-4D0D-8E54-148757EFC4C3" ModuleId="DocumentService" />
+  <Module PersistentId="D5B43906-E4AA-4419-AF56-080938E5B458" ModuleId="HIS.DAL.DocumentService" />
+  <Module PersistentId="3FDDA031-12DE-432C-BDAD-E16EFD457333" ModuleId="DocumentModel" />
+  <Module PersistentId="1EA369D3-C307-4795-9EAB-18AA3B14C18F" ModuleId="DocumentMamagementTools" />
+  <Module PersistentId="884B2489-7CF7-441A-836B-6F68998C7495" ModuleId="HIS.DAL.Document" />
+</Modules>

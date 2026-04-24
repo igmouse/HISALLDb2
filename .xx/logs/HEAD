@@ -1,0 +1,12 @@
+0000000000000000000000000000000000000000 ca4dbc5894591506c352c5825bb63ad72dfddc15 Monton <artdelphi@hotmail.com> 1651110932 +0700	commit (initial): Initial commit
+ca4dbc5894591506c352c5825bb63ad72dfddc15 bfdc4aaed8f9ee925c5ecb19b8eb130a6fc6ca10 Monton <artdelphi@hotmail.com> 1651125033 +0700	commit: test commit
+bfdc4aaed8f9ee925c5ecb19b8eb130a6fc6ca10 bfdc4aaed8f9ee925c5ecb19b8eb130a6fc6ca10 Monton <artdelphi@hotmail.com> 1651127689 +0700	checkout: moving from master to branch-2
+bfdc4aaed8f9ee925c5ecb19b8eb130a6fc6ca10 bfdc4aaed8f9ee925c5ecb19b8eb130a6fc6ca10 Monton <artdelphi@hotmail.com> 1651127853 +0700	checkout: moving from branch-2 to master
+bfdc4aaed8f9ee925c5ecb19b8eb130a6fc6ca10 82d32233ce9bb6ff4115c25045ec9f8e8a76e59d Monton <artdelphi@hotmail.com> 1651225819 +0700	commit: แก้ไข default ต่างชาติ ให้เป็น ไทย
+82d32233ce9bb6ff4115c25045ec9f8e8a76e59d fc0f1adb1f3d2ba9f63deb0d957a6ade4d6c4738 Monton <artdelphi@hotmail.com> 1656295408 +0700	commit: update all hisall
+fc0f1adb1f3d2ba9f63deb0d957a6ade4d6c4738 7ae640ee555a7a03cc13e285bbd3988613deb42e Monton <artdelphi@hotmail.com> 1656295959 +0700	commit (amend): update all hisall
+7ae640ee555a7a03cc13e285bbd3988613deb42e e2136746aff5433e8d5d38cc429a8ad4d2690530 Monton <artdelphi@hotmail.com> 1656326720 +0700	commit: update all ignore file hisall
+e2136746aff5433e8d5d38cc429a8ad4d2690530 bdcb17445765e40ae95a25e497f5753b1848eaa1 Monton <artdelphi@hotmail.com> 1688004583 +0700	commit: source from my-pc
+bdcb17445765e40ae95a25e497f5753b1848eaa1 b2e0b02a9a692a0b99209f1c0e0fb31fd459355a Monton <artdelphi@hotmail.com> 1688119987 +0700	commit: หัวหน้าต้อง approve ก่อนเปลี่ยนสิทธิ์จาก 1 to 3
+b2e0b02a9a692a0b99209f1c0e0fb31fd459355a 97a13be16a5b1145272f0a780eb1052eb23a592c Monton <artdelphi@hotmail.com> 1688623317 +0700	commit: แก้ไขเช็คสิทธิ์ UC แล้วไม่มีวันเกิด
+97a13be16a5b1145272f0a780eb1052eb23a592c c031702476995e644786fda89560f40faf26e08f Monton Sammar <artdelphi@hotmail.com> 1696582766 +0700	commit: upate ส่งเงินเข้า BC

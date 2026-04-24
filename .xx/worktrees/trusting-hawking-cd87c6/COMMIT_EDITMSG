@@ -1,0 +1,11 @@
+เปลี่ยน endpoint เป็น total-visit-asgn และ map field ใหม่
+
+URL: net-ophn-visit-assign -> total-visit-asgn
+JSON field mapping:
+  fnCd      -> fn_cd
+  fnDesthi  -> fn_des   (-> cds_search.fn_desthi)
+  fnOrderby -> fn_orderby
+  totalPay  -> amount   (-> cds_search.total_pay)
+  fnPayCd   -> (ไม่มีใน response ใหม่ ใช้ค่าว่าง)
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>

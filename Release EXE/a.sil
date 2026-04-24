@@ -1,0 +1,72 @@
+[Captions]
+TGetICD910Frm.b_close=ปิด~!@#$Close~!@#$
+TGetICD910Frm.b_close1=ปิด~!@#$Close~!@#$
+TGetICD910Frm.b_refresh=~!@#$~!@#$
+TGetICD910Frm.b_saveall=บันทึกทั้งหมด~!@#$Save~!@#$
+TGetICD910Frm.cxButton1=บันทึกทั้งหมด~!@#$Save~!@#$
+TGetICD910Frm.cxGrid1DBTableView1Column1=วันที่ทำการรักษา~!@#$VN Date~!@#$
+TGetICD910Frm.cxGrid1DBTableView1Column2=รหัสการรักษา~!@#$ICD9 Code~!@#$
+TGetICD910Frm.cxGrid1DBTableView1Column3=การรักษา~!@#$ICD9 CM~!@#$
+TGetICD910Frm.cxGrid1DBTableView1Column4=แพทย์ผู้รักษา~!@#$PN Doctor~!@#$
+TGetICD910Frm.cxGrid1DBTableView1Column5=หมายเหตุ~!@#$Notes~!@#$
+TGetICD910Frm.cxGrid1Level1=~!@#$~!@#$
+TGetICD910Frm.cxGridDBTableView1Column1=รหัส~!@#$Code~!@#$
+TGetICD910Frm.cxGridDBTableView1Column2=โรครอง~!@#$Diagnosis2~!@#$
+TGetICD910Frm.cxGridDBTableView1Column3=การเป็นโรค~!@#$Diagnosis~!@#$
+TGetICD910Frm.cxGridLevel1=~!@#$~!@#$
+TGetICD910Frm.cxTabSheet1=cxTabSheet1~!@#$~!@#$
+TGetICD910Frm.cxTabSheet2=cxTabSheet2~!@#$~!@#$
+TGetICD910Frm.cxTabSheet3=cxTabSheet3~!@#$~!@#$
+TGetICD910Frm.cxTabSheet6=cxTabSheet6~!@#$~!@#$
+TGetICD910Frm.DataSetCancel1=ยกเลิก~!@#$Cancel~!@#$
+TGetICD910Frm.DataSetCancel2=ยกเลิก~!@#$Cancel~!@#$
+TGetICD910Frm.DataSetCancel3=ยกเลิก~!@#$Cancel~!@#$
+TGetICD910Frm.DataSetDelete1=ลบ~!@#$Delete~!@#$
+TGetICD910Frm.DataSetDelete2=ลบ~!@#$Delete~!@#$
+TGetICD910Frm.DataSetDelete3=ลบ~!@#$Delete~!@#$
+TGetICD910Frm.DataSetEdit1=แก้ไข~!@#$Edit~!@#$
+TGetICD910Frm.DataSetEdit2=แก้ไข~!@#$Edit~!@#$
+TGetICD910Frm.DataSetEdit3=แก้ไข~!@#$Edit~!@#$
+TGetICD910Frm.DataSetInsert1=เพิ่ม~!@#$Add~!@#$
+TGetICD910Frm.DataSetInsert2=เพิ่ม~!@#$Add~!@#$
+TGetICD910Frm.DataSetInsert3=เพิ่ม~!@#$Add~!@#$
+TGetICD910Frm.DataSetPost1=บันทึก~!@#$Save~!@#$
+TGetICD910Frm.DataSetPost2=บันทึก~!@#$Save~!@#$
+TGetICD910Frm.DataSetPost3=บันทึก~!@#$Save~!@#$
+TGetICD910Frm.g_asgnDBTableView1Column1=เลขที่ใบยา~!@#$PN No~!@#$
+TGetICD910Frm.g_asgnDBTableView1Column2=วันที่ใบยา~!@#$PN Date~!@#$
+TGetICD910Frm.g_asgnDBTableView1Column3=เลขที่คนไข้ใน~!@#$AN~!@#$
+TGetICD910Frm.g_asgnLevel1=~!@#$~!@#$
+TGetICD910Frm.Label1=HN :~!@#$HN :~!@#$
+TGetICD910Frm.Label10=แพทย์ผู้รักษา :~!@#$PN Dr  :~!@#$
+TGetICD910Frm.Label11=วันที่ทำการรักษา :~!@#$Transaction Date :~!@#$
+TGetICD910Frm.Label12=หมายเหตุ :~!@#$Notes :~!@#$
+TGetICD910Frm.Label13=โรคหลัก~!@#$Ext. Cause 1~!@#$
+TGetICD910Frm.Label14=โรครอง~!@#$Ext. Cause 2~!@#$
+TGetICD910Frm.Label16=AN :~!@#$~!@#$
+TGetICD910Frm.Label2=ชื่อสกุล :~!@#$First Last name :~!@#$
+TGetICD910Frm.Label3=LHN :~!@#$LHN :~!@#$
+TGetICD910Frm.Label4=รหัสโรคหลัก :~!@#$Ext. Cause 1 Code :~!@#$
+TGetICD910Frm.Label5=การเป็นโรค :~!@#$Diagnosis :~!@#$
+TGetICD910Frm.Label6=รหัสโรค :~!@#$ICD-10 code :~!@#$
+TGetICD910Frm.Label7=แพทย์ผู้รักษา :~!@#$PN Dr  :~!@#$
+TGetICD910Frm.Label75=วันที่ :~!@#$Transaction Date :~!@#$
+TGetICD910Frm.Label76=เลขที่ใบยามาพบแพทย์ :~!@#$PN No :~!@#$
+TGetICD910Frm.Label8=วันที่ใบยามาพบแพทย์ :~!@#$PN Date :~!@#$
+TGetICD910Frm.Label9=รหัสการรักษา :~!@#$ICD 9 Code :~!@#$
+TGetICD910Frm.TGetICD910Frm=บันทึก ICD 9, 10~!@#$ICD9, ICD10 Description xxx~!@#$
+TGetICD910Frm.ts_detail=cxTabSheet3~!@#$~!@#$
+TGetICD910Frm.ts_head=ts_head~!@#$~!@#$
+TGetICD910Frm.ts_icd10=บันทึก ICD 10~!@#$ICD10 Description~!@#$
+TGetICD910Frm.ts_icd9=บันทึก ICD 9 CM~!@#$ICD9 CM Description~!@#$
+TGetICD910Frm.ts_icd9s=ts_icd9s~!@#$~!@#$
+TGetICD910Frm.b_post1=asdf~!@#$asdf~!@#$
+TGetICD910Frm.b_post=asdfasdf~!@#$asdfasdf~!@#$
+
+[Language names - for internal use only!]
+Language_1=Thai
+Language_2=English
+
+[OPTIONS]
+DELIMITER=~!@#$
+

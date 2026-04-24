@@ -1,0 +1,907 @@
+object fraOPDReport: TfraOPDReport
+  Left = 0
+  Top = 0
+  Width = 1081
+  Height = 704
+  Align = alClient
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  ParentFont = False
+  TabOrder = 0
+  ExplicitWidth = 451
+  ExplicitHeight = 304
+  object cxButton6: TcxButton
+    Left = 23
+    Top = 54
+    Width = 299
+    Height = 25
+    Action = at_uncomplete
+    TabOrder = 7
+    Visible = False
+  end
+  object b_invoice: TcxButton
+    Left = 135
+    Top = 63
+    Width = 329
+    Height = 25
+    Action = at_total_invoice
+    Caption = '3. '#3619#3634#3618#3591#3634#3609#3585#3634#3619#3629#3629#3585#3651#3610#3648#3626#3619#3655#3592'/Invoice/'#3651#3610#3649#3592#3657#3591#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618
+    TabOrder = 0
+  end
+  object b_doc_type: TcxButton
+    Left = 504
+    Top = 560
+    Width = 299
+    Height = 25
+    Action = al_doc
+    TabOrder = 1
+    Visible = False
+  end
+  object cxButton1: TcxButton
+    Left = 135
+    Top = 37
+    Width = 329
+    Height = 25
+    Action = at_doc_invoice
+    Caption = '2. '#3619#3634#3618#3591#3634#3609#3585#3634#3619#3605#3619#3623#3592#3626#3629#3610#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3586#3629#3591#3588#3609#3652#3586#3657
+    TabOrder = 2
+  end
+  object cxButton2: TcxButton
+    Left = 23
+    Top = 23
+    Width = 299
+    Height = 25
+    Action = at_doc_date
+    TabOrder = 3
+    Visible = False
+  end
+  object cxButton3: TcxButton
+    Left = 135
+    Top = 11
+    Width = 329
+    Height = 25
+    Action = at_doc_date
+    Caption = '1. '#3619#3634#3618#3591#3634#3609#3585#3634#3619#3648#3585#3655#3610#3648#3591#3636#3609#3605#3634#3617#3605#3634#3619#3634#3591#3648#3623#3619'('#3648#3591#3636#3609#3626#3604')'
+    TabOrder = 4
+    Visible = False
+  end
+  object cxButton4: TcxButton
+    Left = 135
+    Top = 89
+    Width = 329
+    Height = 25
+    Action = at_credircard
+    Caption = '4. '#3651#3610#3619#3634#3618#3591#3634#3609#3585#3634#3619#3592#3656#3634#3618#3648#3591#3636#3609#3586#3629#3591' '#3610#3633#3605#3619#3648#3588#3604#3636#3605
+    TabOrder = 5
+  end
+  object cxButton5: TcxButton
+    Left = 135
+    Top = 116
+    Width = 329
+    Height = 25
+    Action = at_fin_deposit
+    Caption = '5. '#3651#3610#3626#3619#3640#3611#3619#3633#3610#3613#3634#3585#3648#3591#3636#3609
+    TabOrder = 6
+  end
+  object cxButton7: TcxButton
+    Left = 135
+    Top = 169
+    Width = 329
+    Height = 24
+    Action = at_finarrear
+    Caption = '7. '#3612#3641#3657#3611#3656#3623#3618' OPD '#3618#3633#3591#3652#3617#3656#3617#3637#3585#3634#3619#3605#3636#3604#3605#3656#3629#3594#3635#3619#3632#3648#3591#3636#3609
+    TabOrder = 8
+  end
+  object cxButton8: TcxButton
+    Left = 491
+    Top = 132
+    Width = 299
+    Height = 24
+    Action = at_pt
+    TabOrder = 9
+    Visible = False
+  end
+  object cxButton9: TcxButton
+    Left = 135
+    Top = 195
+    Width = 329
+    Height = 24
+    Action = at_account_arrear
+    Caption = '8. '#3612#3641#3657#3611#3656#3623#3618' OPD '#3618#3633#3591#3652#3617#3656#3617#3637#3585#3634#3619#3605#3636#3604#3605#3656#3629#3594#3635#3619#3632#3648#3591#3636#3609'('#3610#3633#3597#3594#3637')'
+    TabOrder = 10
+  end
+  object cxButton10: TcxButton
+    Left = 135
+    Top = 221
+    Width = 329
+    Height = 24
+    Action = at_fnipdamt
+    Caption = '9. '#3626#3606#3634#3609#3632#3607#3634#3591#3585#3634#3619#3648#3591#3636#3609#3586#3629#3591#3612#3641#3657#3611#3656#3623#3618#3651#3609
+    TabOrder = 11
+  end
+  object cxButton11: TcxButton
+    Left = 135
+    Top = 142
+    Width = 329
+    Height = 25
+    Action = at_card_deposit
+    Caption = '6. Card '#3648#3591#3636#3609#3613#3634#3585
+    TabOrder = 12
+  end
+  object cxButton12: TcxButton
+    Left = 135
+    Top = 247
+    Width = 329
+    Height = 24
+    Action = at_listdocno
+    Caption = '10. '#3612#3641#3657#3611#3656#3623#3618#3607#3637#3656#3594#3635#3619#3632#3649#3621#3657#3623
+    TabOrder = 13
+  end
+  object b_ipd_nocontact: TcxButton
+    Left = 135
+    Top = 273
+    Width = 329
+    Height = 24
+    Action = at_ipd_account_arrear
+    TabOrder = 14
+  end
+  object bFinOPD_IPD: TcxButton
+    Left = 135
+    Top = 299
+    Width = 329
+    Height = 24
+    Action = atFinOPDIPD
+    Caption = '12. '#3619#3634#3618#3591#3634#3609#3612#3641#3657#3611#3656#3623#3618#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3607#3633#3657#3591#3627#3617#3604#3607#3637#3656#3607#3635#3585#3634#3619#3619#3633#3585#3625#3634
+    TabOrder = 15
+  end
+  object bNHSODetail: TcxButton
+    Left = 135
+    Top = 325
+    Width = 329
+    Height = 24
+    Action = at_NHSODetail
+    Caption = '13. '#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3607#3637#3656#3592#3632#3626#3656#3591#3648#3586#3657#3634' '#3626#3611#3626#3594'.'
+    TabOrder = 16
+  end
+  object bCheckBalance: TcxButton
+    Left = 135
+    Top = 351
+    Width = 329
+    Height = 24
+    Caption = '14. '#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3607#3637#3656#3594#3635#3619#3632#3649#3621#3657#3623#3605#3634#3617#3648#3619#3637#3618#3591#3605#3634#3617#3619#3627#3633#3626' AR'
+    TabOrder = 17
+    OnClick = bCheckBalanceClick
+  end
+  object bCheckNoPayFin: TcxButton
+    Left = 135
+    Top = 377
+    Width = 329
+    Height = 24
+    Caption = '15. '#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3607#3637#3656#3618#3633#3591#3588#3657#3634#3591#3594#3635#3619#3632#3649#3621#3657#3623#3605#3634#3617#3648#3619#3637#3618#3591#3605#3634#3617#3619#3627#3633#3626' AR'
+    TabOrder = 18
+    OnClick = bCheckNoPayFinClick
+  end
+  object bCheckBalanceByDateFIN: TcxButton
+    Left = 135
+    Top = 403
+    Width = 329
+    Height = 24
+    Caption = 
+      '16. '#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3607#3637#3656#3618#3633#3591#3588#3657#3634#3591#3594#3635#3619#3632#3649#3621#3657#3623#3605#3634#3617#3648#3619#3637#3618#3591#3605#3634#3617#3619#3627#3633#3626' AR '#3605#3634#3617#3623#3633#3609#3607#3637#3656#3648#3629#3585#3626 +
+      #3634#3619
+    TabOrder = 19
+    OnClick = bCheckBalanceByDateFINClick
+  end
+  object bFinSummaryByARcode: TcxButton
+    Left = 135
+    Top = 429
+    Width = 329
+    Height = 24
+    Caption = '17. '#3651#3610#3626#3619#3640#3611#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3605#3634#3617#3610#3619#3636#3625#3633#3607' AR'
+    TabOrder = 20
+    OnClick = bFinSummaryByARcodeClick
+  end
+  object bFinSummaryByARcodeSelected: TcxButton
+    Left = 135
+    Top = 455
+    Width = 329
+    Height = 24
+    Caption = '18. '#3651#3610#3626#3619#3640#3611#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3605#3634#3617#3610#3619#3636#3625#3633#3607' AR '#3649#3610#3610#3648#3621#3639#3629#3585
+    TabOrder = 21
+    OnClick = bFinSummaryByARcodeSelectedClick
+  end
+  object bNopayment: TcxButton
+    Left = 135
+    Top = 481
+    Width = 329
+    Height = 24
+    Caption = '19. '#3619#3634#3618#3591#3634#3609#3626#3619#3640#3611#3607#3637#3656#3611#3636#3604#3652#3617#3656#3617#3637#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618
+    TabOrder = 22
+    OnClick = bNopaymentClick
+  end
+  object bSummaryByARcodeSelected: TcxButton
+    Left = 135
+    Top = 507
+    Width = 329
+    Height = 24
+    Caption = '20. '#3651#3610#3626#3619#3640#3611#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3605#3634#3617#3610#3619#3636#3625#3633#3607' AR '#3649#3610#3610#3648#3621#3639#3629#3585'('#3618#3633#3591#3652#3617#3656#3652#3604#3657#3648#3585#3655#3610#3648#3591#3636#3609')'
+    TabOrder = 23
+    OnClick = bSummaryByARcodeSelectedClick
+  end
+  object cxButton13: TcxButton
+    Left = 135
+    Top = 533
+    Width = 329
+    Height = 25
+    Action = at_summary
+    TabOrder = 24
+  end
+  object cxButton14: TcxButton
+    Left = 135
+    Top = 560
+    Width = 329
+    Height = 25
+    Action = at_summery1
+    Caption = '22. '#3619#3634#3618#3591#3634#3609#3621#3641#3585#3627#3609#3637#3657#3588#3656#3634#3591#3594#3635#3619#3632#3649#3610#3610#3621#3632#3648#3629#3637#3618#3604
+    TabOrder = 25
+  end
+  object bDrugExcept: TcxButton
+    Left = 491
+    Top = 37
+    Width = 329
+    Height = 25
+    Action = at_drugexcept
+    TabOrder = 26
+  end
+  object bDrugExceptMonth: TcxButton
+    Left = 491
+    Top = 63
+    Width = 329
+    Height = 25
+    Action = at_DrugExceptMonth
+    TabOrder = 27
+  end
+  object cxButton15: TcxButton
+    Left = 491
+    Top = 89
+    Width = 329
+    Height = 25
+    Action = at_DrugExceptOrderbyDR
+    TabOrder = 28
+  end
+  object cxButton16: TcxButton
+    Left = 491
+    Top = 116
+    Width = 329
+    Height = 25
+    Action = at_summary_ipd
+    TabOrder = 29
+  end
+  object cxButton17: TcxButton
+    Left = 491
+    Top = 142
+    Width = 329
+    Height = 25
+    Action = at_drugexcept_depart
+    TabOrder = 30
+  end
+  object cxButton18: TcxButton
+    Left = 490
+    Top = 168
+    Width = 329
+    Height = 25
+    Action = at_drugexcept_doctor
+    TabOrder = 31
+  end
+  object cxButton19: TcxButton
+    Left = 490
+    Top = 194
+    Width = 330
+    Height = 25
+    Action = at_reprint
+    TabOrder = 32
+  end
+  object cxButton20: TcxButton
+    Left = 490
+    Top = 220
+    Width = 329
+    Height = 25
+    Action = at_summery_ipd_journie
+    TabOrder = 33
+  end
+  object cxButton21: TcxButton
+    Left = 490
+    Top = 246
+    Width = 329
+    Height = 25
+    Caption = '31. Summary Detail Reports'
+    TabOrder = 34
+    OnClick = cxButton21Click
+  end
+  object bt_Summary_Service_Reports: TcxButton
+    Left = 491
+    Top = 272
+    Width = 329
+    Height = 25
+    Caption = '32. Summary Service Reports'
+    TabOrder = 35
+    OnClick = bt_Summary_Service_ReportsClick
+  end
+  object b_Summary_Finnace_Reports: TcxButton
+    Left = 491
+    Top = 298
+    Width = 329
+    Height = 25
+    Caption = '33. Summary Finnace Reports'
+    TabOrder = 36
+    OnClick = b_Summary_Finnace_ReportsClick
+  end
+  object b_doctorfreeOPD_Reports: TcxButton
+    Left = 491
+    Top = 324
+    Width = 329
+    Height = 25
+    Caption = '34.'#3619#3634#3618#3591#3634#3609#3588#3656#3634#3649#3614#3607#3618#3660' OPD'
+    TabOrder = 37
+    OnClick = b_doctorfreeOPD_ReportsClick
+  end
+  object b_doctorfreeIPD_Reports: TcxButton
+    Left = 491
+    Top = 350
+    Width = 329
+    Height = 25
+    Caption = '35.'#3619#3634#3618#3591#3634#3609#3588#3656#3634#3649#3614#3607#3618#3660' IPD'
+    TabOrder = 38
+    OnClick = b_doctorfreeIPD_ReportsClick
+  end
+  object cxButton22: TcxButton
+    Left = 491
+    Top = 376
+    Width = 329
+    Height = 25
+    Caption = '36. Summary Service Reports '#3648#3619#3637#3618#3591#3605#3634#3617#3651#3610#3648#3610#3655#3604#3648#3605#3621#3655#3604
+    TabOrder = 39
+    OnClick = cxButton22Click
+  end
+  object cxButton23: TcxButton
+    Left = 491
+    Top = 402
+    Width = 329
+    Height = 24
+    Action = at_ipd_finnotclose
+    Caption = '37. '#3585#3634#3619#3648#3591#3636#3609#3651#3609#3618#3633#3591#3652#3617#3656#3611#3636#3604#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618
+    TabOrder = 40
+  end
+  object cxButton24: TcxButton
+    Left = 491
+    Top = 427
+    Width = 329
+    Height = 24
+    Action = at_ipd_fin_check_sts
+    TabOrder = 41
+  end
+  object cxButton25: TcxButton
+    Left = 491
+    Top = 454
+    Width = 329
+    Height = 24
+    Action = at_Fin_Ipd_R39
+    TabOrder = 42
+  end
+  object cxButton26: TcxButton
+    Left = 491
+    Top = 480
+    Width = 329
+    Height = 24
+    Action = at_Fin_Ipd_R40
+    TabOrder = 43
+  end
+  object cxButton27: TcxButton
+    Left = 491
+    Top = 506
+    Width = 329
+    Height = 24
+    Action = at_Fin_Ipd_R41
+    TabOrder = 44
+  end
+  object b_42: TcxButton
+    Left = 491
+    Top = 532
+    Width = 329
+    Height = 24
+    Action = at_Fin_opd_R42
+    TabOrder = 45
+  end
+  object b_documentreport: TcxButton
+    Left = 491
+    Top = 562
+    Width = 329
+    Height = 24
+    Action = at_documentreport
+    TabOrder = 46
+  end
+  object b_reporttimefinance: TcxButton
+    Left = 491
+    Top = 590
+    Width = 329
+    Height = 24
+    Action = at_timefinance
+    TabOrder = 47
+  end
+  object al_finopd: TActionList
+    State = asSuspended
+    Left = 31
+    Top = 265
+    object at_total_invoice: TAction
+      Caption = #3619#3634#3618#3591#3634#3609#3585#3634#3619#3629#3629#3585#3651#3610#3648#3626#3619#3655#3592'/Invoice/'#3651#3610#3649#3592#3657#3591#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618
+      ShortCut = 16433
+      OnExecute = at_total_invoiceExecute
+    end
+    object al_doc: TAction
+      Caption = #3619#3634#3618#3591#3634#3609#3585#3634#3619#3629#3629#3585#3648#3629#3585#3626#3634#3619#3585#3634#3619#3648#3591#3636#3609
+      OnExecute = al_docExecute
+    end
+    object at_doc_invoice: TAction
+      Caption = #3619#3634#3618#3591#3634#3609#3585#3634#3619#3605#3619#3623#3592#3626#3629#3610#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3586#3629#3591#3588#3609#3652#3586#3657
+      OnExecute = at_doc_invoiceExecute
+    end
+    object at_doc_date: TAction
+      Caption = #3619#3634#3618#3591#3634#3609#3585#3634#3619#3648#3585#3655#3610#3648#3591#3636#3609#3605#3634#3617#3605#3634#3619#3634#3591#3648#3623#3619'('#3648#3591#3636#3609#3626#3604')'
+      OnExecute = at_doc_dateExecute
+    end
+    object at_credircard: TAction
+      Caption = #3651#3610#3619#3634#3618#3591#3634#3609#3585#3634#3619#3592#3656#3634#3618#3648#3591#3636#3609#3586#3629#3591' '#3610#3633#3605#3619#3648#3588#3604#3636#3605
+      OnExecute = at_credircardExecute
+    end
+    object at_fin_deposit: TAction
+      Caption = #3651#3610#3626#3619#3640#3611#3619#3633#3610#3613#3634#3585#3648#3591#3636#3609
+      OnExecute = at_fin_depositExecute
+    end
+    object at_uncomplete: TAction
+      Caption = #3619#3634#3618#3591#3634#3609#3612#3641#3657#3611#3656#3623#3618#3607#3637#3656#3618#3633#3591#3652#3617#3656#3652#3604#3657#3611#3636#3604#3651#3610#3618#3634
+      OnExecute = at_uncompleteExecute
+    end
+    object at_finarrear: TAction
+      Caption = #3612#3641#3657#3611#3656#3623#3618#3618#3633#3591#3652#3617#3656#3617#3637#3585#3634#3619#3605#3636#3604#3605#3656#3629#3594#3635#3619#3632#3648#3591#3636#3609
+      OnExecute = at_finarrearExecute
+    end
+    object at_pt: TAction
+      Caption = 'Daily '#3612#3641#3657#3629#3635#3609#3623#3618#3585#3634#3619
+      OnExecute = at_ptExecute
+    end
+    object at_account_arrear: TAction
+      Caption = #3612#3641#3657#3611#3656#3623#3618#3618#3633#3591#3652#3617#3656#3617#3637#3585#3634#3619#3605#3636#3604#3605#3656#3629#3594#3635#3619#3632#3648#3591#3636#3609'('#3610#3633#3597#3594#3637')'
+      OnExecute = at_account_arrearExecute
+    end
+    object at_fnipdamt: TAction
+      Caption = #3626#3606#3634#3609#3632#3607#3634#3591#3585#3634#3619#3648#3591#3636#3609#3586#3629#3591#3612#3641#3657#3611#3656#3623#3618#3651#3609
+      OnExecute = at_fnipdamtExecute
+    end
+    object at_card_deposit: TAction
+      Caption = 'Card '#3648#3591#3636#3609#3613#3634#3585
+      OnExecute = at_card_depositExecute
+    end
+    object at_listdocno: TAction
+      Caption = #3612#3641#3657#3611#3656#3623#3618#3607#3637#3656#3594#3635#3619#3632#3649#3621#3657#3623
+      OnExecute = at_listdocnoExecute
+    end
+    object atFinOPDIPD: TAction
+      Caption = #3619#3634#3618#3591#3634#3609#3612#3641#3657#3611#3656#3623#3618#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3607#3633#3657#3591#3627#3617#3604#3607#3637#3656#3607#3635#3585#3634#3619#3619#3633#3585#3625#3634
+      OnExecute = atFinOPDIPDExecute
+    end
+    object at_NHSODetail: TAction
+      Caption = 'at_NHSODetail'
+      OnExecute = at_NHSODetailExecute
+    end
+    object at_ipd_account_arrear: TAction
+      Caption = '11. '#3612#3641#3657#3611#3656#3623#3618' IPD '#3618#3633#3591#3652#3617#3656#3617#3637#3585#3634#3619#3605#3636#3604#3605#3656#3629#3594#3635#3619#3632#3648#3591#3636#3609'('#3610#3633#3597#3594#3637')'
+      OnExecute = at_ipd_account_arrearExecute
+    end
+    object at_summary: TAction
+      Caption = '21. '#3619#3634#3618#3591#3634#3609#3621#3641#3585#3627#3609#3637#3657#3588#3656#3634#3591#3594#3635#3619#3632#3649#3610#3610#3626#3619#3640#3611
+      OnExecute = at_summaryExecute
+    end
+    object at_summery1: TAction
+      Caption = '22. Summary detail Reports('#3650#3619#3591#3648#3619#3637#3618#3609')'
+      OnExecute = at_summery1Execute
+    end
+    object at_drugexcept: TAction
+      Caption = '23. '#3619#3634#3618#3591#3634#3609#3618#3634#3609#3629#3585#3610#3633#3597#3594#3637#3618#3634#3627#3621#3633#3585'(UC)'
+      OnExecute = at_drugexceptExecute
+    end
+    object at_DrugExceptMonth: TAction
+      Caption = '24. '#3619#3634#3618#3591#3634#3609#3618#3634#3609#3629#3585#3610#3633#3597#3594#3637#3618#3634#3627#3621#3633#3585#3648#3611#3655#3609#3619#3634#3618#3648#3604#3639#3629#3609'(UC)'
+      OnExecute = at_DrugExceptMonthExecute
+    end
+    object at_DrugExceptOrderbyDR: TAction
+      Caption = '25. '#3619#3634#3618#3591#3634#3609#3618#3634#3609#3629#3585#3610#3633#3597#3594#3637#3618#3634#3627#3621#3633#3585#3605#3634#3617#3649#3614#3607#3618#3660'(UC)'
+      OnExecute = at_DrugExceptOrderbyDRExecute
+    end
+    object at_summary_ipd: TAction
+      Caption = '26. Summary Reports'
+      OnExecute = at_summary_ipdExecute
+    end
+    object at_drugexcept_depart: TAction
+      Caption = '27. '#3619#3634#3618#3591#3634#3609#3618#3634#3609#3629#3585#3610#3633#3597#3594#3637#3618#3634#3627#3621#3633#3585'(UC) '#3605#3634#3617#3649#3612#3609#3585
+      OnExecute = at_drugexcept_departExecute
+    end
+    object at_drugexcept_doctor: TAction
+      Caption = '28. '#3619#3634#3618#3591#3634#3609#3618#3634#3609#3629#3585#3610#3633#3597#3594#3637#3618#3634#3627#3621#3633#3585'(UC) '#3605#3634#3617#3649#3614#3607#3618#3660
+      OnExecute = at_drugexcept_doctorExecute
+    end
+    object at_reprint: TAction
+      Caption = '29. Reprint'
+      OnExecute = at_reprintExecute
+    end
+    object at_summery_ipd_journie: TAction
+      Caption = '30. Summary Reports for Journie'
+      OnExecute = at_summery_ipd_journieExecute
+    end
+    object at_summery_ipdreport: TAction
+      Caption = 'at_summery_ipdreport'
+    end
+    object at_pay_opdreport: TAction
+      Caption = 'at_pay_opdreport'
+    end
+    object at_pay_ipdreport: TAction
+      Caption = 'at_pay_ipdreport'
+    end
+    object at_ipd_finnotclose: TAction
+      Caption = 'at_ipd_finnotclose'
+      OnExecute = at_ipd_finnotcloseExecute
+    end
+    object at_ipd_fin_check_sts: TAction
+      Caption = '38. '#3619#3634#3618#3591#3634#3609#3585#3634#3619#3605#3619#3623#3592#3626#3629#3610#3626#3606#3634#3609#3632#3607#3634#3591#3585#3634#3619#3648#3591#3636#3609#3612#3641#3657#3611#3656#3623#3618#3651#3609
+      OnExecute = at_ipd_fin_check_stsExecute
+    end
+    object at_Fin_Ipd_R39: TAction
+      Caption = '39. '#3612#3641#3657#3611#3656#3623#3618#3651#3609#3592#3635#3627#3609#3656#3634#3618#3649#3621#3657#3623#3649#3605#3656#3617#3637#3618#3629#3604#3588#3657#3634#3591#3594#3635#3619#3632
+      OnExecute = at_Fin_Ipd_R39Execute
+    end
+    object at_Fin_Ipd_R40: TAction
+      Caption = '40. '#3626#3606#3634#3609#3632#3618#3585#3648#3621#3636#3585#3585#3634#3619#3648#3591#3636#3609#3612#3641#3657#3611#3656#3623#3618#3651#3609
+      OnExecute = at_Fin_Ipd_R40Execute
+    end
+    object at_Fin_Ipd_R41: TAction
+      Caption = '41. '#3588#3656#3634#3651#3594#3657#3592#3656#3634#3618#3592#3634#3585#3585#3634#3619' Key in '#3605#3634#3617#3626#3636#3607#3608#3636#3660
+      OnExecute = at_Fin_Ipd_R41Execute
+    end
+    object at_Fin_opd_R42: TAction
+      Caption = '42. '#3648#3629#3585#3626#3634#3619#3607#3637#3656#3618#3585#3648#3621#3636#3585#3586#3657#3634#3617#3648#3623#3621#3634
+      OnExecute = at_Fin_opd_R42Execute
+    end
+    object at_documentreport: TAction
+      Caption = '43. '#3626#3619#3640#3611#3648#3629#3585#3626#3634#3619#3626#3635#3588#3633#3597
+      OnExecute = at_documentreportExecute
+    end
+    object at_timefinance: TAction
+      Caption = '44. '#3619#3634#3618#3591#3634#3609#3623#3633#3609#3648#3623#3621#3634#3651#3609#3585#3634#3619#3648#3585#3655#3610#3648#3591#3636#3609
+      OnExecute = at_timefinanceExecute
+    end
+  end
+  object cds_update: TClientDataSet
+    Aggregates = <>
+    Params = <>
+    ProviderName = 'dsp_cmd'
+    RemoteServer = dm_master.socket_conn
+    Left = 469
+    Top = 44
+  end
+  object cds_update1: TClientDataSet
+    Aggregates = <>
+    Params = <>
+    ProviderName = 'dsp_cmd'
+    RemoteServer = dm_master.socket_conn
+    Left = 480
+    Top = 91
+  end
+  object siLang1: TsiLang
+    Version = '6.5'
+    StringsTypes.Strings = (
+      'TIB_STRINGLIST'
+      'TSTRINGLIST')
+    NumOfLanguages = 2
+    LangDispatcher = dm_master.siLangDispatcher1
+    LangDelim = 1
+    LangNames.Strings = (
+      'Thai'
+      'English')
+    Language = 'Thai'
+    ExcludedProperties.Strings = (
+      'Category'
+      'SecondaryShortCuts'
+      'HelpKeyword'
+      'InitialDir'
+      'HelpKeyword'
+      'ActivePage'
+      'ImeName'
+      'DefaultExt'
+      'FileName'
+      'FieldName'
+      'PickList'
+      'DisplayFormat'
+      'EditMask'
+      'KeyList'
+      'LookupDisplayFields'
+      'DropDownSpecRow'
+      'TableName'
+      'DatabaseName'
+      'IndexName'
+      'MasterFields')
+    Left = 64
+    Top = 194
+    TranslationData = {
+      73007400430061007000740069006F006E0073005F0055006E00690063006F00
+      640065000D000A00610074005F0074006F00740061006C005F0069006E007600
+      6F006900630065000100230E320E220E070E320E190E010E320E230E2D0E2D0E
+      010E430E1A0E400E2A0E230E470E080E2F0049006E0076006F00690063006500
+      2F00430E1A0E410E080E490E070E040E480E320E430E0A0E490E080E480E320E
+      220E010001000D000A0061006C005F0064006F0063000100230E320E220E070E
+      320E190E010E320E230E2D0E2D0E010E400E2D0E010E2A0E320E230E010E320E
+      230E400E070E340E190E010001000D000A00610074005F0064006F0063005F00
+      69006E0076006F006900630065000100230E320E220E070E320E190E010E320E
+      230E150E230E270E080E2A0E2D0E1A0E040E480E320E430E0A0E490E080E480E
+      320E220E020E2D0E070E040E190E440E020E490E010001000D000A0061007400
+      5F0064006F0063005F0064006100740065000100230E320E220E070E320E190E
+      010E320E230E400E010E470E1A0E400E070E340E190E150E320E210E150E320E
+      230E320E070E400E270E230E2800400E070E340E190E2A0E140E290001000100
+      0D000A00610074005F0063007200650064006900720063006100720064000100
+      430E1A0E230E320E220E070E320E190E010E320E230E080E480E320E220E400E
+      070E340E190E020E2D0E070E20001A0E310E150E230E400E040E140E340E150E
+      010001000D000A00610074005F00660069006E005F006400650070006F007300
+      690074000100430E1A0E2A0E230E380E1B0E230E310E1A0E1D0E320E010E400E
+      070E340E190E010001000D000A00610074005F0075006E0063006F006D007000
+      6C006500740065000100230E320E220E070E320E190E1C0E390E490E1B0E480E
+      270E220E170E350E480E220E310E070E440E210E480E440E140E490E1B0E340E
+      140E430E1A0E220E320E010001000D000A00610074005F00660069006E006100
+      7200720065006100720001001C0E390E490E1B0E480E270E220E220E310E070E
+      440E210E480E210E350E010E320E230E150E340E140E150E480E2D0E0A0E330E
+      230E300E400E070E340E190E010001000D000A00610074005F00700074000100
+      4400610069006C00790020001C0E390E490E2D0E330E190E270E220E010E320E
+      230E010001000D000A00610074005F006100630063006F0075006E0074005F00
+      61007200720065006100720001001C0E390E490E1B0E480E270E220E220E310E
+      070E440E210E480E210E350E010E320E230E150E340E140E150E480E2D0E0A0E
+      330E230E300E400E070E340E190E28001A0E310E0D0E0A0E350E290001000100
+      0D000A00610074005F0066006E0069007000640061006D00740001002A0E160E
+      320E190E300E170E320E070E010E320E230E400E070E340E190E020E2D0E070E
+      1C0E390E490E1B0E480E270E220E430E190E010001000D000A00630078004200
+      7500740074006F006E003700010037002E0020001C0E390E490E1B0E480E270E
+      220E20004F00500044002000220E310E070E440E210E480E210E350E010E320E
+      230E150E340E140E150E480E2D0E0A0E330E230E300E400E070E340E190E0100
+      01000D000A006300780042007500740074006F006E003900010038002E002000
+      1C0E390E490E1B0E480E270E220E20004F00500044002000220E310E070E440E
+      210E480E210E350E010E320E230E150E340E140E150E480E2D0E0A0E330E230E
+      300E400E070E340E190E28001A0E310E0D0E0A0E350E2900010001000D000A00
+      62005F006900700064005F006E006F0063006F006E0074006100630074000100
+      310031002E0020001C0E390E490E1B0E480E270E220E20004900500044002000
+      220E310E070E440E210E480E210E350E010E320E230E150E340E140E150E480E
+      2D0E0A0E330E230E300E400E070E340E190E28001A0E310E0D0E0A0E350E2900
+      010001000D000A00610074005F0063006100720064005F006400650070006F00
+      730069007400010043006100720064002000400E070E340E190E1D0E320E010E
+      010001000D000A00610074005F006C0069007300740064006F0063006E006F00
+      01001C0E390E490E1B0E480E270E220E170E350E480E0A0E330E230E300E410E
+      250E490E270E010001000D000A0061007400460069006E004F00500044004900
+      500044000100230E320E220E070E320E190E1C0E390E490E1B0E480E270E220E
+      040E480E320E430E0A0E490E080E480E320E220E170E310E490E070E2B0E210E
+      140E170E350E480E170E330E010E320E230E230E310E010E290E320E01000100
+      0D000A00610074005F004E00480053004F00440065007400610069006C000100
+      610074005F004E00480053004F00440065007400610069006C00010001000D00
+      0A0062005F0069006E0076006F00690063006500010033002E002000230E320E
+      220E070E320E190E010E320E230E2D0E2D0E010E430E1A0E400E2A0E230E470E
+      080E2F0049006E0076006F006900630065002F00430E1A0E410E080E490E070E
+      040E480E320E430E0A0E490E080E480E320E220E010001000D000A0063007800
+      42007500740074006F006E003100010032002E002000230E320E220E070E320E
+      190E010E320E230E150E230E270E080E2A0E2D0E1A0E040E480E320E430E0A0E
+      490E080E480E320E220E020E2D0E070E040E190E440E020E490E010001000D00
+      0A006300780042007500740074006F006E003300010031002E002000230E320E
+      220E070E320E190E010E320E230E400E010E470E1A0E400E070E340E190E150E
+      320E210E150E320E230E320E070E400E270E230E2800400E070E340E190E2A0E
+      140E2900010001000D000A006300780042007500740074006F006E0034000100
+      34002E002000430E1A0E230E320E220E070E320E190E010E320E230E080E480E
+      320E220E400E070E340E190E020E2D0E070E20001A0E310E150E230E400E040E
+      140E340E150E010001000D000A006300780042007500740074006F006E003500
+      010035002E002000430E1A0E2A0E230E380E1B0E230E310E1A0E1D0E320E010E
+      400E070E340E190E010001000D000A006300780042007500740074006F006E00
+      31003000010039002E0020002A0E160E320E190E300E170E320E070E010E320E
+      230E400E070E340E190E020E2D0E070E1C0E390E490E1B0E480E270E220E430E
+      190E010001000D000A006300780042007500740074006F006E00310031000100
+      36002E00200043006100720064002000400E070E340E190E1D0E320E010E0100
+      01000D000A006300780042007500740074006F006E0031003200010031003000
+      2E0020001C0E390E490E1B0E480E270E220E170E350E480E0A0E330E230E300E
+      410E250E490E270E010001000D000A006200460069006E004F00500044005F00
+      4900500044000100310032002E002000230E320E220E070E320E190E1C0E390E
+      490E1B0E480E270E220E040E480E320E430E0A0E490E080E480E320E220E170E
+      310E490E070E2B0E210E140E170E350E480E170E330E010E320E230E230E310E
+      010E290E320E010001000D000A0062004E00480053004F004400650074006100
+      69006C000100310033002E002000040E480E320E430E0A0E490E080E480E320E
+      220E170E350E480E080E300E2A0E480E070E400E020E490E320E20002A0E1B0E
+      2A0E0A0E2E00010001000D000A00620043006800650063006B00420061006C00
+      61006E00630065000100310034002E002000040E480E320E430E0A0E490E080E
+      480E320E220E170E350E480E0A0E330E230E300E410E250E490E270E150E320E
+      210E400E230E350E220E070E150E320E210E230E2B0E310E2A0E200041005200
+      010001000D000A00620043006800650063006B004E006F005000610079004600
+      69006E000100310035002E002000040E480E320E430E0A0E490E080E480E320E
+      220E170E350E480E220E310E070E040E490E320E070E0A0E330E230E300E410E
+      250E490E270E150E320E210E400E230E350E220E070E150E320E210E230E2B0E
+      310E2A0E200041005200010001000D000A00620043006800650063006B004200
+      61006C0061006E0063006500420079004400610074006500460049004E000100
+      310036002E002000040E480E320E430E0A0E490E080E480E320E220E170E350E
+      480E220E310E070E040E490E320E070E0A0E330E230E300E410E250E490E270E
+      150E320E210E400E230E350E220E070E150E320E210E230E2B0E310E2A0E2000
+      410052002000150E320E210E270E310E190E170E350E480E400E2D0E010E2A0E
+      320E230E010001000D000A006200460069006E00530075006D006D0061007200
+      7900420079004100520063006F00640065000100310037002E002000430E1A0E
+      2A0E230E380E1B0E040E480E320E430E0A0E490E080E480E320E220E150E320E
+      210E1A0E230E340E290E310E170E200041005200010001000D000A0062004600
+      69006E00530075006D006D00610072007900420079004100520063006F006400
+      6500530065006C00650063007400650064000100310038002E002000430E1A0E
+      2A0E230E380E1B0E040E480E320E430E0A0E490E080E480E320E220E150E320E
+      210E1A0E230E340E290E310E170E2000410052002000410E1A0E1A0E400E250E
+      370E2D0E010E010001000D000A0073007400480069006E00740073005F005500
+      6E00690063006F00640065000D000A007300740044006900730070006C006100
+      79004C006100620065006C0073005F0055006E00690063006F00640065000D00
+      0A007300740046006F006E00740073005F0055006E00690063006F0064006500
+      0D000A0054006600720061004F00500044005200650070006F00720074000100
+      5400610068006F006D00610001005400610068006F006D00610001000D000A00
+      730074004D0075006C00740069004C0069006E00650073005F0055006E006900
+      63006F00640065000D000A007300740044006C00670073004300610070007400
+      69006F006E0073005F0055006E00690063006F00640065000D000A0057006100
+      72006E0069006E00670001005700610072006E0069006E006700010001000D00
+      0A004500720072006F00720001004500720072006F007200010001000D000A00
+      49006E0066006F0072006D006100740069006F006E00010049006E0066006F00
+      72006D006100740069006F006E00010001000D000A0043006F006E0066006900
+      72006D00010043006F006E006600690072006D00010001000D000A0059006500
+      730001002600590065007300010001000D000A004E006F00010026004E006F00
+      010001000D000A004F004B0001004F004B00010001000D000A00430061006E00
+      630065006C000100430061006E00630065006C00010001000D000A0041006200
+      6F007200740001002600410062006F0072007400010001000D000A0052006500
+      7400720079000100260052006500740072007900010001000D000A0049006700
+      6E006F007200650001002600490067006E006F0072006500010001000D000A00
+      41006C006C000100260041006C006C00010001000D000A004E006F0020005400
+      6F00200041006C006C0001004E0026006F00200074006F00200041006C006C00
+      010001000D000A00590065007300200054006F00200041006C006C0001005900
+      65007300200074006F002000260041006C006C00010001000D000A0048006500
+      6C00700001002600480065006C007000010001000D000A007300740053007400
+      720069006E00670073005F0055006E00690063006F00640065000D000A007300
+      74004F00740068006500720053007400720069006E00670073005F0055006E00
+      690063006F00640065000D000A006300640073005F0075007000640061007400
+      65002E00500072006F00760069006400650072004E0061006D00650001006400
+      730070005F0063006D006400010001000D000A006300640073005F0075007000
+      640061007400650031002E00500072006F00760069006400650072004E006100
+      6D00650001006400730070005F0063006D006400010001000D000A0063006400
+      73005F00670065006E006E006F002E00500072006F0076006900640065007200
+      4E0061006D00650001006400730070005F00670065006E006E006F0001000100
+      0D000A00730074004C006F00630061006C00650073005F0055006E0069006300
+      6F00640065000D000A007300740043006F006C006C0065006300740069006F00
+      6E0073005F0055006E00690063006F00640065000D000A007300740043006800
+      6100720053006500740073005F0055006E00690063006F00640065000D000A00
+      54006600720061004F00500044005200650070006F0072007400010044004500
+      4600410055004C0054005F004300480041005200530045005400010044004500
+      4600410055004C0054005F00430048004100520053004500540001000D000A00}
+  end
+  object cds_genno: TClientDataSet
+    Aggregates = <>
+    Params = <>
+    ProviderName = 'dsp_genno'
+    RemoteServer = dm_master.socket_conn
+    Left = 469
+    Top = 138
+  end
+  object sdSave: TSaveDialog
+    Filter = 'Excel|*.xls'
+    Title = #3649#3615#3657#3617' Excel '#3607#3637#3656#3592#3632#3610#3633#3609#3607#3638#3585
+    Left = 69
+    Top = 86
+  end
+  object ppReport1: TppReport
+    PrinterSetup.BinName = 'Default'
+    PrinterSetup.DocumentName = 'Report'
+    PrinterSetup.PaperName = 'Letter'
+    PrinterSetup.PrinterName = 'Default'
+    PrinterSetup.SaveDeviceSettings = False
+    PrinterSetup.mmMarginBottom = 6350
+    PrinterSetup.mmMarginLeft = 6350
+    PrinterSetup.mmMarginRight = 6350
+    PrinterSetup.mmMarginTop = 6350
+    PrinterSetup.mmPaperHeight = 279401
+    PrinterSetup.mmPaperWidth = 215900
+    PrinterSetup.PaperSize = 1
+    ArchiveFileName = '($MyDocuments)\ReportArchive.raf'
+    DeviceType = 'Screen'
+    DefaultFileDeviceType = 'PDF'
+    EmailSettings.ReportFormat = 'PDF'
+    LanguageID = 'Default'
+    OpenFile = False
+    OutlineSettings.CreateNode = True
+    OutlineSettings.CreatePageNodes = True
+    OutlineSettings.Enabled = True
+    OutlineSettings.Visible = True
+    ThumbnailSettings.Enabled = True
+    ThumbnailSettings.Visible = True
+    ThumbnailSettings.DeadSpace = 30
+    PDFSettings.EmbedFontOptions = [efUseSubset]
+    PDFSettings.EncryptSettings.AllowCopy = True
+    PDFSettings.EncryptSettings.AllowInteract = True
+    PDFSettings.EncryptSettings.AllowModify = True
+    PDFSettings.EncryptSettings.AllowPrint = True
+    PDFSettings.EncryptSettings.Enabled = False
+    PDFSettings.EncryptSettings.KeyLength = kl40Bit
+    PDFSettings.FontEncoding = feAnsi
+    PDFSettings.ImageCompressionLevel = 25
+    RTFSettings.DefaultFont.Charset = DEFAULT_CHARSET
+    RTFSettings.DefaultFont.Color = clWindowText
+    RTFSettings.DefaultFont.Height = -13
+    RTFSettings.DefaultFont.Name = 'Arial'
+    RTFSettings.DefaultFont.Style = []
+    TextFileName = '($MyDocuments)\Report.pdf'
+    TextSearchSettings.DefaultString = '<FindText>'
+    TextSearchSettings.Enabled = True
+    XLSSettings.AppName = 'ReportBuilder'
+    XLSSettings.Author = 'ReportBuilder'
+    XLSSettings.Subject = 'Report'
+    XLSSettings.Title = 'Report'
+    Left = 64
+    Top = 138
+    Version = '15.03'
+    mmColumnWidth = 0
+    object ppHeaderBand1: TppHeaderBand
+      Background.Brush.Style = bsClear
+      mmBottomOffset = 0
+      mmHeight = 13229
+      mmPrintPosition = 0
+    end
+    object ppDetailBand1: TppDetailBand
+      Background1.Brush.Style = bsClear
+      Background2.Brush.Style = bsClear
+      mmBottomOffset = 0
+      mmHeight = 7144
+      mmPrintPosition = 0
+      object ppDBText1: TppDBText
+        UserName = 'DBText1'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Name = 'AngsanaUPC'
+        Font.Size = 14
+        Font.Style = []
+        Transparent = True
+        mmHeight = 6615
+        mmLeft = 15346
+        mmTop = 0
+        mmWidth = 17198
+        BandType = 4
+      end
+      object ppDBText2: TppDBText
+        UserName = 'DBText2'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Name = 'AngsanaUPC'
+        Font.Size = 14
+        Font.Style = []
+        Transparent = True
+        mmHeight = 6615
+        mmLeft = 41010
+        mmTop = 0
+        mmWidth = 17198
+        BandType = 4
+      end
+    end
+    object ppFooterBand1: TppFooterBand
+      Background.Brush.Style = bsClear
+      mmBottomOffset = 0
+      mmHeight = 13229
+      mmPrintPosition = 0
+    end
+    object ppDesignLayers1: TppDesignLayers
+      object ppDesignLayer1: TppDesignLayer
+        UserName = 'Foreground'
+        LayerType = ltBanded
+        Index = 0
+      end
+    end
+    object ppParameterList1: TppParameterList
+    end
+  end
+end

@@ -1,0 +1,11 @@
+C:\Projects\HIS C#\DocumentService\DocumentModel\bin\Release\DocumentModel.dll
+C:\Projects\HIS C#\DocumentService\DocumentModel\bin\Release\DocumentModel.pdb
+C:\Projects\HIS C#\DocumentService\DocumentModel\bin\Release\IBM.Data.DB2.dll
+C:\Projects\HIS C#\DocumentService\DocumentModel\obj\Release\DocumentModel.csprojResolveAssemblyReference.cache
+C:\Projects\HIS C#\DocumentService\DocumentModel\obj\Release\DocumentModel.dll
+C:\Projects\HIS C#\DocumentService\DocumentModel\obj\Release\DocumentModel.pdb
+D:\Projects\DocumentService\DocumentModel\bin\Release\DocumentModel.dll
+D:\Projects\DocumentService\DocumentModel\bin\Release\DocumentModel.pdb
+D:\Projects\DocumentService\DocumentModel\obj\Release\DocumentModel.csprojResolveAssemblyReference.cache
+D:\Projects\DocumentService\DocumentModel\obj\Release\DocumentModel.dll
+D:\Projects\DocumentService\DocumentModel\obj\Release\DocumentModel.pdb

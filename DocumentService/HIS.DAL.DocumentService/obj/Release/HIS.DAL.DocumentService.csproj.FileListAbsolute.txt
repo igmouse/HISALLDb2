@@ -1,0 +1,56 @@
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\obj\Release\HIS.DAL.DocumentService.csprojResolveAssemblyReference.cache
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.DocumentService.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.DocumentService.pdb
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\DocumentModel.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\FluentNHibernate.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.Document.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\IBM.Data.DB2.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\Iesi.Collections.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\NHibernate.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\DocumentModel.pdb
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\FluentNHibernate.xml
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.Document.pdb
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\Iesi.Collections.xml
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\bin\Release\NHibernate.xml
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\obj\Release\HIS.DAL.DocumentService.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.DocumentService\obj\Release\HIS.DAL.DocumentService.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\obj\Release\HIS.DAL.DocumentService.csprojResolveAssemblyReference.cache
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.DocumentService.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.DocumentService.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\DocumentModel.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\FluentNHibernate.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.Document.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Iesi.Collections.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Microsoft.WindowsAPICodePack.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Microsoft.WindowsAPICodePack.Shell.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\NHibernate.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\DocumentModel.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\FluentNHibernate.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.Document.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Iesi.Collections.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Microsoft.WindowsAPICodePack.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Microsoft.WindowsAPICodePack.Shell.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\NHibernate.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\obj\Release\HIS.DAL.DocumentService.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.DocumentService\obj\Release\HIS.DAL.DocumentService.pdb
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.DocumentService.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.DocumentService.pdb
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\DocumentModel.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\FluentNHibernate.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.Document.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Iesi.Collections.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\log4net.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Microsoft.WindowsAPICodePack.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Microsoft.WindowsAPICodePack.Shell.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\NHibernate.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\DocumentModel.pdb
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\FluentNHibernate.xml
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\HIS.DAL.Document.pdb
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Iesi.Collections.xml
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\log4net.xml
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Microsoft.WindowsAPICodePack.pdb
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\Microsoft.WindowsAPICodePack.Shell.pdb
+D:\Projects\DocumentService\HIS.DAL.DocumentService\bin\Release\NHibernate.xml
+D:\Projects\DocumentService\HIS.DAL.DocumentService\obj\Release\HIS.DAL.DocumentService.csprojResolveAssemblyReference.cache
+D:\Projects\DocumentService\HIS.DAL.DocumentService\obj\Release\HIS.DAL.DocumentService.dll
+D:\Projects\DocumentService\HIS.DAL.DocumentService\obj\Release\HIS.DAL.DocumentService.pdb

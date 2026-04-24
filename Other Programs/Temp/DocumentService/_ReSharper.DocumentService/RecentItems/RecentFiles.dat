@@ -1,0 +1,45 @@
+﻿<RecentFiles>
+  <RecentFiles>
+    <File id="D5B43906-E4AA-4419-AF56-080938E5B458/f:packages.config" caret="0" fromTop="0" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/d:Properties/d:PublishProfiles/f:172.16.16.135.pubxml" caret="0" fromTop="0" />
+    <File id="D5B43906-E4AA-4419-AF56-080938E5B458/f:InformationService.cs" caret="205" fromTop="10" />
+    <File id="D5B43906-E4AA-4419-AF56-080938E5B458/f:IInformationService.cs" caret="294" fromTop="11" />
+    <File id="3FDDA031-12DE-432C-BDAD-E16EFD457333/f:PatientInfo.cs" caret="596" fromTop="17" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/d:App_Start/f:WebApiConfig.cs" caret="547" fromTop="17" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/f:Global.asax.cs" caret="555" fromTop="20" />
+    <File id="1EA369D3-C307-4795-9EAB-18AA3B14C18F/f:DocumentMamagementTool.cs" caret="137" fromTop="5" />
+    <File id="3FDDA031-12DE-432C-BDAD-E16EFD457333/f:PatientInformation.cs" caret="203" fromTop="10" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/d:Controllers/f:ValuesController.cs" caret="0" fromTop="0" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/d:Controllers/f:InfomationController.cs" caret="251" fromTop="11" />
+    <File id="3FDDA031-12DE-432C-BDAD-E16EFD457333/f:DocumentData.cs" caret="294" fromTop="12" />
+    <File id="3FDDA031-12DE-432C-BDAD-E16EFD457333/f:DoctorInformation.cs" caret="247" fromTop="11" />
+    <File id="884B2489-7CF7-441A-836B-6F68998C7495/f:packages.config" caret="302" fromTop="5" />
+    <File id="D5B43906-E4AA-4419-AF56-080938E5B458/f:IDocumentManagementService.cs" caret="640" fromTop="15" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/f:Web.config" caret="2113" fromTop="10" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/f:packages.config" caret="1379" fromTop="17" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/d:Controllers/f:HomeController.cs" caret="283" fromTop="12" />
+    <File id="884B2489-7CF7-441A-836B-6F68998C7495/d:Entities/f:DocumentInfo.cs" caret="1035" fromTop="20" />
+    <File id="884B2489-7CF7-441A-836B-6F68998C7495/d:Entities/f:DocumentMedia.cs" caret="1877" fromTop="29" />
+    <File id="884B2489-7CF7-441A-836B-6F68998C7495/d:Entities/f:DocumentTopic.cs" caret="687" fromTop="23" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/d:Controllers/f:DocumentController.cs" caret="3056" fromTop="12" />
+    <File id="D5B43906-E4AA-4419-AF56-080938E5B458/f:DocumentManagementService.cs" caret="6382" fromTop="22" />
+  </RecentFiles>
+  <RecentEdits>
+    <File id="3FDDA031-12DE-432C-BDAD-E16EFD457333/f:PatientInfo.cs" caret="582" fromTop="17" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/d:Controllers/f:InfomationController.cs" caret="258" fromTop="11" />
+    <File id="D5B43906-E4AA-4419-AF56-080938E5B458/f:IInformationService.cs" caret="292" fromTop="11" />
+    <File id="D5B43906-E4AA-4419-AF56-080938E5B458/f:InformationService.cs" caret="172" fromTop="8" />
+    <File id="3FDDA031-12DE-432C-BDAD-E16EFD457333/f:PatientInformation.cs" caret="285" fromTop="11" />
+    <File id="3FDDA031-12DE-432C-BDAD-E16EFD457333/f:DoctorInformation.cs" caret="240" fromTop="10" />
+    <File id="1EA369D3-C307-4795-9EAB-18AA3B14C18F/f:DocumentMamagementTool.cs" caret="137" fromTop="5" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/d:App_Start/f:WebApiConfig.cs" caret="379" fromTop="13" />
+    <File id="884B2489-7CF7-441A-836B-6F68998C7495/d:Entities/f:DocumentInfo.cs" caret="333" fromTop="4" />
+    <File id="884B2489-7CF7-441A-836B-6F68998C7495/d:Entities/f:DocumentMedia.cs" caret="1814" fromTop="21" />
+    <File id="D5B43906-E4AA-4419-AF56-080938E5B458/f:IDocumentManagementService.cs" caret="640" fromTop="15" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/d:Controllers/f:DocumentController.cs" caret="4548" fromTop="21" />
+    <File id="3FDDA031-12DE-432C-BDAD-E16EFD457333/f:DocumentData.cs" caret="310" fromTop="12" />
+    <File id="5EE48195-6C7D-4D0D-8E54-148757EFC4C3/f:Web.config" caret="4188" fromTop="24" />
+    <File id="D5B43906-E4AA-4419-AF56-080938E5B458/f:DocumentManagementService.cs" caret="7123" fromTop="15" />
+    <File id="884B2489-7CF7-441A-836B-6F68998C7495/d:Entities/f:DocumentTopic.cs" caret="687" fromTop="23" />
+  </RecentEdits>
+</RecentFiles>

@@ -1,0 +1,118 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{F3326A3E-C9D7-4654-98B6-864ADB293686}</ProjectGuid>
+			<ProjectVersion>12.0</ProjectVersion>
+			<MainSource>OPDCardPicture.dpr</MainSource>
+			<Config Condition="'$(Config)'==''">Debug</Config>
+			<DCC_DCCCompiler>DCC32</DCC_DCCCompiler>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+			<Base>true</Base>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_1)'!=''">
+			<Cfg_1>true</Cfg_1>
+			<CfgParent>Base</CfgParent>
+			<Base>true</Base>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_2)'!=''">
+			<Cfg_2>true</Cfg_2>
+			<CfgParent>Base</CfgParent>
+			<Base>true</Base>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Base)'!=''">
+			<DCC_UsePackage>vclx;vcl;vclimg;dbrtl;Rave77VCL;bdertl;rtl;vclactnband;xmlrtl;vcldb;vcldbx;vcltouch;dsnap;dsnapcon;TeeUI;TeeDB;Tee;vclib;ibxpress;adortl;IndyCore;IndySystem;IndyProtocols;inet;intrawebdb_100_140;Intraweb_100_140;VclSmp;vclie;websnap;webdsnap;inetdb;inetdbbde;inetdbxpress;soaprtl;vclribbon;dbexpress;DbxCommonDriver;DataSnapIndy10ServerTransport;DataSnapProviderClient;DbxClientDriver;DataSnapServer;DBXInterBaseDriver;DBXMySQLDriver;dbxcds;DBXFirebirdDriver;DBXSybaseASEDriver;DBXSybaseASADriver;DBXOracleDriver;DBXMSSQLDriver;DBXInformixDriver;DBXDb2Driver;dclRBE1214;rbCIDE1214;rbIDE1214;rbRCL1214;rbBDE1214;rbUSERDesign1214;rbUSER1214;rbDIDE1214;rbDAD1214;rbDB1214;dclRBDBE1214;rbDBE1214;dclRBIBE1214;rbIBE1214;rbRIDE1214;rbRAP1214;rbTCUI1214;rbTC1214;TsiLang_2010r;clinetsuited2010;DSPackR;DirectX9_;MSICS_RAD6_Rtl;dxSkinValentineRS14;dxSkinsCoreRS14;cxLibraryRS14;dxGDIPlusRS14;dxCoreRS14;dxThemeRS14;dxSkinSummer2008RS14;dxSkinStardustRS14;dxSkinSpringTimeRS14;dxSkinSilverRS14;dxSkinSharpRS14;dxSkinSevenRS14;dxSkinPumpkinRS14;dxSkinOffice2007SilverRS14;dxSkinOffice2007PinkRS14;dxSkinOffice2007GreenRS14;dxSkinOffice2007BlueRS14;dxSkinOffice2007BlackRS14;dxSkinMoneyTwinsRS14;dxSkinMcSkinRS14;dxSkinLondonLiquidSkyRS14;dxSkinLiquidSkyRS14;dxSkinLilianRS14;dxSkiniMaginaryRS14;dxSkinGlassOceansRS14;dxSkinFoggyRS14;dxSkinDarkSideRS14;dxSkinDarkRoomRS14;dxSkinCoffeeRS14;dxSkinCaramelRS14;dxSkinBlueRS14;dxSkinBlackRS14;dxSkinXmas2008BlueRS14;dxSkinsdxBarPainterRS14;dxBarRS14;dxComnRS14;dxSkinscxPCPainterRS14;cxPageControlRS14;HISKHSADD;tmsd2010;HISKHSScrollBox;nrcommd13;OverbyteIcsD2010Run;CheckPWD;cxExtEditorsRS14;cxDataRS14;cxEditorsRS14;dxBarDBNavRS14;dxBarExtDBItemsRS14;dxBarExtItemsRS14;dxRibbonRS14;cxBarEditItemRS14;dxdbtrRS14;dxtrmdRS14;dxmdsRS14;dxDockingRS14;dxFlowChartRS14;dxLayoutControlRS14;dxNavBarRS14;dxorgcRS14;dxdborRS14;cxGridRS14;cxExportRS14;cxPivotGridRS14;cxPivotGridChartRS14;cxPivotGridOLAPRS14;cxTreeListRS14;cxTreeListdxBarPopupMenuRS14;cxSchedulerRS14;cxSchedulerGridRS14;dxsbRS14;dcldxSkinsCoreRS14;dxSkinscxScheduler3PainterRS14;dxSkinsdxDLPainterRS14;dxSkinsdxNavBar2PainterRS14;dxSpellCheckerRS14;cxSpreadSheetRS14;cxVerticalGridRS14;dxPSCoreRS14;dxPSLnksRS14;dxPScxCommonRS14;dxPScxExtCommonRS14;dxPScxGrid6LnkRS14;dxPScxPivotGrid2LnkRS14;dxPScxScheduler3LnkRS14;dxPScxSSLnkRS14;dxPScxTL5LnkRS14;dxPScxVGridLnkRS14;dxPSTeeChartRS14;dxPSDBTeeChartRS14;dxPSdxOCLnkRS14;dxPSdxDBOCLnkRS14;dxPSdxDBTVLnkRS14;dxPSdxFCLnkRS14;dxPSdxLC2LnkRS14;dxPScxPCProdRS14;dxPsPrVwAdvRS14;dxPSPrVwRibbonRS14;dxSkinsdxRibbonPainterRS14;dxSkinOffice2010BlackRS14;dxSkinOffice2010BlueRS14;dxSkinOffice2010SilverRS14;RaizeComponentsVcl;RaizeComponentsVclDb;tmsexd2010;tmswizd2010;tmsxlsd2010;dacvcl140;dac140;crcontrols140;PCSCConnectorD2007;HISKHS;HISADD1;HISKHSPrj;HISServicePicture;djsonrt;rbDBDE1214;dclRBBDE1214;rbADO1214;dclRBADO1214</DCC_UsePackage>
+			<DCC_ImageBase>00400000</DCC_ImageBase>
+			<DCC_E>false</DCC_E>
+			<DCC_DependencyCheckOutputName>OPDCardPicture.dll</DCC_DependencyCheckOutputName>
+			<DCC_UnitAlias>WinTypes=Windows;WinProcs=Windows;DbiTypes=BDE;DbiProcs=BDE;DbiErrs=BDE;$(DCC_UnitAlias)</DCC_UnitAlias>
+			<DCC_Platform>x86</DCC_Platform>
+			<DCC_S>false</DCC_S>
+			<GenDll>true</GenDll>
+			<DCC_N>false</DCC_N>
+			<DCC_F>false</DCC_F>
+			<DCC_K>false</DCC_K>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Cfg_1)'!=''">
+			<DCC_LocalDebugSymbols>false</DCC_LocalDebugSymbols>
+			<DCC_Define>RELEASE;$(DCC_Define)</DCC_Define>
+			<DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+			<DCC_DebugInformation>false</DCC_DebugInformation>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Cfg_2)'!=''">
+			<DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+		</PropertyGroup>
+		<ItemGroup>
+			<DelphiCompile Include="OPDCardPicture.dpr">
+				<MainSource>MainSource</MainSource>
+			</DelphiCompile>
+			<DCCReference Include="SearchOPDCardPictureUnit.pas">
+				<Form>FrmSearchOPDCardPicture</Form>
+			</DCCReference>
+			<DCCReference Include="OPDCardPictureParameterUnit.pas"/>
+			<DCCReference Include="InformationAssignUnit.pas"/>
+			<BuildConfiguration Include="Base">
+				<Key>Base</Key>
+			</BuildConfiguration>
+			<BuildConfiguration Include="Debug">
+				<Key>Cfg_2</Key>
+				<CfgParent>Base</CfgParent>
+			</BuildConfiguration>
+			<BuildConfiguration Include="Release">
+				<Key>Cfg_1</Key>
+				<CfgParent>Base</CfgParent>
+			</BuildConfiguration>
+		</ItemGroup>
+		<Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+		<ProjectExtensions>
+			<Borland.Personality>Delphi.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Delphi.Personality>
+					<Source>
+						<Source Name="MainSource">OPDCardPicture.dpr</Source>
+					</Source>
+					<Parameters>
+						<Parameters Name="UseLauncher">False</Parameters>
+						<Parameters Name="LoadAllSymbols">True</Parameters>
+						<Parameters Name="LoadUnspecifiedSymbols">False</Parameters>
+					</Parameters>
+					<VersionInfo>
+						<VersionInfo Name="IncludeVerInfo">True</VersionInfo>
+						<VersionInfo Name="AutoIncBuild">True</VersionInfo>
+						<VersionInfo Name="MajorVer">1</VersionInfo>
+						<VersionInfo Name="MinorVer">0</VersionInfo>
+						<VersionInfo Name="Release">0</VersionInfo>
+						<VersionInfo Name="Build">29</VersionInfo>
+						<VersionInfo Name="Debug">False</VersionInfo>
+						<VersionInfo Name="PreRelease">True</VersionInfo>
+						<VersionInfo Name="Special">False</VersionInfo>
+						<VersionInfo Name="Private">False</VersionInfo>
+						<VersionInfo Name="DLL">True</VersionInfo>
+						<VersionInfo Name="Locale">1054</VersionInfo>
+						<VersionInfo Name="CodePage">874</VersionInfo>
+					</VersionInfo>
+					<VersionInfoKeys>
+						<VersionInfoKeys Name="CompanyName">Kluaynumthai Co.,Ltd.</VersionInfoKeys>
+						<VersionInfoKeys Name="FileDescription">Kluaynumthai</VersionInfoKeys>
+						<VersionInfoKeys Name="FileVersion">1.0.0.29</VersionInfoKeys>
+						<VersionInfoKeys Name="InternalName">Kluaynumthai</VersionInfoKeys>
+						<VersionInfoKeys Name="LegalCopyright">Kluaynumthai</VersionInfoKeys>
+						<VersionInfoKeys Name="LegalTrademarks">Kluaynumthai</VersionInfoKeys>
+						<VersionInfoKeys Name="OriginalFilename">Kluaynumthai</VersionInfoKeys>
+						<VersionInfoKeys Name="ProductName">Kluaynumthai</VersionInfoKeys>
+						<VersionInfoKeys Name="ProductVersion">1.0.0.0</VersionInfoKeys>
+						<VersionInfoKeys Name="Comments">Kluaynumthai</VersionInfoKeys>
+					</VersionInfoKeys>
+					<Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\bin\bcboffice2k140.bpl">Embarcadero C++Builder Office 2000 Servers Package</Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\bin\bcbofficexp140.bpl">Embarcadero C++Builder Office XP Servers Package</Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\bin\dcloffice2k140.bpl">Microsoft Office 2000 Sample Automation Server Wrapper Components</Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\bin\dclofficexp140.bpl">Microsoft Office XP Sample Automation Server Wrapper Components</Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\Bin\dclunidac140.bpl">Devart Universal Data Access Components</Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\Bin\DataSetManager140.bpl">Devart DataSet Manager</Excluded_Packages>
+					</Excluded_Packages>
+				</Delphi.Personality>
+			</BorlandProject>
+			<ProjectFileVersion>12</ProjectFileVersion>
+		</ProjectExtensions>
+	</Project>

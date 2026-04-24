@@ -1,0 +1,41 @@
+[
+  uuid(FA3D6E21-D4DF-4666-9118-87D85115A25D), 
+  version(1.0), 
+  helpstring("AppRegServ Library")
+    
+]
+library AppRegServ
+{
+
+  importlib("midas.dll");
+  importlib("stdole2.tlb");
+
+  [
+    uuid(9DCA27BD-67CA-4D4D-A609-576310C4F2F1), 
+    version(1.0), 
+    helpstring("Data Object")
+  ]
+  coclass Data
+  {
+    [default] interface IData;
+  };
+
+  
+  typedef BSTR * PWideString1;
+
+  [
+    uuid(F87779CD-3C5C-402B-997A-41181C666AA1), 
+    version(1.0), 
+    helpstring("Dispatch interface for Data Object"), 
+    dual, 
+    oleautomation
+  ]
+   interface IData: IAppServer
+  {
+    [
+    id(0x0000012D)
+    ]
+    HRESULT _stdcall Login([in] BSTR * dep_cd, [in] BSTR * user_name, [in] BSTR * password );
+  };
+
+}; 

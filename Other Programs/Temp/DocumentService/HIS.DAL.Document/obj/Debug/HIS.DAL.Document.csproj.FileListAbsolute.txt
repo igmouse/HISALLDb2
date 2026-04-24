@@ -1,0 +1,41 @@
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Debug\HIS.DAL.Document.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Debug\HIS.DAL.Document.pdb
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Debug\FluentNHibernate.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Debug\Iesi.Collections.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Debug\NHibernate.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Debug\FluentNHibernate.xml
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Debug\Iesi.Collections.xml
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Debug\NHibernate.xml
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\obj\Debug\HIS.DAL.Document.csprojResolveAssemblyReference.cache
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\obj\Debug\HIS.DAL.Document.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\obj\Debug\HIS.DAL.Document.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Debug\HIS.DAL.Document.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Debug\HIS.DAL.Document.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Debug\FluentNHibernate.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Debug\Iesi.Collections.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Debug\NHibernate.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Debug\FluentNHibernate.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Debug\Iesi.Collections.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Debug\NHibernate.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\obj\Debug\HIS.DAL.Document.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\obj\Debug\HIS.DAL.Document.pdb
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\bin\Debug\HIS.DAL.Document.dll
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\bin\Debug\HIS.DAL.Document.pdb
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\bin\Debug\FluentNHibernate.dll
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\bin\Debug\Iesi.Collections.dll
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\bin\Debug\NHibernate.dll
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\bin\Debug\FluentNHibernate.xml
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\bin\Debug\Iesi.Collections.xml
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\bin\Debug\NHibernate.xml
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\obj\Debug\HIS.DAL.Document.dll
+C:\Projects\Scan\DocumentService\HIS.DAL.Document\obj\Debug\HIS.DAL.Document.pdb
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\bin\Debug\HIS.DAL.Document.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\bin\Debug\HIS.DAL.Document.pdb
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\bin\Debug\FluentNHibernate.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\bin\Debug\Iesi.Collections.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\bin\Debug\NHibernate.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\bin\Debug\FluentNHibernate.xml
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\bin\Debug\Iesi.Collections.xml
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\bin\Debug\NHibernate.xml
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\obj\Debug\HIS.DAL.Document.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\HIS.DAL.Document\obj\Debug\HIS.DAL.Document.pdb

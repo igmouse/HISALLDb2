@@ -1,0 +1,60 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{BA81CDD6-A119-42E5-B114-C8D9E2A50A47}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="xIntellisense.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\Project28.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="..\..\..\HISDoctor\HISDoctor.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="xIntellisense">
+			<MSBuild Projects="xIntellisense.dproj"/>
+		</Target>
+		<Target Name="xIntellisense:Clean">
+			<MSBuild Targets="Clean" Projects="xIntellisense.dproj"/>
+		</Target>
+		<Target Name="xIntellisense:Make">
+			<MSBuild Targets="Make" Projects="xIntellisense.dproj"/>
+		</Target>
+		<Target Name="Project28">
+			<MSBuild Projects="Test\Project28.dproj"/>
+		</Target>
+		<Target Name="Project28:Clean">
+			<MSBuild Targets="Clean" Projects="Test\Project28.dproj"/>
+		</Target>
+		<Target Name="Project28:Make">
+			<MSBuild Targets="Make" Projects="Test\Project28.dproj"/>
+		</Target>
+		<Target Name="HISDoctor">
+			<MSBuild Projects="..\..\..\HISDoctor\HISDoctor.dproj"/>
+		</Target>
+		<Target Name="HISDoctor:Clean">
+			<MSBuild Targets="Clean" Projects="..\..\..\HISDoctor\HISDoctor.dproj"/>
+		</Target>
+		<Target Name="HISDoctor:Make">
+			<MSBuild Targets="Make" Projects="..\..\..\HISDoctor\HISDoctor.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="xIntellisense;Project28;HISDoctor"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="xIntellisense:Clean;Project28:Clean;HISDoctor:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="xIntellisense:Make;Project28:Make;HISDoctor:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>

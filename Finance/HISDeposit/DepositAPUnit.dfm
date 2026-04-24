@@ -1,0 +1,606 @@
+object frmDepositDD: TfrmDepositDD
+  Left = 431
+  Top = 231
+  Caption = #3648#3591#3636#3609#3617#3633#3604#3592#3635
+  ClientHeight = 575
+  ClientWidth = 931
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  OldCreateOrder = False
+  OnCloseQuery = FormCloseQuery
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 13
+  object cxPageControl1: TcxPageControl
+    Left = 0
+    Top = 0
+    Width = 931
+    Height = 112
+    Align = alTop
+    TabOrder = 0
+    Properties.ActivePage = cxTabSheet1
+    Properties.CustomButtons.Buttons = <>
+    Properties.HideTabs = True
+    LookAndFeel.Kind = lfOffice11
+    LookAndFeel.NativeStyle = False
+    ClientRectBottom = 112
+    ClientRectRight = 931
+    ClientRectTop = 0
+    object cxTabSheet1: TcxTabSheet
+      Caption = 'cxTabSheet1'
+      ImageIndex = 0
+      object Label4: TLabel
+        Left = 105
+        Top = 26
+        Width = 53
+        Height = 13
+        Alignment = taRightJustify
+        Caption = #3648#3621#3586#3607#3637#3656#3610#3633#3597#3594#3637' :'
+        Transparent = True
+      end
+      object l_fn_deposit_no: TLabel
+        Left = 162
+        Top = 27
+        Width = 73
+        Height = 13
+        Caption = 'XXXX-XXXXXX'
+        Transparent = True
+      end
+      object l_op_hn: TLabel
+        Left = 36
+        Top = 9
+        Width = 38
+        Height = 13
+        Caption = 'l_op_hn'
+        Transparent = True
+      end
+      object Label7: TLabel
+        Left = 11
+        Top = 9
+        Width = 22
+        Height = 13
+        Alignment = taRightJustify
+        Caption = 'HN :'
+        Transparent = True
+      end
+      object Label5: TLabel
+        Left = 112
+        Top = 9
+        Width = 46
+        Height = 13
+        Alignment = taRightJustify
+        Caption = #3594#3639#3656#3629#3612#3641#3657#3611#3656#3623#3618' :'
+        Transparent = True
+      end
+      object l_ptname: TLabel
+        Left = 161
+        Top = 10
+        Width = 45
+        Height = 13
+        Caption = 'PTNAME'
+        Transparent = True
+      end
+      object Shape2: TShape
+        Left = 12
+        Top = 45
+        Width = 68
+        Height = 22
+        Brush.Color = 16767411
+        Shape = stRoundRect
+      end
+      object Shape1: TShape
+        Left = 92
+        Top = 45
+        Width = 281
+        Height = 22
+        Brush.Color = 16444124
+        Shape = stRoundRect
+      end
+      object Shape4: TShape
+        Left = 386
+        Top = 45
+        Width = 92
+        Height = 22
+        Brush.Color = 16767411
+        Shape = stRoundRect
+      end
+      object Label1: TLabel
+        Left = 37
+        Top = 47
+        Width = 19
+        Height = 13
+        Caption = #3619#3627#3633#3626
+        Transparent = True
+      end
+      object Label18: TLabel
+        Left = 208
+        Top = 47
+        Width = 43
+        Height = 13
+        Caption = #3588#3635#3629#3608#3636#3610#3634#3618
+        Transparent = True
+      end
+      object Label20: TLabel
+        Left = 393
+        Top = 46
+        Width = 76
+        Height = 13
+        Caption = #3592#3635#3609#3623#3609#3648#3591#3636#3609#3617#3633#3604#3592#3635
+        Transparent = True
+      end
+      object Label2: TLabel
+        Left = 12
+        Top = 25
+        Width = 21
+        Height = 13
+        Alignment = taRightJustify
+        Caption = 'AN :'
+        Transparent = True
+      end
+      object l_ip_an: TLabel
+        Left = 36
+        Top = 25
+        Width = 26
+        Height = 13
+        Caption = 'ip_an'
+        Transparent = True
+      end
+      object hbe_code: THisButtonEdit
+        Tag = 1
+        Left = 9
+        Top = 58
+        HISProperties.DataSource = dm_master.cd_phm_drug
+        HISProperties.Lookup = e_fn_des
+        HISProperties.FieldsName = 'ph_drug_cd;ph_tradname '
+        HISProperties.FieldsCaption = '"'#3619#3627#3633#3626'";"'#3588#3635#3629#3608#3636#3610#3634#3618'"'
+        HISProperties.FieldsEngCaption = '"Code";"Desception"'
+        HISProperties.ReturnValue = 'ph_drug_cd'
+        HISProperties.FieldsHeaderWidth = '70;300'
+        HISProperties.DropDownWidth = 395
+        HISProperties.DropDownHeight = 195
+        HISProperties.PrimaryKey = 'ph_drug_cd'
+        HISProperties.NextEnter = True
+        HISProperties.LookupField = 'ph_tradname'
+        HISProperties.DefaultSearch = 1
+        Enabled = False
+        Properties.Buttons = <
+          item
+            Default = True
+          end>
+        Properties.ClickKey = 40
+        Style.Color = 16768443
+        Style.LookAndFeel.NativeStyle = False
+        StyleDisabled.Color = 16768443
+        StyleDisabled.LookAndFeel.NativeStyle = False
+        StyleDisabled.TextColor = clBlack
+        StyleFocused.LookAndFeel.NativeStyle = False
+        StyleHot.LookAndFeel.NativeStyle = False
+        TabOrder = 0
+        Width = 77
+      end
+      object e_fn_des: TcxTextEdit
+        Left = 86
+        Top = 59
+        Enabled = False
+        ParentColor = True
+        StyleDisabled.Color = 16444124
+        StyleDisabled.TextColor = clBlack
+        TabOrder = 2
+        Width = 293
+      end
+      object e_amt: TcxCurrencyEdit
+        Tag = 1
+        Left = 385
+        Top = 59
+        Enabled = False
+        Properties.Alignment.Horz = taRightJustify
+        Properties.DisplayFormat = '0.00'
+        Properties.Nullable = False
+        Properties.Nullstring = '0.00 '#3610#3634#3607
+        Style.Color = 16765348
+        StyleDisabled.Color = 14540287
+        StyleDisabled.TextColor = clBlack
+        StyleFocused.Color = 15263999
+        TabOrder = 1
+        OnKeyDown = e_amtKeyDown
+        Width = 104
+      end
+      object b_add: TcxButton
+        Left = 490
+        Top = 58
+        Width = 67
+        Height = 22
+        Action = atAdd
+        LookAndFeel.Kind = lfOffice11
+        TabOrder = 3
+      end
+      object b_save: TcxButton
+        Left = 558
+        Top = 58
+        Width = 74
+        Height = 22
+        Action = atConfirm
+        LookAndFeel.Kind = lfOffice11
+        TabOrder = 4
+      end
+      object b_clear: TcxButton
+        Left = 633
+        Top = 58
+        Width = 80
+        Height = 22
+        Action = atClear
+        LookAndFeel.Kind = lfOffice11
+        TabOrder = 5
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -11
+        Font.Name = 'MS Sans Serif'
+        Font.Style = []
+        ParentFont = False
+      end
+      object b_saveall: TcxButton
+        Left = 490
+        Top = 82
+        Width = 67
+        Height = 22
+        Action = atSave
+        LookAndFeel.Kind = lfOffice11
+        TabOrder = 6
+      end
+      object cb_select: TcxCheckBox
+        Left = 560
+        Top = 83
+        Caption = #3607'/E'
+        State = cbsChecked
+        TabOrder = 7
+        Transparent = True
+        Width = 43
+      end
+      object b_doc: TcxButton
+        Left = 688
+        Top = 83
+        Width = 106
+        Height = 22
+        Action = atDocument
+        LookAndFeel.Kind = lfOffice11
+        TabOrder = 8
+      end
+      object b_close: TcxButton
+        Left = 717
+        Top = 58
+        Width = 75
+        Height = 22
+        Action = atClose
+        TabOrder = 9
+      end
+      object cb_preview: TcxCheckBox
+        Left = 609
+        Top = 83
+        Caption = #3604#3641#3585#3656#3629#3609#3614#3636#3617#3614#3660
+        TabOrder = 10
+        Transparent = True
+        Width = 75
+      end
+    end
+  end
+  object g_main: TcxGrid
+    Left = 0
+    Top = 112
+    Width = 931
+    Height = 463
+    Align = alClient
+    TabOrder = 1
+    LookAndFeel.Kind = lfOffice11
+    LookAndFeel.NativeStyle = False
+    object g_mainDBTableView1: TcxGridDBTableView
+      Navigator.Buttons.CustomButtons = <>
+      DataController.DataSource = ds_list
+      DataController.Summary.DefaultGroupSummaryItems = <>
+      DataController.Summary.FooterSummaryItems = <
+        item
+          Format = '#,##0.00'
+          Kind = skSum
+          FieldName = 'md_amt'
+          Column = tv_fn_amt_pay
+        end>
+      DataController.Summary.SummaryGroups = <>
+      OptionsBehavior.GoToNextCellOnEnter = True
+      OptionsCustomize.ColumnFiltering = False
+      OptionsData.CancelOnExit = False
+      OptionsData.Deleting = False
+      OptionsData.DeletingConfirmation = False
+      OptionsData.Editing = False
+      OptionsData.Inserting = False
+      OptionsSelection.CellSelect = False
+      OptionsView.Footer = True
+      OptionsView.GroupByBox = False
+      OptionsView.Indicator = True
+      object tv_fn_cd: TcxGridDBColumn
+        Caption = #3619#3627#3633#3626
+        DataBinding.FieldName = 'ph_drug'
+        HeaderAlignmentHorz = taCenter
+        Width = 102
+      end
+      object tv_fn_desthi: TcxGridDBColumn
+        Caption = #3588#3635#3629#3608#3636#3610#3634#3618
+        DataBinding.FieldName = 'ph_drug'
+        PropertiesClassName = 'TcxLookupComboBoxProperties'
+        Properties.KeyFieldNames = 'ph_drug_cd'
+        Properties.ListColumns = <
+          item
+            FieldName = 'ph_tradname'
+          end>
+        Properties.ListSource = dm_master.cd_phm_drug
+        HeaderAlignmentHorz = taCenter
+        Width = 314
+      end
+      object tv_fn_amt_pay: TcxGridDBColumn
+        Caption = #3592#3635#3609#3623#3609#3648#3591#3636#3609#3617#3633#3604#3592#3635
+        DataBinding.FieldName = 'md_amt'
+        PropertiesClassName = 'TcxCurrencyEditProperties'
+        Properties.AssignedValues.EditFormat = True
+        Properties.DisplayFormat = '#,##0.00'
+        HeaderAlignmentHorz = taCenter
+        Width = 102
+      end
+    end
+    object g_mainLevel1: TcxGridLevel
+      GridView = g_mainDBTableView1
+    end
+  end
+  object md_list: TdxMemData
+    Indexes = <>
+    SortOptions = []
+    Left = 104
+    Top = 144
+    object md_listph_drug: TStringField
+      DisplayWidth = 20
+      FieldName = 'ph_drug'
+    end
+    object md_listph_des: TStringField
+      FieldName = 'ph_des'
+      Size = 60
+    end
+    object md_listmd_amt: TFloatField
+      FieldName = 'md_amt'
+    end
+  end
+  object ds_list: TDataSource
+    DataSet = md_list
+    Left = 190
+    Top = 150
+  end
+  object cds_update: TClientDataSet
+    Aggregates = <>
+    Params = <>
+    ProviderName = 'dsp_cmd'
+    RemoteServer = dm_master.socket_conn
+    Left = 85
+    Top = 202
+  end
+  object cds_genno: TClientDataSet
+    Aggregates = <>
+    Params = <>
+    ProviderName = 'dsp_genno'
+    RemoteServer = dm_master.socket_conn
+    Left = 268
+    Top = 195
+  end
+  object siLang1: TsiLang
+    Version = '6.5'
+    StringsTypes.Strings = (
+      'TIB_STRINGLIST'
+      'TSTRINGLIST')
+    NumOfLanguages = 2
+    LangDispatcher = dm_master.siLangDispatcher1
+    LangDelim = 1
+    LangNames.Strings = (
+      'Thai'
+      'English')
+    Language = 'Thai'
+    ExcludedProperties.Strings = (
+      'Category'
+      'SecondaryShortCuts'
+      'HelpKeyword'
+      'InitialDir'
+      'HelpKeyword'
+      'ActivePage'
+      'ImeName'
+      'DefaultExt'
+      'FileName'
+      'FieldName'
+      'PickList'
+      'DisplayFormat'
+      'EditMask'
+      'KeyList'
+      'LookupDisplayFields'
+      'DropDownSpecRow'
+      'TableName'
+      'DatabaseName'
+      'IndexName'
+      'MasterFields')
+    Left = 365
+    Top = 173
+    TranslationData = {
+      73007400430061007000740069006F006E0073005F0055006E00690063006F00
+      640065000D000A005400660072006D004400650070006F007300690074004400
+      44000100400E070E340E190E210E310E140E080E330E010001000D000A006300
+      7800540061006200530068006500650074003100010063007800540061006200
+      530068006500650074003100010001000D000A004C006100620065006C003400
+      0100400E250E020E170E350E480E1A0E310E0D0E0A0E350E20003A0001000100
+      0D000A006C005F0066006E005F006400650070006F007300690074005F006E00
+      6F00010058005800580058002D00580058005800580058005800010001000D00
+      0A006C005F006F0070005F0068006E0001006C005F006F0070005F0068006E00
+      010001000D000A004C006100620065006C003700010048004E0020003A000100
+      01000D000A004C006100620065006C00350001000A0E370E480E2D0E1C0E390E
+      490E1B0E480E270E220E20003A00010001000D000A006C005F00700074006E00
+      61006D0065000100500054004E0041004D004500010001000D000A004C006100
+      620065006C0031000100230E2B0E310E2A0E010001000D000A004C0061006200
+      65006C00310038000100040E330E2D0E180E340E1A0E320E220E010001000D00
+      0A004C006100620065006C00320030000100080E330E190E270E190E400E070E
+      340E190E210E310E140E080E330E010001000D000A004C006100620065006C00
+      3200010041004E0020003A00010001000D000A006C005F00690070005F006100
+      6E000100690070005F0061006E00010001000D000A0062005F00610064006400
+      0100400E1E0E340E480E210E2800460035002900010001000D000A0062005F00
+      73006100760065000100220E370E190E220E310E190E28004600390029000100
+      01000D000A0062005F0063006C006500610072000100250E490E320E070E040E
+      480E320E010001000D000A0062005F00730061007600650061006C006C000100
+      1A0E310E190E170E360E010E010001000D000A00630062005F00730065006C00
+      6500630074000100170E2F004500010001000D000A00740076005F0066006E00
+      5F00630064000100230E2B0E310E2A0E010001000D000A00740076005F006600
+      6E005F006400650073007400680069000100040E330E2D0E180E340E1A0E320E
+      220E010001000D000A00740076005F0066006E005F0061006D0074005F007000
+      610079000100080E330E190E270E190E400E070E340E190E210E310E140E080E
+      330E010001000D000A0067005F006D00610069006E004C006500760065006C00
+      31000100010001000D000A0073007400480069006E00740073005F0055006E00
+      690063006F00640065000D000A005400660072006D004400650070006F007300
+      69007400440044000100010001000D000A006300780050006100670065004300
+      6F006E00740072006F006C0031000100010001000D000A006300780054006100
+      62005300680065006500740031000100010001000D000A004C00610062006500
+      6C0034000100010001000D000A006C005F0066006E005F006400650070006F00
+      7300690074005F006E006F000100010001000D000A006C005F006F0070005F00
+      68006E000100010001000D000A004C006100620065006C003700010001000100
+      0D000A004C006100620065006C0035000100010001000D000A006C005F007000
+      74006E0061006D0065000100010001000D000A00530068006100700065003200
+      0100010001000D000A005300680061007000650031000100010001000D000A00
+      5300680061007000650034000100010001000D000A004C006100620065006C00
+      31000100010001000D000A004C006100620065006C0031003800010001000100
+      0D000A004C006100620065006C00320030000100010001000D000A004C006100
+      620065006C0032000100010001000D000A006C005F00690070005F0061006E00
+      0100010001000D000A006800620065005F0063006F0064006500010001000100
+      0D000A0065005F0066006E005F006400650073000100010001000D000A006500
+      5F0061006D0074000100010001000D000A0062005F0061006400640001000100
+      01000D000A0062005F0073006100760065000100010001000D000A0062005F00
+      63006C006500610072000100010001000D000A0062005F007300610076006500
+      61006C006C000100010001000D000A00630062005F00730065006C0065006300
+      74000100010001000D000A0067005F006D00610069006E000100010001000D00
+      0A007300740044006900730070006C00610079004C006100620065006C007300
+      5F0055006E00690063006F00640065000D000A006D0064005F006C0069007300
+      7400700068005F0064007200750067000100700068005F006400720075006700
+      010001000D000A006D0064005F006C00690073007400700068005F0064006500
+      73000100700068005F00640065007300010001000D000A006D0064005F006C00
+      6900730074006D0064005F0061006D00740001006D0064005F0061006D007400
+      010001000D000A007300740046006F006E00740073005F0055006E0069006300
+      6F00640065000D000A005400660072006D004400650070006F00730069007400
+      4400440001004D0053002000530061006E007300200053006500720069006600
+      01005400610068006F006D0061000D000A0062005F0063006C00650061007200
+      01004D0053002000530061006E00730020005300650072006900660001005400
+      610068006F006D0061000D000A00730074004D0075006C00740069004C006900
+      6E00650073005F0055006E00690063006F00640065000D000A00680062006500
+      5F0063006F00640065002E00500072006F007000650072007400690065007300
+      2E004C006F006F006B00750070004900740065006D0073000100010001000D00
+      0A0065005F0066006E005F006400650073002E00500072006F00700065007200
+      74006900650073002E004C006F006F006B00750070004900740065006D007300
+      0100010001000D000A007300740044006C006700730043006100700074006900
+      6F006E0073005F0055006E00690063006F00640065000D000A00570061007200
+      6E0069006E00670001005700610072006E0069006E006700010001000D000A00
+      4500720072006F00720001004500720072006F007200010001000D000A004900
+      6E0066006F0072006D006100740069006F006E00010049006E0066006F007200
+      6D006100740069006F006E00010001000D000A0043006F006E00660069007200
+      6D00010043006F006E006600690072006D00010001000D000A00590065007300
+      01002600590065007300010001000D000A004E006F00010026004E006F000100
+      01000D000A004F004B0001004F004B00010001000D000A00430061006E006300
+      65006C000100430061006E00630065006C00010001000D000A00410062006F00
+      7200740001002600410062006F0072007400010001000D000A00520065007400
+      720079000100260052006500740072007900010001000D000A00490067006E00
+      6F007200650001002600490067006E006F0072006500010001000D000A004100
+      6C006C000100260041006C006C00010001000D000A004E006F00200054006F00
+      200041006C006C0001004E0026006F00200074006F00200041006C006C000100
+      01000D000A00590065007300200054006F00200041006C006C00010059006500
+      7300200074006F002000260041006C006C00010001000D000A00480065006C00
+      700001002600480065006C007000010001000D000A0073007400530074007200
+      69006E00670073005F0055006E00690063006F00640065000D000A0073007400
+      4F00740068006500720053007400720069006E00670073005F0055006E006900
+      63006F00640065000D000A005400660072006D004400650070006F0073006900
+      7400440044002E00480065006C007000460069006C0065000100010001000D00
+      0A006800620065005F0063006F00640065002E00500072006F00700065007200
+      74006900650073002E0045006400690074004D00610073006B00010001000100
+      0D000A006800620065005F0063006F00640065002E00500072006F0070006500
+      720074006900650073002E0049006D0065004E0061006D006500010001000100
+      0D000A006800620065005F0063006F00640065002E0054006500780074000100
+      010001000D000A0065005F0066006E005F006400650073002E00500072006F00
+      70006500720074006900650073002E0049006D0065004E0061006D0065000100
+      010001000D000A0065005F0066006E005F006400650073002E00540065007800
+      74000100010001000D000A0065005F0061006D0074002E00500072006F007000
+      6500720074006900650073002E0044006900730070006C006100790046006F00
+      72006D0061007400010030002E0030003000010001000D000A0065005F006100
+      6D0074002E00500072006F0070006500720074006900650073002E0045006400
+      6900740046006F0072006D00610074000100010001000D000A0065005F006100
+      6D0074002E00500072006F0070006500720074006900650073002E0049006D00
+      65004E0061006D0065000100010001000D000A0065005F0061006D0074002E00
+      500072006F0070006500720074006900650073002E004E0075006C006C005300
+      7400720069006E006700010030002E003000300020001A0E320E170E01000100
+      0D000A00630062005F00730065006C006500630074002E00500072006F007000
+      6500720074006900650073002E00430061007000740069006F006E0001000100
+      01000D000A00630062005F00730065006C006500630074002E00500072006F00
+      70006500720074006900650073002E0044006900730070006C00610079004300
+      6800650063006B006500640001005400720075006500010001000D000A006300
+      62005F00730065006C006500630074002E00500072006F007000650072007400
+      6900650073002E0044006900730070006C006100790047007200610079006500
+      64000100010001000D000A00630062005F00730065006C006500630074002E00
+      500072006F0070006500720074006900650073002E0044006900730070006C00
+      6100790055006E0063006800650063006B00650064000100460061006C007300
+      6500010001000D000A00740076005F0066006E005F00630064002E0041006C00
+      7400650072006E00610074006500430061007000740069006F006E0001000100
+      01000D000A00730074004C006F00630061006C00650073005F0055006E006900
+      63006F00640065000D000A007300740043006F006C006C006500630074006900
+      6F006E0073005F0055006E00690063006F00640065000D000A00680062006500
+      5F0063006F00640065002E00500072006F007000650072007400690065007300
+      2E0042007500740074006F006E0073005B0030005D002E004300610070007400
+      69006F006E000100010001000D000A00740076005F0066006E005F0064006500
+      73007400680069002E00500072006F0070006500720074006900650073002E00
+      4C0069007300740043006F006C0075006D006E0073005B0030005D002E004300
+      61007000740069006F006E000100700068005F0074007200610064006E006100
+      6D006500010001000D000A00740076005F0066006E005F006400650073007400
+      680069002E00500072006F0070006500720074006900650073002E004C006900
+      7300740043006F006C0075006D006E0073005B0030005D002E00460069006500
+      6C0064004E0061006D0065000100700068005F0074007200610064006E006100
+      6D006500010001000D000A007300740043006800610072005300650074007300
+      5F0055006E00690063006F00640065000D000A005400660072006D0044006500
+      70006F00730069007400440044000100440045004600410055004C0054005F00
+      43004800410052005300450054000100440045004600410055004C0054005F00
+      43004800410052005300450054000D000A0062005F0063006C00650061007200
+      0100440045004600410055004C0054005F004300480041005200530045005400
+      0100440045004600410055004C0054005F004300480041005200530045005400
+      0D000A00}
+  end
+  object ActionList1: TActionList
+    Left = 332
+    Top = 102
+    object atAdd: TAction
+      Caption = #3648#3614#3636#3656#3617'(F5)'
+      ShortCut = 116
+      OnExecute = atAddExecute
+    end
+    object atConfirm: TAction
+      Caption = #3618#3639#3609#3618#3633#3609'(F7)'
+      Enabled = False
+      ShortCut = 118
+      OnExecute = atConfirmExecute
+    end
+    object atSave: TAction
+      Caption = #3610#3633#3609#3607#3638#3585'(8)'
+      Enabled = False
+      ShortCut = 119
+      OnExecute = atSaveExecute
+    end
+    object atClear: TAction
+      Caption = #3621#3657#3634#3591#3588#3656#3634
+      OnExecute = atClearExecute
+    end
+    object atDocument: TAction
+      Caption = #3614#3636#3617#3614#3660#3648#3629#3585#3626#3634#3619'(F12)'
+      Enabled = False
+      ShortCut = 123
+      OnExecute = atDocumentExecute
+    end
+    object atClose: TAction
+      Caption = #3611#3636#3604
+      OnExecute = atCloseExecute
+    end
+  end
+end

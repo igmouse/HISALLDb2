@@ -1,0 +1,57 @@
+package HISKHS;
+
+{$R *.res}
+{$ALIGN 8}
+{$ASSERTIONS ON}
+{$BOOLEVAL OFF}
+{$DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{$LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$DESCRIPTION 'Hospital Information System'}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl,
+  dbrtl,
+  dsnap,
+  vclactnband,
+  vclx,
+  vcldb,
+  cxLibraryVCLD7,
+  dxThemeD7,
+  cxEditorsVCLD7,
+  cxDataD7,
+  vcljpg,
+  cxPageControlVCLD7,
+  cxExtEditorsVCLD7,
+  cxExportVCLD7,
+  dxBarD7,
+  TSiLang_D7,
+  dsnapcon,
+  adortl,
+  dxComnD7,
+  cxGridD7;
+
+contains
+  HisComboBox in 'HisComboBox.pas',
+  ConstantKHSUnit in '..\KHS Common\ConstantKHSUnit.pas',
+  CommonKHS in '..\KHS Common\CommonKHS.pas',
+  HisLookUpUnit in 'HisLookUpUnit.pas' {HisLookupFrm};
+
+end.

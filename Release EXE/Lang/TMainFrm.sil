@@ -1,0 +1,29 @@
+[Captions]
+TMainFrm.ac_fnm_master=ข้อมูลหลักการเงิน~!@#$FIN Master File~!@#$
+TMainFrm.ac_marketing_master=ข้อมูลหลักการตลาด~!@#$Ck Up Master File~!@#$
+TMainFrm.ac_refresh=เตรียมฐานข้อมูลใหม่~!@#$Rrefresh~!@#$
+TMainFrm.ac_reg_master=ข้อมูลหลักเวชระเบียน~!@#$MRC Master File~!@#$
+TMainFrm.ac_register=เวชระเบียน~!@#$Registration~!@#$
+TMainFrm.bb_change=English~!@#$~!@#$
+TMainFrm.bb_login=LOG IN~!@#$LOG IN~!@#$
+TMainFrm.bb_logout=LOG OUT~!@#$LOG OUT~!@#$
+TMainFrm.bsi_change_lang=Change language~!@#$~!@#$
+TMainFrm.bsi_database=Database~!@#$Database~!@#$
+TMainFrm.dxBarButton4=E&xit~!@#$EXIT~!@#$
+TMainFrm.dxBarButton5=-~!@#$-~!@#$
+TMainFrm.nb_appointment=นัดแพทย์~!@#$Appointment~!@#$
+TMainFrm.nb_cashipd=การเงินใน~!@#$FIN-IPD~!@#$
+TMainFrm.nb_cashopd=การเงินนอก~!@#$FIN-OPD~!@#$
+TMainFrm.nbg_cash=ระบบการเงิน~!@#$FIN System~!@#$
+TMainFrm.nbg_refresh=เตรียมฐานข้อมูล~!@#$Refresh Master~!@#$
+TMainFrm.nbg_reg=ระบบเวชระเบียน~!@#$Registration System~!@#$
+TMainFrm.ndg_master=ข้อมูลหลัก~!@#$Master File~!@#$
+TMainFrm.TMainFrm=Registration~!@#$Registration~!@#$
+
+[Language names - for internal use only!]
+Language_1=Thai
+Language_2=English
+
+[OPTIONS]
+DELIMITER=~!@#$
+

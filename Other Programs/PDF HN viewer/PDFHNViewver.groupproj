@@ -1,0 +1,48 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{9F446548-9BD3-492B-AD01-4BEC046E4309}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="PDFHNViewer.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\TesProject.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="PDFHNViewer">
+			<MSBuild Projects="PDFHNViewer.dproj"/>
+		</Target>
+		<Target Name="PDFHNViewer:Clean">
+			<MSBuild Targets="Clean" Projects="PDFHNViewer.dproj"/>
+		</Target>
+		<Target Name="PDFHNViewer:Make">
+			<MSBuild Targets="Make" Projects="PDFHNViewer.dproj"/>
+		</Target>
+		<Target Name="TesProject">
+			<MSBuild Projects="Test\TesProject.dproj"/>
+		</Target>
+		<Target Name="TesProject:Clean">
+			<MSBuild Targets="Clean" Projects="Test\TesProject.dproj"/>
+		</Target>
+		<Target Name="TesProject:Make">
+			<MSBuild Targets="Make" Projects="Test\TesProject.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="PDFHNViewer;TesProject"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="PDFHNViewer:Clean;TesProject:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="PDFHNViewer:Make;TesProject:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>

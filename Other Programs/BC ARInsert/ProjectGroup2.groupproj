@@ -1,0 +1,48 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{70E22C65-E0D5-4518-86BF-344F0F5B555B}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="BCAR.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="C:\Delphi\Components\Components D14\HISKHS.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="BCAR">
+			<MSBuild Projects="BCAR.dproj"/>
+		</Target>
+		<Target Name="BCAR:Clean">
+			<MSBuild Targets="Clean" Projects="BCAR.dproj"/>
+		</Target>
+		<Target Name="BCAR:Make">
+			<MSBuild Targets="Make" Projects="BCAR.dproj"/>
+		</Target>
+		<Target Name="HISKHS">
+			<MSBuild Projects="C:\Delphi\Components\Components D14\HISKHS.dproj"/>
+		</Target>
+		<Target Name="HISKHS:Clean">
+			<MSBuild Targets="Clean" Projects="C:\Delphi\Components\Components D14\HISKHS.dproj"/>
+		</Target>
+		<Target Name="HISKHS:Make">
+			<MSBuild Targets="Make" Projects="C:\Delphi\Components\Components D14\HISKHS.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="BCAR;HISKHS"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="BCAR:Clean;HISKHS:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="BCAR:Make;HISKHS:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>

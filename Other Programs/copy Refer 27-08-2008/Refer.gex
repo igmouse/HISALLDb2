@@ -1,0 +1,9 @@
+[General]
+Name=Refer
+Project=1
+[Classes]
+Count=4
+Class0="TFrmRefer","TForm","ReferUnit","16","E:\Projects\HIS\KNT NEW\Other Programs\Refer\ReferUnit.pas"
+Class1="TFN_Assign","TComponent","CommonKHS","90","E:\Projects\HIS\KNT NEW\KHS Common\CommonKHS.pas"
+Class2="TcxFrameControl","TWinControl","CommonKHS","179","E:\Projects\HIS\KNT NEW\KHS Common\CommonKHS.pas"
+Class3="TForm1","TForm","Unit1","10","E:\Projects\HIS\KNT NEW\Other Programs\Refer\Unit1.pas"

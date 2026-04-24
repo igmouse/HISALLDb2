@@ -1,0 +1,48 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{35EA2275-3698-4214-BCF2-6F60B1F1BED8}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="PDFViewer.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="..\Test\PDFVerwer1.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="PDFViewer">
+			<MSBuild Projects="PDFViewer.dproj"/>
+		</Target>
+		<Target Name="PDFViewer:Clean">
+			<MSBuild Targets="Clean" Projects="PDFViewer.dproj"/>
+		</Target>
+		<Target Name="PDFViewer:Make">
+			<MSBuild Targets="Make" Projects="PDFViewer.dproj"/>
+		</Target>
+		<Target Name="PDFVerwer1">
+			<MSBuild Projects="..\Test\PDFVerwer1.dproj"/>
+		</Target>
+		<Target Name="PDFVerwer1:Clean">
+			<MSBuild Targets="Clean" Projects="..\Test\PDFVerwer1.dproj"/>
+		</Target>
+		<Target Name="PDFVerwer1:Make">
+			<MSBuild Targets="Make" Projects="..\Test\PDFVerwer1.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="PDFViewer;PDFVerwer1"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="PDFViewer:Clean;PDFVerwer1:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="PDFViewer:Make;PDFVerwer1:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>

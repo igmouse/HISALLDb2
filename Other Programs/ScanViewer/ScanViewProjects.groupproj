@@ -1,0 +1,54 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{3BBD57E7-2A30-4DC9-AF64-9054B93038CD}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="ScanViewer.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="..\PDFViewer1\PDF\PDFViewer.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="..\..\..\MRH NEW D14\Other Programs\PDFViewwe1\PDF\PDFViewer.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="..\..\..\MRH NEW D14 - bk2\Other Programs\PDFViewwe1\PDF\PDFViewer.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="ScanViewer">
+			<MSBuild Projects="ScanViewer.dproj"/>
+		</Target>
+		<Target Name="ScanViewer:Clean">
+			<MSBuild Targets="Clean" Projects="ScanViewer.dproj"/>
+		</Target>
+		<Target Name="ScanViewer:Make">
+			<MSBuild Targets="Make" Projects="ScanViewer.dproj"/>
+		</Target>
+		<Target Name="PDFViewer">
+			<MSBuild Projects="..\..\..\MRH NEW D14 - bk2\Other Programs\PDFViewwe1\PDF\PDFViewer.dproj"/>
+		</Target>
+		<Target Name="PDFViewer:Clean">
+			<MSBuild Targets="Clean" Projects="..\..\..\MRH NEW D14 - bk2\Other Programs\PDFViewwe1\PDF\PDFViewer.dproj"/>
+		</Target>
+		<Target Name="PDFViewer:Make">
+			<MSBuild Targets="Make" Projects="..\..\..\MRH NEW D14 - bk2\Other Programs\PDFViewwe1\PDF\PDFViewer.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="ScanViewer;PDFViewer;PDFViewer;PDFViewer"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="ScanViewer:Clean;PDFViewer:Clean;PDFViewer:Clean;PDFViewer:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="ScanViewer:Make;PDFViewer:Make;PDFViewer:Make;PDFViewer:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>

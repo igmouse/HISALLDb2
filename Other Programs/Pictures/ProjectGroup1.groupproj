@@ -1,0 +1,48 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{C8C41F70-A645-4034-984E-333039A5187F}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="OPDCardPicture.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Project11.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="OPDCardPicture">
+			<MSBuild Projects="OPDCardPicture.dproj"/>
+		</Target>
+		<Target Name="OPDCardPicture:Clean">
+			<MSBuild Targets="Clean" Projects="OPDCardPicture.dproj"/>
+		</Target>
+		<Target Name="OPDCardPicture:Make">
+			<MSBuild Targets="Make" Projects="OPDCardPicture.dproj"/>
+		</Target>
+		<Target Name="Project11">
+			<MSBuild Projects="Project11.dproj"/>
+		</Target>
+		<Target Name="Project11:Clean">
+			<MSBuild Targets="Clean" Projects="Project11.dproj"/>
+		</Target>
+		<Target Name="Project11:Make">
+			<MSBuild Targets="Make" Projects="Project11.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="OPDCardPicture;Project11"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="OPDCardPicture:Clean;Project11:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="OPDCardPicture:Make;Project11:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>

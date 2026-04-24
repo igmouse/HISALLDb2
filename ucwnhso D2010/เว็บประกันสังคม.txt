@@ -1,0 +1,44 @@
+https://www.sso.go.th/esv/hospital/login.do
+https://www.sso.go.th/esv/hospital/mainMenuHospital.do
+https://www.sso.go.th/esv/hospital/hospital01SelectHospital.do
+
+
+procedure TFrmMain.GetInputByName(name, value: string);
+var
+  HTMLDocument3:IHTMLDocument3;
+  input: IHtmlinputelement;
+  C: IHTMLElementCollection;
+  i :Integer;
+begin
+  HTMLDocument3 := WebBrowser1.Document as IHTMLDocument3;
+  C := HTMLDocument3.getElementsByName(name);
+  for i := 0 to c.length-1 do
+  begin
+     input := c.item(I, EmptyParam) as IHtmlinputelement;
+     input.value := value;
+  end;
+end;
+
+procedure TFrmMain.Button4Click(Sender: TObject);
+var
+  Documento: OleVariant;
+  Elementos: OleVariant;
+  I: Integer;
+  HTMLDocument3:IHTMLDocument3;
+  C: IHTMLElementCollection;
+  ix: IHTMLElement;
+begin
+  GetInputByName('login', '221001501');
+  GetInputByName('password', 'emergency');
+
+  HTMLDocument3 := WebBrowser1.Document as IHTMLDocument3;
+
+  C := HTMLDocument3.getElementsByTagName('*');
+  for i := 0 to c.length-1 do
+  begin
+    ix := c.item(i, EmptyParam) as IHTMLElement;
+    if ((ix.tagName='BUTTON') and (ix.className='btn btn-primary')) then
+    begin
+      ix.click;
+    end;
+  end;

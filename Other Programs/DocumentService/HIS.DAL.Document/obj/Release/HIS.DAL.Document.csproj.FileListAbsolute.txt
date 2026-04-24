@@ -1,0 +1,23 @@
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Release\HIS.DAL.Document.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Release\HIS.DAL.Document.pdb
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Release\FluentNHibernate.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Release\IBM.Data.DB2.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Release\Iesi.Collections.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Release\NHibernate.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Release\FluentNHibernate.xml
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Release\Iesi.Collections.xml
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\bin\Release\NHibernate.xml
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\obj\Release\HIS.DAL.Document.csprojResolveAssemblyReference.cache
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\obj\Release\HIS.DAL.Document.dll
+C:\Projects\HIS C#\DocumentService\HIS.DAL.Document\obj\Release\HIS.DAL.Document.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Release\HIS.DAL.Document.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Release\HIS.DAL.Document.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Release\FluentNHibernate.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Release\Iesi.Collections.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Release\NHibernate.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Release\FluentNHibernate.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Release\Iesi.Collections.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\bin\Release\NHibernate.xml
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\obj\Release\HIS.DAL.Document.csprojResolveAssemblyReference.cache
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\obj\Release\HIS.DAL.Document.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\HIS.DAL.Document\obj\Release\HIS.DAL.Document.pdb

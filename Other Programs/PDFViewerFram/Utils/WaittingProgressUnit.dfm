@@ -1,0 +1,73 @@
+object frmWaitingProgress: TfrmWaitingProgress
+  Left = 0
+  Top = 0
+  BorderStyle = bsNone
+  Caption = 'frmWaitingProgress'
+  ClientHeight = 84
+  ClientWidth = 235
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  FormStyle = fsStayOnTop
+  OldCreateOrder = False
+  Position = poMainFormCenter
+  PixelsPerInch = 96
+  TextHeight = 13
+  object cxPageControl1: TcxPageControl
+    Left = 0
+    Top = 0
+    Width = 235
+    Height = 84
+    Align = alClient
+    TabOrder = 0
+    Properties.ActivePage = cxTabSheet1
+    Properties.CustomButtons.Buttons = <>
+    Properties.HideTabs = True
+    ExplicitLeft = 112
+    ExplicitTop = 15
+    ExplicitWidth = 289
+    ExplicitHeight = 193
+    ClientRectBottom = 83
+    ClientRectLeft = 1
+    ClientRectRight = 234
+    ClientRectTop = 1
+    object cxTabSheet1: TcxTabSheet
+      Caption = 'cxTabSheet1'
+      ImageIndex = 0
+      object Shape1: TShape
+        Left = 0
+        Top = 0
+        Width = 233
+        Height = 82
+        Align = alClient
+        Brush.Style = bsClear
+        ExplicitLeft = -3
+      end
+      object AdvWiiProgressBar1: TAdvWiiProgressBar
+        Left = 18
+        Top = 17
+        Width = 50
+        Height = 50
+        Appearance.BlockBorderColorActive = clNone
+        Appearance.BlockColor = clRed
+        Padding = 4
+      end
+      object cxLabel1: TcxLabel
+        Left = 80
+        Top = 24
+        Caption = 'Waiting...'
+        ParentFont = False
+        Style.Font.Charset = DEFAULT_CHARSET
+        Style.Font.Color = clWindowText
+        Style.Font.Height = -27
+        Style.Font.Name = 'Tahoma'
+        Style.Font.Style = [fsBold]
+        Style.IsFontAssigned = True
+        Transparent = True
+      end
+    end
+  end
+end

@@ -1,0 +1,456 @@
+object frameCompensationDespression: TframeCompensationDespression
+  Left = 0
+  Top = 0
+  Width = 451
+  Height = 304
+  Align = alClient
+  TabOrder = 0
+  object sbMain: THISScrollBox
+    Left = 0
+    Top = 0
+    Width = 451
+    Height = 270
+    Align = alClient
+    TabOrder = 0
+    object AdvToolPanel3: TAdvToolPanel
+      Left = 3
+      Top = 288
+      Width = 527
+      Height = 142
+      BackgroundTransparent = False
+      BackGroundPosition = bpTopLeft
+      Button3D = False
+      HoverButtonColor = 14483455
+      HoverButtonColorTo = 6013175
+      DownButtonColor = 557032
+      DownButtonColorTo = 8182519
+      CaptionButton = False
+      ColorTo = 13007698
+      GradientDirection = gdVertical
+      DockDots = True
+      CaptionGradientDirection = gdVertical
+      FocusCaptionFontColor = clBlack
+      FocusCaptionColor = 9758459
+      FocusCaptionColorTo = 1414638
+      NoFocusCaptionFontColor = clWhite
+      NoFocusCaptionColor = 14059353
+      NoFocusCaptionColorTo = 9648131
+      CloseHint = 'Close panel'
+      LockHint = 'Lock panel'
+      UnlockHint = 'Unlock panel'
+      Sections = <>
+      SectionLayout.CaptionColor = 16244422
+      SectionLayout.CaptionColorTo = 14060643
+      SectionLayout.CaptionFontColor = 8661248
+      SectionLayout.CaptionRounded = False
+      SectionLayout.Corners = scRectangle
+      SectionLayout.BackGroundColor = 16248798
+      SectionLayout.BackGroundColorTo = 16242365
+      SectionLayout.BorderColor = clWhite
+      SectionLayout.BorderWidth = 1
+      SectionLayout.BackGroundGradientDir = gdVertical
+      SectionLayout.Indent = 4
+      SectionLayout.Spacing = 4
+      SectionLayout.ItemFontColor = 11876608
+      SectionLayout.ItemHoverTextColor = 11876608
+      SectionLayout.ItemHoverUnderline = True
+      SectionLayout.UnderLineCaption = False
+      ShowCaptionBorder = False
+      Version = '1.5.5.7'
+      object Label90: TLabel
+        Left = 186
+        Top = 44
+        Width = 139
+        Height = 13
+        Caption = #3605#3657#3629#3591#3585#3634#3619#3586#3629#3648#3610#3636#3585#3594#3604#3648#3594#3618#3627#3619#3639#3629#3652#3617#3656' ?'
+      end
+      object Label3: TLabel
+        Left = 146
+        Top = 104
+        Width = 44
+        Height = 13
+        Caption = #3588#3656#3634#3651#3594#3657#3592#3656#3634#3618' '
+      end
+      object Label4: TLabel
+        Left = 314
+        Top = 104
+        Width = 20
+        Height = 13
+        Caption = #3610#3634#3607
+      end
+      object rdNot_request: TAdvOfficeRadioButton
+        Left = 256
+        Top = 63
+        Width = 71
+        Height = 17
+        TabOrder = 0
+        Alignment = taLeftJustify
+        Caption = #3652#3617#3656#3586#3629#3648#3610#3636#3585
+        GroupIndex = 1
+        ReturnIsTab = False
+        Version = '1.3.5.0'
+      end
+      object rdRequest: TAdvOfficeRadioButton
+        Left = 186
+        Top = 63
+        Width = 51
+        Height = 17
+        TabOrder = 1
+        Alignment = taLeftJustify
+        Caption = #3586#3629#3648#3610#3636#3585
+        GroupIndex = 1
+        ReturnIsTab = False
+        Version = '1.3.5.0'
+      end
+      object AdvGlassButton13: TAdvGlassButton
+        Left = 460
+        Top = 0
+        Width = 21
+        Height = 20
+        BackColor = clBlack
+        Caption = '...'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = []
+        ForeColor = clWhite
+        GlowColor = 16760205
+        InnerBorderColor = clBlack
+        OuterBorderColor = clWhite
+        ParentFont = False
+        ShineColor = clWhite
+        TabOrder = 2
+        Version = '1.3.0.0'
+        OnClick = ClearClick
+      end
+      object edCharges: TAdvMoneyEdit
+        Left = 196
+        Top = 101
+        Width = 114
+        Height = 21
+        EditType = etFloat
+        EmptyTextStyle = []
+        Precision = 2
+        LabelFont.Charset = DEFAULT_CHARSET
+        LabelFont.Color = clWindowText
+        LabelFont.Height = -11
+        LabelFont.Name = 'Tahoma'
+        LabelFont.Style = []
+        Lookup.Separator = ';'
+        Color = clWindow
+        TabOrder = 3
+        Text = '0.00'
+        Visible = True
+        Version = '1.1.2.4'
+        CalculatorLook.ButtonWidth = 24
+        CalculatorLook.ButtonHeight = 24
+        CalculatorLook.ButtonColor = clSilver
+        CalculatorLook.Color = clWhite
+        CalculatorLook.Flat = False
+        CalculatorLook.Font.Charset = DEFAULT_CHARSET
+        CalculatorLook.Font.Color = clWindowText
+        CalculatorLook.Font.Height = -11
+        CalculatorLook.Font.Name = 'Tahoma'
+        CalculatorLook.Font.Style = []
+      end
+    end
+    object AdvToolPanel2: TAdvToolPanel
+      Left = 3
+      Top = 204
+      Width = 527
+      Height = 78
+      BackgroundTransparent = False
+      BackGroundPosition = bpTopLeft
+      Button3D = False
+      HoverButtonColor = 14483455
+      HoverButtonColorTo = 6013175
+      DownButtonColor = 557032
+      DownButtonColorTo = 8182519
+      CaptionButton = False
+      ColorTo = 13007698
+      GradientDirection = gdVertical
+      DockDots = True
+      CaptionGradientDirection = gdVertical
+      FocusCaptionFontColor = clBlack
+      FocusCaptionColor = 9758459
+      FocusCaptionColorTo = 1414638
+      NoFocusCaptionFontColor = clWhite
+      NoFocusCaptionColor = 14059353
+      NoFocusCaptionColorTo = 9648131
+      CloseHint = 'Close panel'
+      LockHint = 'Lock panel'
+      UnlockHint = 'Unlock panel'
+      Sections = <>
+      SectionLayout.CaptionColor = 16244422
+      SectionLayout.CaptionColorTo = 14060643
+      SectionLayout.CaptionFontColor = 8661248
+      SectionLayout.CaptionRounded = False
+      SectionLayout.Corners = scRectangle
+      SectionLayout.BackGroundColor = 16248798
+      SectionLayout.BackGroundColorTo = 16242365
+      SectionLayout.BorderColor = clWhite
+      SectionLayout.BorderWidth = 1
+      SectionLayout.BackGroundGradientDir = gdVertical
+      SectionLayout.Indent = 4
+      SectionLayout.Spacing = 4
+      SectionLayout.ItemFontColor = 11876608
+      SectionLayout.ItemHoverTextColor = 11876608
+      SectionLayout.ItemHoverUnderline = True
+      SectionLayout.UnderLineCaption = False
+      ShowCaptionBorder = False
+      Version = '1.5.5.7'
+      object ckPsychoeducation: TAdvOfficeCheckBox
+        Left = 125
+        Top = 42
+        Width = 278
+        Height = 17
+        TabOrder = 0
+        Alignment = taLeftJustify
+        Caption = #3651#3627#3657#3626#3640#3586#3616#3634#3614#3592#3636#3605#3624#3638#3585#3625#3634' '#3650#3604#3618#3609#3633#3585#3592#3636#3605#3623#3636#3607#3618#3634'/'#3649#3614#3607#3618#3660'/'#3614#3618#3634#3610#3634#3621#3623#3636#3594#3634#3594#3637#3614
+        ReturnIsTab = False
+        Version = '1.3.5.0'
+      end
+      object AdvGlassButton2: TAdvGlassButton
+        Left = 460
+        Top = 0
+        Width = 21
+        Height = 20
+        BackColor = clBlack
+        Caption = '...'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = []
+        ForeColor = clWhite
+        GlowColor = 16760205
+        InnerBorderColor = clBlack
+        OuterBorderColor = clWhite
+        ParentFont = False
+        ShineColor = clWhite
+        TabOrder = 1
+        TabStop = False
+        Version = '1.3.0.0'
+        OnClick = ClearClick
+      end
+    end
+    object AdvToolPanel1: TAdvToolPanel
+      Left = 3
+      Top = 3
+      Width = 527
+      Height = 112
+      BackgroundTransparent = False
+      BackGroundPosition = bpTopLeft
+      Button3D = False
+      HoverButtonColor = 14483455
+      HoverButtonColorTo = 6013175
+      DownButtonColor = 557032
+      DownButtonColorTo = 8182519
+      CaptionButton = False
+      ColorTo = 13007698
+      GradientDirection = gdVertical
+      DockDots = True
+      CaptionGradientDirection = gdVertical
+      FocusCaptionFontColor = clBlack
+      FocusCaptionColor = 9758459
+      FocusCaptionColorTo = 1414638
+      NoFocusCaptionFontColor = clWhite
+      NoFocusCaptionColor = 14059353
+      NoFocusCaptionColorTo = 9648131
+      CloseHint = 'Close panel'
+      LockHint = 'Lock panel'
+      UnlockHint = 'Unlock panel'
+      Sections = <>
+      SectionLayout.CaptionColor = 16244422
+      SectionLayout.CaptionColorTo = 14060643
+      SectionLayout.CaptionFontColor = 8661248
+      SectionLayout.CaptionRounded = False
+      SectionLayout.Corners = scRectangle
+      SectionLayout.BackGroundColor = 16248798
+      SectionLayout.BackGroundColorTo = 16242365
+      SectionLayout.BorderColor = clWhite
+      SectionLayout.BorderWidth = 1
+      SectionLayout.BackGroundGradientDir = gdVertical
+      SectionLayout.Indent = 4
+      SectionLayout.Spacing = 4
+      SectionLayout.ItemFontColor = 11876608
+      SectionLayout.ItemHoverTextColor = 11876608
+      SectionLayout.ItemHoverUnderline = True
+      SectionLayout.UnderLineCaption = False
+      ShowCaptionBorder = False
+      Version = '1.5.5.7'
+      object Label1: TLabel
+        Left = 87
+        Top = 48
+        Width = 32
+        Height = 13
+        Caption = #3588#3619#3633#3657#3591#3607#3637#3656' :'
+      end
+      object Label2: TLabel
+        Left = 63
+        Top = 72
+        Width = 80
+        Height = 13
+        Caption = #3611#3656#3623#3618#3604#3657#3623#3618#3650#3619#3588#9
+      end
+      object ckCancer: TAdvOfficeCheckBox
+        Left = 125
+        Top = 69
+        Width = 43
+        Height = 17
+        TabOrder = 1
+        Alignment = taLeftJustify
+        Caption = #3617#3632#3648#3619#3655#3591
+        ReturnIsTab = False
+        Version = '1.3.5.0'
+      end
+      object ckDiabetes: TAdvOfficeCheckBox
+        Left = 181
+        Top = 69
+        Width = 59
+        Height = 17
+        TabOrder = 2
+        Alignment = taLeftJustify
+        Caption = #3648#3610#3634#3627#3623#3634#3609
+        ReturnIsTab = False
+        Version = '1.3.5.0'
+      end
+      object ckHeart: TAdvOfficeCheckBox
+        Left = 246
+        Top = 69
+        Width = 46
+        Height = 17
+        TabOrder = 3
+        Alignment = taLeftJustify
+        Caption = #3627#3633#3623#3651#3592
+        ReturnIsTab = False
+        Version = '1.3.5.0'
+      end
+      object ckStroke: TAdvOfficeCheckBox
+        Left = 294
+        Top = 69
+        Width = 98
+        Height = 17
+        TabOrder = 4
+        Alignment = taLeftJustify
+        Caption = #3627#3621#3629#3604#3648#3621#3639#3629#3604#3626#3617#3629#3591' '
+        ReturnIsTab = False
+        Version = '1.3.5.0'
+      end
+      object ckRenal_failure: TAdvOfficeCheckBox
+        Left = 398
+        Top = 69
+        Width = 82
+        Height = 17
+        TabOrder = 5
+        Alignment = taLeftJustify
+        Caption = #3652#3605#3623#3634#3618#3648#3619#3639#3657#3629#3619#3633#3591
+        ReturnIsTab = False
+        Version = '1.3.5.0'
+      end
+      object edDepressionCount: TAdvMoneyEdit
+        Left = 125
+        Top = 45
+        Width = 50
+        Height = 21
+        EditType = etNumeric
+        EmptyTextStyle = []
+        Precision = 2
+        LabelFont.Charset = DEFAULT_CHARSET
+        LabelFont.Color = clWindowText
+        LabelFont.Height = -11
+        LabelFont.Name = 'Tahoma'
+        LabelFont.Style = []
+        Lookup.Separator = ';'
+        Color = clWindow
+        TabOrder = 0
+        Text = '0'
+        Visible = True
+        Version = '1.1.2.4'
+        CalculatorLook.ButtonWidth = 24
+        CalculatorLook.ButtonHeight = 24
+        CalculatorLook.ButtonColor = clSilver
+        CalculatorLook.Color = clWhite
+        CalculatorLook.Flat = False
+        CalculatorLook.Font.Charset = DEFAULT_CHARSET
+        CalculatorLook.Font.Color = clWindowText
+        CalculatorLook.Font.Height = -11
+        CalculatorLook.Font.Name = 'Tahoma'
+        CalculatorLook.Font.Style = []
+      end
+      object AdvGlassButton1: TAdvGlassButton
+        Left = 460
+        Top = 0
+        Width = 21
+        Height = 20
+        BackColor = clBlack
+        Caption = '...'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = []
+        ForeColor = clWhite
+        GlowColor = 16760205
+        InnerBorderColor = clBlack
+        OuterBorderColor = clWhite
+        ParentFont = False
+        ShineColor = clWhite
+        TabOrder = 6
+        TabStop = False
+        Version = '1.3.0.0'
+        OnClick = ClearClick
+      end
+    end
+  end
+  object cxPageControl1: TcxPageControl
+    Left = 0
+    Top = 270
+    Width = 451
+    Height = 34
+    ActivePage = cxTabSheet1
+    Align = alBottom
+    HideTabs = True
+    TabOrder = 1
+    ClientRectBottom = 34
+    ClientRectRight = 451
+    ClientRectTop = 0
+    object cxTabSheet1: TcxTabSheet
+      Caption = 'cxTabSheet1'
+      ImageIndex = 0
+      object Label6: TLabel
+        Left = 12
+        Top = 9
+        Width = 56
+        Height = 13
+        Caption = #3623#3633#3609#3607#3637#3656#3610#3619#3636#3585#3634#3619' :'
+      end
+      object bSave: TcxButton
+        Left = 179
+        Top = 6
+        Width = 75
+        Height = 21
+        Caption = #3610#3633#3609#3607#3638#3585
+        TabOrder = 0
+      end
+      object deVisitDate: TcxDateEdit
+        Left = 70
+        Top = 6
+        Properties.SaveTime = False
+        Properties.ShowTime = False
+        TabOrder = 1
+        Width = 103
+      end
+      object bClose: TcxButton
+        Left = 457
+        Top = 6
+        Width = 75
+        Height = 21
+        Cancel = True
+        Caption = #3611#3636#3604
+        TabOrder = 2
+      end
+    end
+  end
+end

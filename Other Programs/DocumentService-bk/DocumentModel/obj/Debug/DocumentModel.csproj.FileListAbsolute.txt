@@ -1,0 +1,16 @@
+C:\Projects\HIS C#\DocumentService\DocumentModel\bin\Debug\DocumentModel.dll
+C:\Projects\HIS C#\DocumentService\DocumentModel\bin\Debug\DocumentModel.pdb
+C:\Projects\HIS C#\DocumentService\DocumentModel\obj\Debug\DocumentModel.dll
+C:\Projects\HIS C#\DocumentService\DocumentModel\obj\Debug\DocumentModel.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentModel\bin\Debug\DocumentModel.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentModel\bin\Debug\DocumentModel.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentModel\obj\Debug\DocumentModel.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentModel\obj\Debug\DocumentModel.pdb
+C:\Projects\Scan\DocumentService\DocumentModel\bin\Debug\DocumentModel.dll
+C:\Projects\Scan\DocumentService\DocumentModel\bin\Debug\DocumentModel.pdb
+C:\Projects\Scan\DocumentService\DocumentModel\obj\Debug\DocumentModel.dll
+C:\Projects\Scan\DocumentService\DocumentModel\obj\Debug\DocumentModel.pdb
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentModel\bin\Debug\DocumentModel.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentModel\bin\Debug\DocumentModel.pdb
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentModel\obj\Debug\DocumentModel.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentModel\obj\Debug\DocumentModel.pdb

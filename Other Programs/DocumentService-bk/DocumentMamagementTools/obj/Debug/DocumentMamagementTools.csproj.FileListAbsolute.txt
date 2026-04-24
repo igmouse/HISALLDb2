@@ -1,0 +1,25 @@
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\bin\Debug\DocumentMamagementTools.dll
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\bin\Debug\DocumentMamagementTools.pdb
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\bin\Debug\DocumentModel.dll
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\bin\Debug\DocumentModel.pdb
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.csprojResolveAssemblyReference.cache
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.dll
+C:\Projects\HIS C#\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentMamagementTools\bin\Debug\DocumentMamagementTools.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentMamagementTools\bin\Debug\DocumentMamagementTools.pdb
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.dll
+C:\Users\Chana Janpho\Documents\Visual Studio 2012\Projects\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.pdb
+C:\Projects\Scan\DocumentService\DocumentMamagementTools\bin\Debug\DocumentMamagementTools.dll
+C:\Projects\Scan\DocumentService\DocumentMamagementTools\bin\Debug\DocumentMamagementTools.pdb
+C:\Projects\Scan\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.dll
+C:\Projects\Scan\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.pdb
+C:\Projects\Scan\DocumentService\DocumentMamagementTools\bin\Debug\DocumentModel.dll
+C:\Projects\Scan\DocumentService\DocumentMamagementTools\bin\Debug\DocumentModel.pdb
+C:\Projects\Scan\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.csprojResolveAssemblyReference.cache
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentMamagementTools\bin\Debug\DocumentMamagementTools.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentMamagementTools\bin\Debug\DocumentMamagementTools.pdb
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentMamagementTools\bin\Debug\DocumentModel.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentMamagementTools\bin\Debug\DocumentModel.pdb
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.csprojResolveAssemblyReference.cache
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.dll
+C:\Projects\HIS\KNT NEW D14\Other Programs\DocumentService\DocumentMamagementTools\obj\Debug\DocumentMamagementTools.pdb

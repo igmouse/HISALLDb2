@@ -1,0 +1,895 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{CDA39382-BE6C-43D4-8317-BBD78D5F9DB3}</ProjectGuid>
+			<MainSource>HISAll_NEW.dpr</MainSource>
+			<Config Condition="'$(Config)'==''">Debug</Config>
+			<DCC_DCCCompiler>DCC32</DCC_DCCCompiler>
+			<ProjectVersion>12.0</ProjectVersion>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+			<Base>true</Base>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_1)'!=''">
+			<Cfg_1>true</Cfg_1>
+			<CfgParent>Base</CfgParent>
+			<Base>true</Base>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_2)'!=''">
+			<Cfg_2>true</Cfg_2>
+			<CfgParent>Base</CfgParent>
+			<Base>true</Base>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Base)'!=''">
+			<DCC_UnitSearchPath>E:\DC\Clever Internet Suite 7.0 Full Source\Sources;D:\Components\Delphi 2010\Components D14\CheckPassword;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+			<DCC_ExeOutput>..\Release EXE\</DCC_ExeOutput>
+			<DCC_DependencyCheckOutputName>..\Release EXE\HISAll_NEW.exe</DCC_DependencyCheckOutputName>
+			<DCC_ImageBase>00400000</DCC_ImageBase>
+			<DCC_UsePackage>vclx;vcl;vclimg;dbrtlvclx;vcl;vclimg;dbrtl;Rave77VCL;bdertl;rtl;vclactnband;xmlrtl;vcldb;vcldbx;vcltouch;dsnap;dsnapcon;TeeUI;TeeDB;Tee;vclib;ibxpress;adortl;IndyCore;IndySystem;IndyProtocols;inet;intrawebdb_100_140;Intraweb_100_140;VclSmp;vclie;websnap;webdsnap;inetdb;inetdbbde;inetdbxpress;soaprtl;vclribbon;dbexpress;DbxCommonDriver;DataSnapIndy10ServerTransport;DataSnapProviderClient;DbxClientDriver;DataSnapServer;DBXInterBaseDriver;DBXMySQLDriver;dbxcds;DBXFirebirdDriver;DBXSybaseASEDriver;DBXSybaseASADriver;DBXOracleDriver;DBXMSSQLDriver;DBXInformixDriver;DBXDb2Driver;dxCoreD14;cxLibraryD14;dxmdsD14;dxDockingD14;cxEditorsD14;cxExtEditorsD14;dxLayoutControlcxEditAdaptersD14;dxLayoutControlD14;dxsbD14;dxComnD14;cxPageControlD14;dxNavBarD14;cxGridD14;cxPivotGridD14;cxPivotGridChartD14;cxPivotGridOLAPD14;cxSchedulerD14;cxSchedulerGridD14;dxFlowChartD14;dxorgcD14;dxdborD14;cxVerticalGridD14;cxSpreadSheetD14;dxBarD14;cxBarEditItemD14;dxRibbonD14;dxBarExtItemsD14;dxBarExtDBItemsD14;dxBarDBNavD14;dxdbtrD14;dxtrmdD14;cxTreeListD14;cxTreeListdxBarPopupMenuD14;dxPSCoreD14;dxPSLnksD14;vclshlctrls;dxPScxCommonD14;dxPScxExtCommonD14;dxPSTeeChartD14;dxPsPrVwAdvD14;dxPSdxOCLnkD14;dxPSdxLCLnkD14;dxPSdxFCLnkD14;dxPSdxDBTVLnkD14;dxPSdxDBOCLnkD14;dxPSDBTeeChartD14;dxPScxSSLnkD14;dxPScxScheduler3LnkD14;dxPScxPivotGrid2LnkD14;dxPScxPCProdD14;dxPScxGrid6LnkD14;dxPScxVGridLnkD14;dxPScxTL5LnkD14;dxSkinXmas2008BlueD14;dxSkinsCoreD14;dxSkinValentineD14;dxSkinStardustD14;dxSkinSilverD14;dxSkinsdxRibbonPainterD14;dxSkinsdxNavBar2PainterD14;dxSkinsdxLCPainterD14;dxSkinsdxDLPainterD14;dxSkinsdxBarPainterD14;dxSkinscxScheduler3PainterD14;dxSkinscxPCPainterD14;dxSkinOffice2007SilverD14;dxSkinOffice2007PinkD14;dxSkinOffice2007GreenD14;dxSkinOffice2007BlueD14;dxSkinOffice2007BlackD14;dxSkinMoneyTwinsD14;dxSkinMcSkinD14;dxSkinLondonLiquidSkyD14;dxSkinLiquidSkyD14;dxSkinLilianD14;dxSkiniMaginaryD14;dxSkinGlassOceansD14;dxSkinCoffeeD14;dxSkinSummer2008D14;dxSkinCaramelD14;dxSkinBlueD14;dxSkinBlackD14;dxSkinDarkSideD14;dxSkinPumpkinD14;dxSkinSpringTimeD14;dxSkinDarkRoomD14;dxSkinFoggyD14;dxSkinSevenD14;dxSkinSharpD14;dcldxSkinsCoreD14;dxSpellCheckerD14;tmsd2010;tmswizd2010;RaizeComponentsVcl;RaizeComponentsVclDb;dclRBE1214;rbCIDE1214;rbIDE1214;rbRCL1214;rbBDE1214;rbUSERDesign1214;rbUSER1214;rbDIDE1214;rbDAD1214;dclRBBDE1214;rbDBDE1214;rbDB1214;dclRBADO1214;rbADO1214;dclRBDBE1214;rbDBE1214;dclRBIBE1214;rbIBE1214;rbRIDE1214;rbRAP1214;rbTCUI1214;rbTC1214;TsiLang_2010r;DSPackR;DirectX9_140;tmsexd2010;tmsxlsd2010;dxThemeD14;dxGDIPlusD14;cxDataD14;HISKHS;dxCoreRS14;cxLibraryRS14;dxGDIPlusRS14;dxThemeRS14;cxPageControlRS14;cxDataRS14;cxEditorsRS14;dxBarRS14;dxComnRS14;dxSkinsCoreRS14;dxSkinBlackRS14;dxSkinBlueprintRS14;dxSkinBlueRS14;dxSkinCaramelRS14;dxSkinCoffeeRS14;dxSkinDarkRoomRS14;dxSkinDarkSideRS14;dxSkinDevExpressDarkStyleRS14;dxSkinDevExpressStyleRS14;dxSkinFoggyRS14;dxSkinGlassOceansRS14;dxSkinHighContrastRS14;dxSkiniMaginaryRS14;dxSkinLilianRS14;dxSkinLiquidSkyRS14;dxSkinLondonLiquidSkyRS14;dxSkinMcSkinRS14;dxSkinMoneyTwinsRS14;dxSkinOffice2007BlackRS14;dxSkinOffice2007BlueRS14;dxSkinOffice2007GreenRS14;dxSkinOffice2007PinkRS14;dxSkinOffice2007SilverRS14;dxSkinOffice2010BlackRS14;dxSkinOffice2010BlueRS14;dxSkinOffice2010SilverRS14;dxSkinOffice2013WhiteRS14;dxSkinPumpkinRS14;dxSkinSevenClassicRS14;dxSkinSevenRS14;dxSkinSharpPlusRS14;dxSkinSharpRS14;dxSkinSilverRS14;dxSkinSpringTimeRS14;dxSkinStardustRS14;dxSkinSummer2008RS14;dxSkinTheAsphaltWorldRS14;dxSkinValentineRS14;dxSkinVS2010RS14;dxSkinWhiteprintRS14;dxSkinXmas2008BlueRS14;cxPageControldxBarPopupMenuRS14;dxSkinscxPCPainterRS14</DCC_UsePackage>
+			<DCC_UnitAlias>WinTypes=Windows;WinProcs=Windows;DbiTypes=BDE;DbiProcs=BDE;DbiErrs=BDE;WinTypes=Windows;WinProcs=Windows;$(DCC_UnitAlias)</DCC_UnitAlias>
+			<DCC_Platform>x86</DCC_Platform>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Cfg_1)'!=''">
+			<DCC_LocalDebugSymbols>false</DCC_LocalDebugSymbols>
+			<DCC_Define>RELEASE;$(DCC_Define)</DCC_Define>
+			<DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+			<DCC_DebugInformation>false</DCC_DebugInformation>
+		</PropertyGroup>
+		<PropertyGroup Condition="'$(Cfg_2)'!=''">
+			<DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+		</PropertyGroup>
+		<ItemGroup>
+			<DelphiCompile Include="HISAll_NEW.dpr">
+				<MainSource>MainSource</MainSource>
+			</DelphiCompile>
+			<DCCReference Include="MainUnit.pas">
+				<Form>MainFrm</Form>
+			</DCCReference>
+			<DCCReference Include="dmMasterUnit.pas">
+				<Form>dm_master</Form>
+				<DesignClass>TDataModule</DesignClass>
+			</DCCReference>
+			<DCCReference Include="LoginUnit.pas">
+				<Form>LoginFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\dmRegUnit.pas">
+				<Form>dm_reg</Form>
+				<DesignClass>TDataModule</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterRegUnit.pas">
+				<Form>MasterRegFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterFrameUnit.pas">
+				<Form>MasterFrame</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterRegTypeUnit.pas">
+				<Form>MasterTypeFrame</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\AR_MASUnit.pas">
+				<Form>ARMASFrame</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterARUnit.pas">
+				<Form>MasterARFrame</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="LogoutProcessUnit.pas">
+				<Form>LogoutprocessFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterDepartFrameUnit.pas">
+				<Form>MasterDepartFrame</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterFraUnit.pas">
+				<Form>MasterTypeFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterPFXFraUnit.pas">
+				<Form>MasterPFXFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterStreetUnit.pas">
+				<Form>MasterStreetFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterNationUnit.pas">
+				<Form>MasterNationFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterOccuUnit.pas">
+				<Form>MasterOccuFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterARFraUnit.pas">
+				<Form>MasterARFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterRightUnit.pas">
+				<Form>MasterRightFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterDepartUnit.pas">
+				<Form>MasterDepartFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterRectUnit.pas">
+				<Form>MasterRectFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterCreedUnit.pas">
+				<Form>MasterCreedFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\TranferedUnit.pas">
+				<Form>TranferedFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\SetHNUnit.pas">
+				<Form>SetHNFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterFMNCodeUnit.pas">
+				<Form>MasterFMNCodeFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterDISCTypeUnit.pas">
+				<Form>MasterDISCTypeFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterExpendGrp1Unit.pas">
+				<Form>MasterExpendgrp1Fra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterExpendGrp2Unit.pas">
+				<Form>MasterExpendgrp2Fra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterExpendGrp3Unit.pas">
+				<Form>MasterExpendGrp3Fra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterTranferUnit.pas">
+				<Form>MasterTranferFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterFNMUnit.pas">
+				<Form>MasterFNMFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterDocTypeUnit.pas">
+				<Form>MasterDocTypeFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\DailyOPDUnit.pas">
+				<Form>DailyOPDFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\FinOPDUnit.pas">
+				<Form>FinOPDFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\DMFinOPDUnit.pas">
+				<Form>dm_finopd</Form>
+				<DesignClass>TDataModule</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\DoctorFeeUnit.pas">
+				<Form>DoctorFeeFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\OPDKeepFrmUnit.pas">
+				<Form>FNOPDKeepFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Change OPD\ChangeOPDCard.pas">
+				<Form>ChangeOPDCardFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\FinOrderRigthUnit.pas">
+				<Form>FinOrderRigthFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\CashUnit.pas">
+				<Form>CashFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\ShowCashIPDUnit.pas">
+				<Form>ShowIPDCashFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\DocumentFNOPDUnit.pas">
+				<Form>DocumentFNOPDFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\DailyIPDUnit.pas">
+				<Form>DailyIPDFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\DMFinIPDUnit.pas">
+				<Form>dm_finipd</Form>
+				<DesignClass>TDataModule</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\FinIPDUnit.pas">
+				<Form>FinIPDFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\IPDKeepFrmUnit.pas">
+				<Form>FNIPDKeepFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\FinIPDOrderRigthUnit.pas">
+				<Form>FinIPDOrderRigthFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\DocumentFNIPDUnit.pas">
+				<Form>DocumentFNIPDFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\ShowCashUnit.pas">
+				<Form>ShowCashFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\RegDailyUnit.pas">
+				<Form>RegDailyFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\OldPTReferUnit.pas">
+				<Form>OldPTReferFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\SendToUnit.pas">
+				<Form>SendToFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\ConfirmUnit.pas">
+				<Form>ConfirmFrm</Form>
+			</DCCReference>
+			<DCCReference Include="CheckLogonUnit.pas"/>
+			<DCCReference Include="..\Finance Check\Frames\FrmORUnit.pas">
+				<Form>fraFinanceChack</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="SpUnit.pas">
+				<Form>SpFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\frmRightUnit.pas">
+				<Form>frmRight</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\dmPrintUnit.pas">
+				<Form>dm_prinserver</Form>
+				<DesignClass>TDataModule</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\OPDDiscountUnit.pas">
+				<Form>FrmOPDDiscount</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmFINInvoiceUnit.pas">
+				<Form>frmFINInvoice</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\fraOPDReportUnit.pas">
+				<Form>fraOPDReport</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\FraRegListUnit.pas">
+				<Form>FraRegList</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\FraRegICD910Unit.pas">
+				<Form>FraRegICD910</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmFINOPDDocUnit.pas">
+				<Form>frmFINOPDDoc</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\FrmCheckInUnit.pas">
+				<Form>FrmCheckIn</Form>
+			</DCCReference>
+			<DCCReference Include="DepositValueUnit.pas">
+				<Form>FrmDeposit</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\frmIPDRightUnit.pas">
+				<Form>frmIPDRight</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\DocDateUnit.pas">
+				<Form>frmDocDate</Form>
+			</DCCReference>
+			<DCCReference Include="..\ICD9-10\GetICD910Unit.pas">
+				<Form>GetICD910Frm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtCreditCardUnit.pas">
+				<Form>frmCreditCard</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISExtra\ExtraUnit.pas">
+				<Form>frmExtra</Form>
+			</DCCReference>
+			<DCCReference Include="..\Login\PasswordUnit.pas">
+				<Form>frmLogin</Form>
+			</DCCReference>
+			<DCCReference Include="..\Messages\MessageUnit.pas">
+				<Form>frmMessage</Form>
+			</DCCReference>
+			<DCCReference Include="..\Selects\SelectUnit.pas">
+				<Form>frmSelect</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\fraRegIPDUnit.pas">
+				<Form>fraRegIPD</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\MemoDlg.dll\SendMsgFrm.pas">
+				<Form>frmSendMsg</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtTotalIPDUnit.pas">
+				<Form>frmPrtTotal</Form>
+			</DCCReference>
+			<DCCReference Include="..\Change Doctor\frmDocUnit.pas">
+				<Form>frmDoc</Form>
+			</DCCReference>
+			<DCCReference Include="..\Change Right\frmChangeRightUnit.pas">
+				<Form>frmChangeRigth</Form>
+			</DCCReference>
+			<DCCReference Include="..\Appointment\AppointmentShowMsgUnit.pas">
+				<Form>frmAppointmentShowmsg</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance Check\Forms\FinCheckMainUnit.pas">
+				<Form>FrmFinCheckMain</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance Check\DM\CheckDMUnit.pas">
+				<Form>dm_check</Form>
+				<DesignClass>TDataModule</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISExtra\DocumentFNEXTRAUnit.pas">
+				<Form>DocumentFNEXTRAFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISExtra\SearchHNExtraUnit.pas">
+				<Form>frmSearchHNExtra</Form>
+			</DCCReference>
+			<DCCReference Include="..\ICD9-10\ICD109OPDUnit.pas">
+				<Form>FrmICD109OPD</Form>
+			</DCCReference>
+			<DCCReference Include="..\ICD9-10\ICD109IPDUnit.pas">
+				<Form>FrmICD109IPD</Form>
+			</DCCReference>
+			<DCCReference Include="..\Marketing\ARInfomationUnit.pas">
+				<Form>frmARInfomation</Form>
+			</DCCReference>
+			<DCCReference Include="..\Marketing\Contract.pas">
+				<Form>ContractFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISDeposit\DepositUnit.pas">
+				<Form>DepositFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmDepositReportUnit.pas">
+				<Form>frmDepositReport</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\fraRegReportUnit.pas">
+				<Form>fraRegReport</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmRegReportUnit.pas">
+				<Form>fraReport</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmRegNewUnit.pas">
+				<Form>frmRegNew</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmXRegNewUnit.pas">
+				<Form>frmRegNew2</Form>
+			</DCCReference>
+			<DCCReference Include="..\Message\MessageWaitingUnit.pas">
+				<Form>frmMessageWaiting</Form>
+			</DCCReference>
+			<DCCReference Include="AboutUnit.pas">
+				<Form>FrmAbout</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmFINCheckUnit.pas">
+				<Form>frmFINCheck</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtArrearsUnit.pas">
+				<Form>FrmArrears</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\fraCardUnit.pas">
+				<Form>fraCard</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmRegOPDUnit.pas">
+				<Form>frmRegOPD</Form>
+			</DCCReference>
+			<DCCReference Include="..\ICD9-10\SearchICD910Unit.pas">
+				<Form>FrmSearchICQ109</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmToptenUnit.pas">
+				<Form>frmTopten</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtManegerUnit.pas">
+				<Form>ManegerFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Register\CopyPasteUnit.pas">
+				<Form>FrmCopyPaste</Form>
+			</DCCReference>
+			<DCCReference Include="..\UserLogin\UserLoginUnit.pas">
+				<Form>FrmUserLogin</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmSpeedtimeUnit.pas">
+				<Form>frmSpeedTime</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmFinanceCategoryRptUnit.pas">
+				<Form>frmFinanceCategoryRpt</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISDepositPayOut\PayoutUnit.pas">
+				<Form>frmPayout</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISDepositPayOut\DepositPayOutUnit.pas">
+				<Form>frmDepositPayout</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtFinstatusUnit.pas">
+				<Form>frmFinstatus</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISDeposit\DepositAPUnit.pas">
+				<Form>frmDepositDD</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISDeposit\DepositListUnit.pas">
+				<Form>frmDepositList</Form>
+			</DCCReference>
+			<DCCReference Include="..\Selects\SearchHNUnit.pas">
+				<Form>frmSearchHN</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\ShowCashPayoutUnit.pas">
+				<Form>frmPayoutPaid</Form>
+			</DCCReference>
+			<DCCReference Include="..\KHS Common\CommonDll.pas"/>
+			<DCCReference Include="..\KHS Common\CommonDllClient.pas"/>
+			<DCCReference Include="..\KHS Common\CommonKHS.pas"/>
+			<DCCReference Include="..\KHS Common\CommonRegUnit.pas"/>
+			<DCCReference Include="..\KHS Common\ConstantKHSUnit.pas"/>
+			<DCCReference Include="..\KHS Common\CommonDllStaticUnit.pas"/>
+			<DCCReference Include="..\Dispose\DisposeUnit.pas"/>
+			<DCCReference Include="..\Finance\HISDeposit\ReturnDepositUnit.pas">
+				<Form>frmReturnDeposit</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\RegRepertUnit.pas">
+				<Form>frmRegRepert</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\SelectIPDDateUnit.pas">
+				<Form>frmIPDSearchDate</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtCardDepositUnit.pas">
+				<Form>frmCardDeposit</Form>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterARConditionUnit.pas">
+				<Form>MasterARConditionFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmListDocnoUnit.pas">
+				<Form>frmListDocno</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISExtraAccount\frmExtraAccountUnit.pas">
+				<Form>frmExtraAcc</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISExtraAccount\DocumentFNEXTRAAccUnit.pas">
+				<Form>DocumentFNEXTRAFrmAcc</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISExtraAccount\SearchHNExtraAccUnit.pas">
+				<Form>frmSearchHNExtraAcc</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISExtraAccount\SHNExtraAccUnit.pas">
+				<Form>frmSerachExtra</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISExtraAccount\DocumentFAEXTRAAccOPDUnit.pas">
+				<Form>frmDocumentFAEXTRAAccOPD</Form>
+			</DCCReference>
+			<DCCReference Include="..\Captures\CaptureUnit.pas">
+				<Form>frmCapture</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\SearchRegDailyUnit.pas">
+				<Form>SearchOldFram</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\NewHNUnit.pas">
+				<Form>NewHNFrame</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmClaimUnit.pas">
+				<Form>frmCliam</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmWardUnit.pas">
+				<Form>frmWard</Form>
+			</DCCReference>
+			<DCCReference Include="..\Select Server\SelectServerUnit.pas">
+				<Form>frmSelectServer</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmALLFINUnit.pas">
+				<Form>frmALLFIN</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\FraHNSODetailUnit.pas">
+				<Form>fraNHSODetail</Form>
+			</DCCReference>
+			<DCCReference Include="..\Password\frmPasswordUnit.pas">
+				<Form>frmPassword</Form>
+			</DCCReference>
+			<DCCReference Include="MasterSummaryHospitalUnit.pas">
+				<Form>MasterSummaryHospital</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtCheckFinnanceOPDUnit.pas">
+				<Form>PrtCheckFinnanceOPD</Form>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\fraMasterDefPayUnit.pas">
+				<Form>MasterDefPay</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\frmFinanceSummaryOPDByAccountingReceivableCodeUnit.pas">
+				<Form>frmFinanceSummaryOPDByAccountingReceivableCode</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISFinanceSummaryByARcodeSelected\FinanceSummaryByARcodeSelectedUnit.pas">
+				<Form>FinanceSummaryByARcodeSelected</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\HISFinanceSummaryByARcodeSelected\frmShowDetailUnit.pas">
+				<Form>frmShowDetail</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\DocumentARSelectedUnit.pas">
+				<Form>frmDocumentARSelected</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmWard1Unit.pas">
+				<Form>frmWard1</Form>
+			</DCCReference>
+			<DCCReference Include="PictureUnit.pas"/>
+			<DCCReference Include="ImageRegService.pas"/>
+			<DCCReference Include="ImageService.pas"/>
+			<DCCReference Include="..\Registeration\frmShowImageUnit.pas">
+				<Form>frmShowImage</Form>
+			</DCCReference>
+			<DCCReference Include="SmoothJPG.pas"/>
+			<DCCReference Include="..\Master Registeration\MasterExpendOpReferUnit.pas">
+				<Form>MasterExpendOpRefer</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterExpendSSDataUnit.pas">
+				<Form>MasterExpendSSData</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\frmAutoFinanceUnit.pas">
+				<Form>frmAutoFinance</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\frmAddAutoFinanceUnit.pas">
+				<Form>frmAddAutoFinance</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\AutoFinanceUnit.pas"/>
+			<DCCReference Include="..\Finance OPD\frmAutoFinanceShowUnit.pas">
+				<Form>frmAutoFinanceShow</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\FrmDisplayProgressUnit.pas">
+				<Form>FrmDisplayProgress</Form>
+			</DCCReference>
+			<DCCReference Include="frmSelectPicturePrintUnit.pas">
+				<Form>frmSelectPicturePrint</Form>
+			</DCCReference>
+			<DCCReference Include="..\OPD\HISSummaryByARcodeSelected\HISSummaryByARcodeSelectedUnit.pas">
+				<Form>frmHISSummaryByARcodeSelected</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtObsoleteConditionUnit.pas">
+				<Form>FrmPrtObsoleteCondition</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtSelectANUnit.pas">
+				<Form>frmPrtSelectAN</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtSelectRegNewOldUnit.pas">
+				<Form>frmPrtSelectRegNewOld</Form>
+			</DCCReference>
+			<DCCReference Include="DataModule1.pas"/>
+			<DCCReference Include="..\Reports\frmPrtInsertToSpreadBookUnit.pas">
+				<Form>frmPrtInsertToSpreadBook</Form>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterPayTypeUnit.pas">
+				<Form>FraMasterPayType</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\frmLoadPatientUnit.pas">
+				<Form>frmLoadPatient</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\frmGetSummaryReportUnit.pas">
+				<Form>frmGetSummaryReport</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\WPatientUnit.pas"/>
+			<DCCReference Include="..\Registeration\Forms\MessageBoxUnit.pas">
+				<Form>frmMessageBox</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\PrefixUpdateUnit.pas"/>
+			<DCCReference Include="..\Registeration\frmPPItemizedUnit.pas">
+				<Form>frmPPItemized</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\frameBreastCancerFilterUnit.pas">
+				<Form>frameBreastCancerFilter</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\frameCompensationDespressionUnit.pas">
+				<Form>frameCompensationDespression</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\frameDentalUnit.pas">
+				<Form>frameDental</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\framePracticeBirthUnit.pas">
+				<Form>framePracticeBirth</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\KHS Common\CommonKHS2.pas"/>
+			<DCCReference Include="frmRiskFilterUnit.pas">
+				<Form>frmRiskFilter</Form>
+			</DCCReference>
+			<DCCReference Include="frmPracticeBirthUnit.pas">
+				<Form>frmPracticeBirth</Form>
+			</DCCReference>
+			<DCCReference Include="frmDentalUnit.pas">
+				<Form>frmDental</Form>
+			</DCCReference>
+			<DCCReference Include="frmBreastCancerFilterUnit.pas">
+				<Form>frmBreastCancerFilter</Form>
+			</DCCReference>
+			<DCCReference Include="frmCompensationDespressionUnit.pas">
+				<Form>frmCompensationDespression</Form>
+			</DCCReference>
+			<DCCReference Include="frmSelectCompensationDespressionUnit.pas">
+				<Form>frmSelectCompensationDespression</Form>
+			</DCCReference>
+			<DCCReference Include="frmEvaluationUnit.pas">
+				<Form>frmEvaluation</Form>
+			</DCCReference>
+			<DCCReference Include="CommonKHS3Unit.pas"/>
+			<DCCReference Include="..\Registeration\ProgressBarUnit.pas">
+				<Form>frmProgressBar</Form>
+			</DCCReference>
+			<DCCReference Include="frmReaderForPPItemizedUnit.pas">
+				<Form>frmReaderForPPItemized</Form>
+			</DCCReference>
+			<DCCReference Include="..\Scanbarcode\frmOPDCardScanPictureUnit.pas">
+				<Form>frmOPDCardScanPicture</Form>
+			</DCCReference>
+			<DCCReference Include="..\Scanbarcode\frmIPDCardScanPictureUnit.pas">
+				<Form>frmIPDCardScanPicture</Form>
+			</DCCReference>
+			<DCCReference Include="..\Scanbarcode\ZBar.pas"/>
+			<DCCReference Include="..\Scanbarcode\wand\magick_wand.pas"/>
+			<DCCReference Include="..\Scanbarcode\magick\ImageMagick.pas"/>
+			<DCCReference Include="..\Scanbarcode\ScanBarcode.pas"/>
+			<DCCReference Include="..\Print Report\PrtObsoleteConditionCheckRigthUnit.pas">
+				<Form>FrmPrtObsoleteConditionCheckRigth</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmPrtFINIPDSummaryUnit.pas">
+				<Form>frmPrtFINIPDSummary</Form>
+			</DCCReference>
+			<DCCReference Include="frmProgressUnit.pas">
+				<Form>frmProgress</Form>
+			</DCCReference>
+			<DCCReference Include="..\Master Registeration\MasterChangeItemUnit.pas">
+				<Form>MasterChangeItemFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Scanbarcode\DataTypeIdUnit.pas"/>
+			<DCCReference Include="..\Scanbarcode\PatientInformationUnit.pas"/>
+			<DCCReference Include="..\Scanbarcode\frmScanInformationUnit.pas">
+				<Form>frmScanInformation</Form>
+			</DCCReference>
+			<DCCReference Include="frmOPDPTUnit.pas">
+				<Form>frmOPDPT</Form>
+			</DCCReference>
+			<DCCReference Include="..\Scanbarcode\SelectIPDUnit.pas">
+				<Form>frmSelectIPD</Form>
+			</DCCReference>
+			<DCCReference Include="DllPDFViewerUnit.pas"/>
+			<DCCReference Include="..\SmartCard\MD_Events.pas"/>
+			<DCCReference Include="..\SmartCard\MD_PCSC.pas"/>
+			<DCCReference Include="..\SmartCard\MD_PCSCDef.pas"/>
+			<DCCReference Include="..\SmartCard\MD_PCSCRaw.pas"/>
+			<DCCReference Include="..\SmartCard\MD_Tools.pas"/>
+			<DCCReference Include="..\SmartCard\PersonalUnit.pas"/>
+			<DCCReference Include="..\Models\AssignUnit.pas"/>
+			<DCCReference Include="..\Finance OPD\frmDrugExceptUnit.pas">
+				<Form>frmDrugExcept</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\frmDrugExceptMonthUnit.pas">
+				<Form>frmDrugExecptMonth</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\frmRegIPDICD10Unit.pas">
+				<Form>frmRegIPDICD10</Form>
+			</DCCReference>
+			<DCCReference Include="EmployeeDTOUnit.pas"/>
+			<DCCReference Include="AppWebServiceUnit.pas"/>
+			<DCCReference Include="..\Master Registeration\MasterARBCTranfromUnit.pas">
+				<Form>MasterARBCTranfromFra</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="frmSaleUnit.pas">
+				<Form>frmSale</Form>
+			</DCCReference>
+			<DCCReference Include="frmIcd10MonthUnit.pas">
+				<Form>frmIcd10Month</Form>
+			</DCCReference>
+			<DCCReference Include="MasterExpendCIPNUnit.pas">
+				<Form>MasterExpendCIPN</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmSummaryReport26Unit.pas">
+				<Form>frmSummaryReport26</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmSummaryReport36Unit.pas">
+				<Form>frmSummaryReport36</Form>
+			</DCCReference>
+			<DCCReference Include="frmDoctorExceptUnit.pas">
+				<Form>frmDoctorExcept</Form>
+			</DCCReference>
+			<DCCReference Include="frmCheckScanUnit.pas">
+				<Form>frmCheckScan</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\FrmPrintDiffOPD2DRUGUnit.pas">
+				<Form>FrmPrintDiffOPD2DRUG</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmReprintUnit.pas">
+				<Form>frmReprint</Form>
+			</DCCReference>
+			<DCCReference Include="..\..\HISDoctor Project\PictureToService Component\xPictureToServerUnit.pas"/>
+			<DCCReference Include="..\Reports\frmIPDandOPDUnit.pas">
+				<Form>FrmIPDAndOPDReport</Form>
+			</DCCReference>
+			<DCCReference Include="..\Reports\FrmIcd10Top10ByYearUnit.pas">
+				<Form>FrmIcd10Top10ByYear</Form>
+			</DCCReference>
+			<DCCReference Include="FrmSummaryReport30Unit.pas">
+				<Form>FrmSummaryReport30</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\ItemListCheckUnit.pas">
+				<Form>FrmFinanceItemListCheck</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\Models\FinanceModelUnit.pas"/>
+			<DCCReference Include="frmFinanceReport33.pas">
+				<Form>FrmFinanceReport331</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\frmAuthenticateUnit.pas">
+				<Form>AuthenticateFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\UCWSTokenP11.pas"/>
+			<DCCReference Include="..\Registeration\CheckSSOUnit.pas">
+				<Form>FrmCheckSSO</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\FrmCommentUnit.pas">
+				<Form>FrmComment</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\frmRegAsgnRigthUnit.pas">
+				<Form>frmRegAsgnRigt</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\frmRegListRigthUnit.pas">
+				<Form>frmRegListRigth</Form>
+			</DCCReference>
+			<DCCReference Include="..\Scanbarcode\SelectOPDUnit.pas">
+				<Form>frmSelectOPD</Form>
+			</DCCReference>
+			<DCCReference Include="frmFinanceReport34.pas">
+				<Form>FrmFinanceReport341</Form>
+			</DCCReference>
+			<DCCReference Include="FrmFinanceReport35.pas">
+				<Form>FrmFinanceReport351</Form>
+			</DCCReference>
+			<DCCReference Include="PrintQRCodeIPDUnit.pas">
+				<Form>FPrintQRCodeIPD</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\ORChangeSequenceUnit.pas">
+				<Form>ORChangeSequenceFrm</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\frmLogMessageUnit.pas">
+				<Form>frmLogMessage</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\frmApptReptDrugUnit.pas">
+				<Form>frmApptReptDrug</Form>
+			</DCCReference>
+			<DCCReference Include="ChangTypeTranfer.pas">
+				<Form>FrmChangTypeTranfer</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\UTTesseract.pas"/>
+			<DCCReference Include="..\Registeration\ARInsureMaster.pas">
+				<Form>FrmARInsureMaster</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Forms\frmARBelowHNUnit.pas">
+				<Form>frmARBelowHN</Form>
+			</DCCReference>
+			<DCCReference Include="..\AR\frmARPictureUnit.pas">
+				<Form>frmARPicture</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtFinNotClose.pas">
+				<Form>FrmFinNotClose</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtReport40.pas">
+				<Form>FrmPrtReport40</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtReport39.pas">
+				<Form>FrmPrtReport39</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtFinipdCheckSTS.pas">
+				<Form>FrmPrtFinipdCheckSTS</Form>
+			</DCCReference>
+			<DCCReference Include="..\Print Report\PrtReport41.pas">
+				<Form>FrmPrtReport41</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\FinanceCancelUnit.pas">
+				<Form>FrmFinanceCancel</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance\FinanceModel.pas"/>
+			<DCCReference Include="..\Finance IPD\frmReceptDatetimeUnit.pas">
+				<Form>FrmReceptDateTime</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\FrmReceptUnit.pas">
+				<Form>FrmReceptOut</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\Models\AuthUnit.pas"/>
+			<DCCReference Include="..\Finance OPD\frmDocumentCancelUnit.pas">
+				<Form>FrmDocumentCancel</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance OPD\FrmDocumentReportUnit.pas">
+				<Form>FrmDocumentReport</Form>
+			</DCCReference>
+			<DCCReference Include="..\Finance IPD\FrmDocumentPayUnit.pas">
+				<Form>FrmDocumentPay</Form>
+			</DCCReference>
+			<DCCReference Include="..\Registeration\Frames\frameAuthenUnit.pas">
+				<Form>FrameAuthor</Form>
+				<DesignClass>TFrame</DesignClass>
+			</DCCReference>
+			<DCCReference Include="..\Reports\frmTimeFinanceUnit.pas">
+				<Form>FrmTimeFinance</Form>
+			</DCCReference>
+			<DCCReference Include="AgeCalculation.pas"/>
+			<DCCReference Include="..\Finance OPD\UpdateFinanceXlsxUnit.pas">
+				<Form>UpdateFinanceXlsxFrm</Form>
+			</DCCReference>
+			<RcItem Include="..\VersionDesciption.rs">
+				<ContainerId>ResourceItem</ContainerId>
+				<ResourceType>RCData</ResourceType>
+				<ResourceId>Resource_1</ResourceId>
+			</RcItem>
+			<BuildConfiguration Include="Base">
+				<Key>Base</Key>
+			</BuildConfiguration>
+			<BuildConfiguration Include="Debug">
+				<Key>Cfg_2</Key>
+				<CfgParent>Base</CfgParent>
+			</BuildConfiguration>
+			<BuildConfiguration Include="Release">
+				<Key>Cfg_1</Key>
+				<CfgParent>Base</CfgParent>
+			</BuildConfiguration>
+		</ItemGroup>
+		<Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+		<ProjectExtensions>
+			<Borland.Personality>Delphi.Personality.12</Borland.Personality>
+			<Borland.ProjectType>VCLApplication</Borland.ProjectType>
+			<BorlandProject>
+				<Delphi.Personality>
+					<Source>
+						<Source Name="MainSource">HISAll_NEW.dpr</Source>
+					</Source>
+					<Parameters>
+						<Parameters Name="UseLauncher">False</Parameters>
+						<Parameters Name="LoadAllSymbols">True</Parameters>
+						<Parameters Name="LoadUnspecifiedSymbols">False</Parameters>
+					</Parameters>
+					<VersionInfo>
+						<VersionInfo Name="IncludeVerInfo">True</VersionInfo>
+						<VersionInfo Name="AutoIncBuild">True</VersionInfo>
+						<VersionInfo Name="MajorVer">2026</VersionInfo>
+						<VersionInfo Name="MinorVer">1</VersionInfo>
+						<VersionInfo Name="Release">1</VersionInfo>
+						<VersionInfo Name="Build">160</VersionInfo>
+						<VersionInfo Name="Debug">False</VersionInfo>
+						<VersionInfo Name="PreRelease">True</VersionInfo>
+						<VersionInfo Name="Special">False</VersionInfo>
+						<VersionInfo Name="Private">False</VersionInfo>
+						<VersionInfo Name="DLL">False</VersionInfo>
+						<VersionInfo Name="Locale">1054</VersionInfo>
+						<VersionInfo Name="CodePage">874</VersionInfo>
+					</VersionInfo>
+					<VersionInfoKeys>
+						<VersionInfoKeys Name="CompanyName">Kluaynamthai health software Co, Ltd.</VersionInfoKeys>
+						<VersionInfoKeys Name="FileDescription">Hospital Infomation System</VersionInfoKeys>
+						<VersionInfoKeys Name="FileVersion">2026.1.1.160</VersionInfoKeys>
+						<VersionInfoKeys Name="InternalName">Hospital Infomation System</VersionInfoKeys>
+						<VersionInfoKeys Name="LegalCopyright">Copyrigth ? 2005-2008 Kluaynamthai health software Co, LTD. All rights reserved.</VersionInfoKeys>
+						<VersionInfoKeys Name="LegalTrademarks">Kluaynamthai health software Co, Ltd.</VersionInfoKeys>
+						<VersionInfoKeys Name="OriginalFilename">Kluaynamthai health software Co, Ltd.</VersionInfoKeys>
+						<VersionInfoKeys Name="ProductName">Hospital Infomation System(Registeration, Finance)</VersionInfoKeys>
+						<VersionInfoKeys Name="ProductVersion">1.1.5</VersionInfoKeys>
+						<VersionInfoKeys Name="Comments">Registeration, Finance</VersionInfoKeys>
+					</VersionInfoKeys>
+					<Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\bin\bcboffice2k140.bpl">Embarcadero C++Builder Office 2000 Servers Package</Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\bin\bcbofficexp140.bpl">Embarcadero C++Builder Office XP Servers Package</Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\bin\dcloffice2k140.bpl">Microsoft Office 2000 Sample Automation Server Wrapper Components</Excluded_Packages>
+						<Excluded_Packages Name="$(BDS)\bin\dclofficexp140.bpl">Microsoft Office XP Sample Automation Server Wrapper Components</Excluded_Packages>
+						<Excluded_Packages Name="C:\Users\Chana Janpho\Documents\FFMPEG_Vcl_Trial\Packages\D2010\DSPackDesign_D2010.bpl">DSPack 2.3: Multimedia Package for Delphi</Excluded_Packages>
+					</Excluded_Packages>
+				</Delphi.Personality>
+				<ModelSupport>False</ModelSupport>
+			</BorlandProject>
+			<ProjectFileVersion>12</ProjectFileVersion>
+		</ProjectExtensions>
+	</Project>

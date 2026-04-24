@@ -1,0 +1,5 @@
+<Modules>
+  <Module PersistentId="C2E79268-44FE-4054-BBF4-60A20AF0C27F" ModuleId="WCFService" />
+  <Module PersistentId="A2A2AE80-1B79-4382-B9FC-5F1496AFF696" ModuleId="WCFImages" />
+  <Module PersistentId="0C5E6E02-A483-4D33-B15A-E1BFFC942D01" ModuleId="WCFImageService" />
+</Modules>

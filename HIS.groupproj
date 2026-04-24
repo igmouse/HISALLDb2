@@ -1,0 +1,408 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{1C3F91EE-7053-4B72-9427-D1D1785A51D3}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="All Program\HISAll_NEW.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Registeration\Dll Req OPD\HisReqOPD.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Components\HISKHS.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="ICD9-10\HISICD910.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Finance Check\HISCheckContent.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Finance\HISDeposit\HISDeposit.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Marketing\HISMaketing.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="DATAPUMP NEW\DATAPUMP.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="TrigerReg\TriggerReg.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="TrigerReg\Project16.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\Detach.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\TestDetach.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\Clone\Clone.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Print Report\PrintServer.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\Print Nest\Project1.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\DateTime\Project2.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Finance\HISExtra\HISExtra.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\DLL Test\DllTest.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\Dll Static\Project4.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Test\Dll Statics\Project5.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Data Update\Project3.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Broker 2007\Xtreme Core Server\Finance\AppFinanceXCServ.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Broker 2007\Xtreme Core Server\Registration\AppRegistrationXCServ.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Request Card\ReqCard.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Request Card PRH\PRHReqCard.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Logon.dll\Logon.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Broker 2007\Xtreme Core Server SQLDirect\Finance\AppFinanceSDXCServ.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="PatMove\PatMove.dll\Patmove.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Config Extreme Client\ConfigEXClient.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Other Programs\Refer\HISRefer.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="Other Programs\CreateView\CreateView.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="All Program\HISAll.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="HISAll_NEW">
+			<MSBuild Projects="All Program\HISAll_NEW.dproj"/>
+		</Target>
+		<Target Name="HISAll_NEW:Clean">
+			<MSBuild Targets="Clean" Projects="All Program\HISAll_NEW.dproj"/>
+		</Target>
+		<Target Name="HISAll_NEW:Make">
+			<MSBuild Targets="Make" Projects="All Program\HISAll_NEW.dproj"/>
+		</Target>
+		<Target Name="HisReqOPD">
+			<MSBuild Projects="Registeration\Dll Req OPD\HisReqOPD.dproj"/>
+		</Target>
+		<Target Name="HisReqOPD:Clean">
+			<MSBuild Targets="Clean" Projects="Registeration\Dll Req OPD\HisReqOPD.dproj"/>
+		</Target>
+		<Target Name="HisReqOPD:Make">
+			<MSBuild Targets="Make" Projects="Registeration\Dll Req OPD\HisReqOPD.dproj"/>
+		</Target>
+		<Target Name="HISKHS">
+			<MSBuild Projects="Components\HISKHS.dproj"/>
+		</Target>
+		<Target Name="HISKHS:Clean">
+			<MSBuild Targets="Clean" Projects="Components\HISKHS.dproj"/>
+		</Target>
+		<Target Name="HISKHS:Make">
+			<MSBuild Targets="Make" Projects="Components\HISKHS.dproj"/>
+		</Target>
+		<Target Name="HISICD910">
+			<MSBuild Projects="ICD9-10\HISICD910.dproj"/>
+		</Target>
+		<Target Name="HISICD910:Clean">
+			<MSBuild Targets="Clean" Projects="ICD9-10\HISICD910.dproj"/>
+		</Target>
+		<Target Name="HISICD910:Make">
+			<MSBuild Targets="Make" Projects="ICD9-10\HISICD910.dproj"/>
+		</Target>
+		<Target Name="HISCheckContent">
+			<MSBuild Projects="Finance Check\HISCheckContent.dproj"/>
+		</Target>
+		<Target Name="HISCheckContent:Clean">
+			<MSBuild Targets="Clean" Projects="Finance Check\HISCheckContent.dproj"/>
+		</Target>
+		<Target Name="HISCheckContent:Make">
+			<MSBuild Targets="Make" Projects="Finance Check\HISCheckContent.dproj"/>
+		</Target>
+		<Target Name="HISDeposit">
+			<MSBuild Projects="Finance\HISDeposit\HISDeposit.dproj"/>
+		</Target>
+		<Target Name="HISDeposit:Clean">
+			<MSBuild Targets="Clean" Projects="Finance\HISDeposit\HISDeposit.dproj"/>
+		</Target>
+		<Target Name="HISDeposit:Make">
+			<MSBuild Targets="Make" Projects="Finance\HISDeposit\HISDeposit.dproj"/>
+		</Target>
+		<Target Name="HISMaketing">
+			<MSBuild Projects="Marketing\HISMaketing.dproj"/>
+		</Target>
+		<Target Name="HISMaketing:Clean">
+			<MSBuild Targets="Clean" Projects="Marketing\HISMaketing.dproj"/>
+		</Target>
+		<Target Name="HISMaketing:Make">
+			<MSBuild Targets="Make" Projects="Marketing\HISMaketing.dproj"/>
+		</Target>
+		<Target Name="DATAPUMP">
+			<MSBuild Projects="DATAPUMP NEW\DATAPUMP.dproj"/>
+		</Target>
+		<Target Name="DATAPUMP:Clean">
+			<MSBuild Targets="Clean" Projects="DATAPUMP NEW\DATAPUMP.dproj"/>
+		</Target>
+		<Target Name="DATAPUMP:Make">
+			<MSBuild Targets="Make" Projects="DATAPUMP NEW\DATAPUMP.dproj"/>
+		</Target>
+		<Target Name="TriggerReg">
+			<MSBuild Projects="TrigerReg\TriggerReg.dproj"/>
+		</Target>
+		<Target Name="TriggerReg:Clean">
+			<MSBuild Targets="Clean" Projects="TrigerReg\TriggerReg.dproj"/>
+		</Target>
+		<Target Name="TriggerReg:Make">
+			<MSBuild Targets="Make" Projects="TrigerReg\TriggerReg.dproj"/>
+		</Target>
+		<Target Name="Project16">
+			<MSBuild Projects="TrigerReg\Project16.dproj"/>
+		</Target>
+		<Target Name="Project16:Clean">
+			<MSBuild Targets="Clean" Projects="TrigerReg\Project16.dproj"/>
+		</Target>
+		<Target Name="Project16:Make">
+			<MSBuild Targets="Make" Projects="TrigerReg\Project16.dproj"/>
+		</Target>
+		<Target Name="Detach">
+			<MSBuild Projects="Test\Detach.dproj"/>
+		</Target>
+		<Target Name="Detach:Clean">
+			<MSBuild Targets="Clean" Projects="Test\Detach.dproj"/>
+		</Target>
+		<Target Name="Detach:Make">
+			<MSBuild Targets="Make" Projects="Test\Detach.dproj"/>
+		</Target>
+		<Target Name="TestDetach">
+			<MSBuild Projects="Test\TestDetach.dproj"/>
+		</Target>
+		<Target Name="TestDetach:Clean">
+			<MSBuild Targets="Clean" Projects="Test\TestDetach.dproj"/>
+		</Target>
+		<Target Name="TestDetach:Make">
+			<MSBuild Targets="Make" Projects="Test\TestDetach.dproj"/>
+		</Target>
+		<Target Name="Clone">
+			<MSBuild Projects="Test\Clone\Clone.dproj"/>
+		</Target>
+		<Target Name="Clone:Clean">
+			<MSBuild Targets="Clean" Projects="Test\Clone\Clone.dproj"/>
+		</Target>
+		<Target Name="Clone:Make">
+			<MSBuild Targets="Make" Projects="Test\Clone\Clone.dproj"/>
+		</Target>
+		<Target Name="PrintServer">
+			<MSBuild Projects="Print Report\PrintServer.dproj"/>
+		</Target>
+		<Target Name="PrintServer:Clean">
+			<MSBuild Targets="Clean" Projects="Print Report\PrintServer.dproj"/>
+		</Target>
+		<Target Name="PrintServer:Make">
+			<MSBuild Targets="Make" Projects="Print Report\PrintServer.dproj"/>
+		</Target>
+		<Target Name="Project1">
+			<MSBuild Projects="Test\Print Nest\Project1.dproj"/>
+		</Target>
+		<Target Name="Project1:Clean">
+			<MSBuild Targets="Clean" Projects="Test\Print Nest\Project1.dproj"/>
+		</Target>
+		<Target Name="Project1:Make">
+			<MSBuild Targets="Make" Projects="Test\Print Nest\Project1.dproj"/>
+		</Target>
+		<Target Name="Project2">
+			<MSBuild Projects="Test\DateTime\Project2.dproj"/>
+		</Target>
+		<Target Name="Project2:Clean">
+			<MSBuild Targets="Clean" Projects="Test\DateTime\Project2.dproj"/>
+		</Target>
+		<Target Name="Project2:Make">
+			<MSBuild Targets="Make" Projects="Test\DateTime\Project2.dproj"/>
+		</Target>
+		<Target Name="HISExtra">
+			<MSBuild Projects="Finance\HISExtra\HISExtra.dproj"/>
+		</Target>
+		<Target Name="HISExtra:Clean">
+			<MSBuild Targets="Clean" Projects="Finance\HISExtra\HISExtra.dproj"/>
+		</Target>
+		<Target Name="HISExtra:Make">
+			<MSBuild Targets="Make" Projects="Finance\HISExtra\HISExtra.dproj"/>
+		</Target>
+		<Target Name="DllTest">
+			<MSBuild Projects="Test\DLL Test\DllTest.dproj"/>
+		</Target>
+		<Target Name="DllTest:Clean">
+			<MSBuild Targets="Clean" Projects="Test\DLL Test\DllTest.dproj"/>
+		</Target>
+		<Target Name="DllTest:Make">
+			<MSBuild Targets="Make" Projects="Test\DLL Test\DllTest.dproj"/>
+		</Target>
+		<Target Name="Project4">
+			<MSBuild Projects="Test\Dll Static\Project4.dproj"/>
+		</Target>
+		<Target Name="Project4:Clean">
+			<MSBuild Targets="Clean" Projects="Test\Dll Static\Project4.dproj"/>
+		</Target>
+		<Target Name="Project4:Make">
+			<MSBuild Targets="Make" Projects="Test\Dll Static\Project4.dproj"/>
+		</Target>
+		<Target Name="Project5">
+			<MSBuild Projects="Test\Dll Statics\Project5.dproj"/>
+		</Target>
+		<Target Name="Project5:Clean">
+			<MSBuild Targets="Clean" Projects="Test\Dll Statics\Project5.dproj"/>
+		</Target>
+		<Target Name="Project5:Make">
+			<MSBuild Targets="Make" Projects="Test\Dll Statics\Project5.dproj"/>
+		</Target>
+		<Target Name="Project3">
+			<MSBuild Projects="Data Update\Project3.dproj"/>
+		</Target>
+		<Target Name="Project3:Clean">
+			<MSBuild Targets="Clean" Projects="Data Update\Project3.dproj"/>
+		</Target>
+		<Target Name="Project3:Make">
+			<MSBuild Targets="Make" Projects="Data Update\Project3.dproj"/>
+		</Target>
+		<Target Name="AppFinanceXCServ">
+			<MSBuild Projects="Broker 2007\Xtreme Core Server\Finance\AppFinanceXCServ.dproj"/>
+		</Target>
+		<Target Name="AppFinanceXCServ:Clean">
+			<MSBuild Targets="Clean" Projects="Broker 2007\Xtreme Core Server\Finance\AppFinanceXCServ.dproj"/>
+		</Target>
+		<Target Name="AppFinanceXCServ:Make">
+			<MSBuild Targets="Make" Projects="Broker 2007\Xtreme Core Server\Finance\AppFinanceXCServ.dproj"/>
+		</Target>
+		<Target Name="AppRegistrationXCServ">
+			<MSBuild Projects="Broker 2007\Xtreme Core Server\Registration\AppRegistrationXCServ.dproj"/>
+		</Target>
+		<Target Name="AppRegistrationXCServ:Clean">
+			<MSBuild Targets="Clean" Projects="Broker 2007\Xtreme Core Server\Registration\AppRegistrationXCServ.dproj"/>
+		</Target>
+		<Target Name="AppRegistrationXCServ:Make">
+			<MSBuild Targets="Make" Projects="Broker 2007\Xtreme Core Server\Registration\AppRegistrationXCServ.dproj"/>
+		</Target>
+		<Target Name="ReqCard">
+			<MSBuild Projects="Request Card\ReqCard.dproj"/>
+		</Target>
+		<Target Name="ReqCard:Clean">
+			<MSBuild Targets="Clean" Projects="Request Card\ReqCard.dproj"/>
+		</Target>
+		<Target Name="ReqCard:Make">
+			<MSBuild Targets="Make" Projects="Request Card\ReqCard.dproj"/>
+		</Target>
+		<Target Name="PRHReqCard">
+			<MSBuild Projects="Request Card PRH\PRHReqCard.dproj"/>
+		</Target>
+		<Target Name="PRHReqCard:Clean">
+			<MSBuild Targets="Clean" Projects="Request Card PRH\PRHReqCard.dproj"/>
+		</Target>
+		<Target Name="PRHReqCard:Make">
+			<MSBuild Targets="Make" Projects="Request Card PRH\PRHReqCard.dproj"/>
+		</Target>
+		<Target Name="Logon">
+			<MSBuild Projects="Logon.dll\Logon.dproj"/>
+		</Target>
+		<Target Name="Logon:Clean">
+			<MSBuild Targets="Clean" Projects="Logon.dll\Logon.dproj"/>
+		</Target>
+		<Target Name="Logon:Make">
+			<MSBuild Targets="Make" Projects="Logon.dll\Logon.dproj"/>
+		</Target>
+		<Target Name="AppFinanceSDXCServ">
+			<MSBuild Projects="Broker 2007\Xtreme Core Server SQLDirect\Finance\AppFinanceSDXCServ.dproj"/>
+		</Target>
+		<Target Name="AppFinanceSDXCServ:Clean">
+			<MSBuild Targets="Clean" Projects="Broker 2007\Xtreme Core Server SQLDirect\Finance\AppFinanceSDXCServ.dproj"/>
+		</Target>
+		<Target Name="AppFinanceSDXCServ:Make">
+			<MSBuild Targets="Make" Projects="Broker 2007\Xtreme Core Server SQLDirect\Finance\AppFinanceSDXCServ.dproj"/>
+		</Target>
+		<Target Name="Patmove">
+			<MSBuild Projects="PatMove\PatMove.dll\Patmove.dproj"/>
+		</Target>
+		<Target Name="Patmove:Clean">
+			<MSBuild Targets="Clean" Projects="PatMove\PatMove.dll\Patmove.dproj"/>
+		</Target>
+		<Target Name="Patmove:Make">
+			<MSBuild Targets="Make" Projects="PatMove\PatMove.dll\Patmove.dproj"/>
+		</Target>
+		<Target Name="ConfigEXClient">
+			<MSBuild Projects="Config Extreme Client\ConfigEXClient.dproj"/>
+		</Target>
+		<Target Name="ConfigEXClient:Clean">
+			<MSBuild Targets="Clean" Projects="Config Extreme Client\ConfigEXClient.dproj"/>
+		</Target>
+		<Target Name="ConfigEXClient:Make">
+			<MSBuild Targets="Make" Projects="Config Extreme Client\ConfigEXClient.dproj"/>
+		</Target>
+		<Target Name="HISRefer">
+			<MSBuild Projects="Other Programs\Refer\HISRefer.dproj"/>
+		</Target>
+		<Target Name="HISRefer:Clean">
+			<MSBuild Targets="Clean" Projects="Other Programs\Refer\HISRefer.dproj"/>
+		</Target>
+		<Target Name="HISRefer:Make">
+			<MSBuild Targets="Make" Projects="Other Programs\Refer\HISRefer.dproj"/>
+		</Target>
+		<Target Name="CreateView">
+			<MSBuild Projects="Other Programs\CreateView\CreateView.dproj"/>
+		</Target>
+		<Target Name="CreateView:Clean">
+			<MSBuild Targets="Clean" Projects="Other Programs\CreateView\CreateView.dproj"/>
+		</Target>
+		<Target Name="CreateView:Make">
+			<MSBuild Targets="Make" Projects="Other Programs\CreateView\CreateView.dproj"/>
+		</Target>
+		<Target Name="HISAll">
+			<MSBuild Projects="All Program\HISAll.dproj"/>
+		</Target>
+		<Target Name="HISAll:Clean">
+			<MSBuild Targets="Clean" Projects="All Program\HISAll.dproj"/>
+		</Target>
+		<Target Name="HISAll:Make">
+			<MSBuild Targets="Make" Projects="All Program\HISAll.dproj"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="HISAll_NEW;HisReqOPD;HISKHS;HISICD910;HISCheckContent;HISDeposit;HISMaketing;DATAPUMP;TriggerReg;Project16;Detach;TestDetach;Clone;PrintServer;Project1;Project2;HISExtra;DllTest;Project4;Project5;Project3;AppFinanceXCServ;AppRegistrationXCServ;ReqCard;PRHReqCard;Logon;AppFinanceSDXCServ;Patmove;ConfigEXClient;HISRefer;CreateView;HISAll"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="HISAll_NEW:Clean;HisReqOPD:Clean;HISKHS:Clean;HISICD910:Clean;HISCheckContent:Clean;HISDeposit:Clean;HISMaketing:Clean;DATAPUMP:Clean;TriggerReg:Clean;Project16:Clean;Detach:Clean;TestDetach:Clean;Clone:Clean;PrintServer:Clean;Project1:Clean;Project2:Clean;HISExtra:Clean;DllTest:Clean;Project4:Clean;Project5:Clean;Project3:Clean;AppFinanceXCServ:Clean;AppRegistrationXCServ:Clean;ReqCard:Clean;PRHReqCard:Clean;Logon:Clean;AppFinanceSDXCServ:Clean;Patmove:Clean;ConfigEXClient:Clean;HISRefer:Clean;CreateView:Clean;HISAll:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="HISAll_NEW:Make;HisReqOPD:Make;HISKHS:Make;HISICD910:Make;HISCheckContent:Make;HISDeposit:Make;HISMaketing:Make;DATAPUMP:Make;TriggerReg:Make;Project16:Make;Detach:Make;TestDetach:Make;Clone:Make;PrintServer:Make;Project1:Make;Project2:Make;HISExtra:Make;DllTest:Make;Project4:Make;Project5:Make;Project3:Make;AppFinanceXCServ:Make;AppRegistrationXCServ:Make;ReqCard:Make;PRHReqCard:Make;Logon:Make;AppFinanceSDXCServ:Make;Patmove:Make;ConfigEXClient:Make;HISRefer:Make;CreateView:Make;HISAll:Make"/>
+		</Target>
+		<Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+	</Project>

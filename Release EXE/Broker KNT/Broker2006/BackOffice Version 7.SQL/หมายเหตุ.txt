@@ -1,0 +1,2 @@
+AccountAppSQL.d7           LINK AP(sql server    KNT_11 )   ODBC  NAME=BCSQLHIS2006               
+AccountAPGLAppSQL.d7    LINK AP(sql server    KNT_AR )   ODBC  NAME=BC5_APGLSQL           

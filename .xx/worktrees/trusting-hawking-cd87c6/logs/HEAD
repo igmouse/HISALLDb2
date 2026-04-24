@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 c031702476995e644786fda89560f40faf26e08f Chana Janpho <igmouse@gmail.com> 1776916250 +0700
+c031702476995e644786fda89560f40faf26e08f 616e98098d47321f4fbb4d38d95e0e5462a8b57f Chana Janpho <igmouse@gmail.com> 1776922163 +0700	commit: เพิ่ม FinOrderRigthAIExec ดึงข้อมูลหมวดเงินผ่าน REST API
+616e98098d47321f4fbb4d38d95e0e5462a8b57f 9023a0c2ee19bcb31a53f8463bb76b6085b7c50d Chana Janpho <igmouse@gmail.com> 1776924523 +0700	commit: เปลี่ยน at_fin_spiltExecute ให้ใช้ FinOrderRigthAIExec แทน FinOrderRigthExec
+9023a0c2ee19bcb31a53f8463bb76b6085b7c50d cc6ee4a6c1d8f00d7ced39916c93e7f31be1ae5e Chana Janpho <igmouse@gmail.com> 1776927624 +0700	commit: อัปเดต CLAUDE.md เพิ่มข้อมูล REST API, SuperObject, Finance OPD flow
+cc6ee4a6c1d8f00d7ced39916c93e7f31be1ae5e aeefad70218ef1a895b99de23ad7c1896dfaceb7 Chana Janpho <igmouse@gmail.com> 1776928084 +0700	commit: debug: เพิ่ม ShowMessage ใน FinOrderRigthAIExec ตรวจสอบค่า cds_search
+aeefad70218ef1a895b99de23ad7c1896dfaceb7 ca2d374f0d53ffb30c42da3003e94361ae4bf6bc Chana Janpho <igmouse@gmail.com> 1776933829 +0700	commit: เปลี่ยน endpoint เป็น total-visit-asgn และ map field ใหม่

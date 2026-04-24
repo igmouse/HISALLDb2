@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<publishData>
+  <publishProfile publishUrl="ftp://172.16.16.135/Services" deleteExistingFiles="False" ftpAnonymousLogin="False" ftpPassiveMode="True" msdeploySite="" msdeploySiteID="" msdeployRemoteSitePhysicalPath="" msdeployAllowUntrustedCertificate="False" msdeploySkipExtraFilesOnServer="True" msdeployMarkAsApp="False" profileName="Profile1" publishMethod="FTP" replaceMatchingFiles="True" userName="administrator" savePWD="True" userPWD="AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJTVicxVJEk+lvToHgNJmrQAAAAACAAAAAAADZgAAqAAAABAAAABq+jNrS60K8V+XOev8o830AAAAAASAAACgAAAAEAAAAJPZp0YhW4+QF6e20jMXXrkYAAAASuQW5iVBl4IqYEQ+Fl3wfmyNun3B6DQLFAAAAJnY+vlZk/BnC/Q7u+K1i1eLZXji" SelectedForPublish="True">
+    <file relUrl="bin/WCFService.pdb" publishTime="03/26/2012 14:22:01" />
+    <file relUrl="Service1.svc" publishTime="03/16/2012 09:45:59" />
+    <file relUrl="bin/WCFService.dll" publishTime="03/26/2012 14:22:01" />
+    <file relUrl="Web.config" publishTime="03/26/2012 14:29:02" />
+  </publishProfile>
+</publishData>
